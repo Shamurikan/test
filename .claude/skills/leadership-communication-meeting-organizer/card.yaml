@@ -1,0 +1,53 @@
+# Skill card — see GOVERNANCE.md for field meanings and maturity levels
+name: leadership-communication-meeting-organizer
+title: Leadership Communication Meeting Organizer
+version: 0.1.0
+summary: Helps faculty or student leaders organize and run a structured meeting where everyone takes a role, speaks and gives feedback to practice leadership communication.
+tasks:
+- Help me run a speaking practice session
+- Plan a leadership communication workshop
+- Assign meeting roles for a communication session
+- Write impromptu speaking prompts for medical students
+- Make role guides for a timekeeper and grammarian
+- Write a prep sheet for students coming to a communication session
+users:
+- educators
+- learners
+- program-staff
+audience:
+- Educators
+- Learners
+- Program staff
+inputs:
+- Number of people and their stage, such as first-year medical students or residents
+- Session length and whether it's in person or virtual
+- What the group should practice, such as leadership communication or explaining science simply
+- Who runs the meeting and who leads impromptu speaking
+- Whether anyone will give a prepared speech
+- Any existing slides, sign-up sheet or role guides
+outputs:
+- A run of show with segments and timing
+- A sign-up sheet and name and role cards
+- A one-page guide for each role
+- A prep sheet for participants
+- 15 to 20 impromptu speaking prompts suited to the group
+- Guidance for evaluators, end-of-meeting reports and the group reflection
+- A facilitator guide and slide outline
+- Adjustments for virtual, large-group, short or repeated sessions
+runs_code: false
+maturity: draft
+tested_in:
+  claude: untested
+  chatgpt: untested
+  gemini: untested
+  copilot: untested
+last_tested: null
+used_at: []
+frameworks: []
+origin_institution: Icahn School of Medicine at Mount Sinai
+derived_from: New skill
+maintainers:
+- Talia H. Swartz, MD, PhD (Icahn School of Medicine at Mount Sinai)
+reviewers: []
+license: CC-BY-4.0
+starter: false

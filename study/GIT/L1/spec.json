@@ -1,0 +1,128 @@
+{
+"block": "GASTROINTESTINAL",
+"lec": "LECTURES 1 &amp; 2",
+"title": "General Principles of GI Physiology",
+"toc": [
+[
+"GI wall",
+"GI system &amp; physiologic"
+],
+[
+"Smooth muscle types",
+"Circular vs longitudinal"
+],
+[
+"Contraction types",
+"Phasic vs tonic"
+],
+[
+"Electrical activity",
+"Electrical activity"
+],
+[
+"Ca<sup>2+</sup> &amp; contraction",
+"Calcium &amp;"
+],
+[
+"Autonomic control",
+"Neural control"
+],
+[
+"ENS &amp; plexuses",
+"Enteric nervous system"
+],
+[
+"Neurotransmitters",
+"Enteric neurotransmitters"
+],
+[
+"GI hormones",
+"GI hormones"
+],
+[
+"GI reflexes",
+"GI reflexes"
+],
+[
+"GI movements",
+"Functional types"
+],
+[
+"Blood flow",
+"GI blood flow"
+]
+],
+"kw": [
+[
+1,
+"Initiates the MMC during fasting",
+"Motilin"
+],
+[
+1,
+"Gastric H<sup>+</sup> secretion, mucosal growth",
+"Gastrin"
+],
+[
+1,
+"GI pacemaker of slow waves",
+"Cajal cells (ICC)"
+],
+[
+1,
+"Contraction not tied to slow waves",
+"Tonic"
+],
+[
+1,
+"True APs above −40 mV",
+"Spike potentials"
+],
+[
+0,
+"Na<sup>+</sup> oscillation, no contraction alone",
+"Slow waves"
+],
+[
+1,
+"Controls motility, between muscle layers",
+"Myenteric plexus"
+],
+[
+0,
+"Controls secretion, local blood flow",
+"Submucosal plexus"
+],
+[
+1,
+"Not a short reflex",
+"Defecation"
+],
+[
+0,
+"Each fiber controlled mainly by nerves",
+"Multiunit"
+],
+[
+0,
+"Ca<sup>2+</sup>–calmodulin activates",
+"MLCK"
+],
+[
+0,
+"Inhibits gastric emptying",
+"CCK"
+],
+[
+0,
+"Oral glucose → insulin release",
+"GIP"
+],
+[
+0,
+"Needs myenteric plexus; atropine ↓",
+"Peristalsis"
+]
+],
+"intro": "Know the layers of the GI wall and the two classifications of its smooth muscle; explain slow waves, spike potentials and Ca<sup>2+</sup>-triggered contraction; contrast the myenteric and submucosal plexuses and the sympathetic and parasympathetic supply; recall the GI hormones, enteric neurotransmitters and reflexes; describe the types of GI movement and what controls splanchnic blood flow."
+}

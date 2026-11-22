@@ -1,0 +1,49 @@
+# Skill card — see GOVERNANCE.md for field meanings and maturity levels
+name: mentor-compact-creator
+title: Mentor Compact Creator
+version: 0.1.0
+summary: 'Builds a two-layer mentoring compact: a shared program layer written once, and a one-page agreement each mentor and trainee add on top.'
+tasks:
+- Create a program mentoring compact
+- Set expectations with a new trainee
+- Compare mentor and trainee expectations
+- Reset expectations with a trainee
+- Review a compact yearly
+users:
+- educators
+- learners
+- program-staff
+audience:
+- Program directors
+- Mentors
+- Graduate students, MD-PhD students and postdocs
+inputs:
+- The program's compact, handbook or policies
+- Mentor's and trainee's separate answers
+- The trainee's stage
+- The current compact, for an update
+outputs:
+- Program compact, marked program rule or pair addition
+- Side-by-side comparison of mentor and trainee answers
+- Neutral questions for differences
+- One-page pair agreement
+- Review date
+runs_code: false
+maturity: draft
+tested_in:
+  claude: works
+  chatgpt: untested
+  gemini: untested
+  copilot: untested
+last_tested: null
+used_at: []
+evidence: "Tested in Claude by the author, as reported in the submission (issue #3)."
+frameworks: []
+origin_institution: Icahn School of Medicine at Mount Sinai
+derived_from: New skill
+maintainers:
+- Talia H. Swartz, MD, PhD (Icahn School of Medicine at Mount Sinai)
+reviewers: []
+license: CC-BY-4.0
+starter: false
+short: Mentor compact

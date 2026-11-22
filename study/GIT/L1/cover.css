@@ -1,0 +1,17 @@
+.cover .col{position:absolute;left:396pt;top:0;width:135pt;height:783pt;background:#444F58}
+.cover .bandline{position:absolute;left:54pt;right:0;top:81pt;height:9pt;background:#7A99B3}
+.cover .lbl{position:absolute;left:54pt;top:60.5pt;font:300 18pt/18pt MP;letter-spacing:.155em;color:#231F20;white-space:nowrap}
+.cover h1{position:absolute;left:54pt;top:100pt;width:330pt;margin:0;font:700 30pt/34pt MP;color:#194160}
+.cover .kw{position:absolute;left:54pt;top:207pt;width:326pt}
+.cover .kwh{display:flex;justify-content:space-between;font:400 8pt/12pt MPC,Sym;color:#1F4868;text-transform:uppercase;border-top:.5pt solid #194160;border-bottom:.5pt solid #194160;padding:0 2pt}
+.cover .kwr{display:flex;justify-content:space-between;align-items:baseline;gap:8pt;padding:2.9pt 2pt 2.6pt;border-bottom:.75pt dotted #BECBD1}
+.cover .kwr:last-child{border-bottom:none}
+.cover .kwr .tr{font:italic 400 10.5pt/13pt Electra,Sym;white-space:nowrap}
+.cover .kwr .an{font:400 9.6pt/13pt MP,Sym;color:#2D5676;text-align:right;white-space:nowrap}
+.cover .kwr .an:before{content:"→ ";font-family:Sym,MP;color:#231F20}
+.cover .st{display:inline-block;width:7.6pt;height:7.6pt;margin:0 2.2pt 0 -10pt;vertical-align:.2pt}
+.cover .intro{position:absolute;left:54pt;width:326pt;top:520pt;font:400 11pt/14pt Electra,Sym;text-align:justify;hyphens:auto}
+.cover .toc{position:absolute;left:399pt;top:213pt;width:123pt}
+.cover .toc div{display:grid;grid-template-columns:7.5pt 1fr 22pt;font:400 11pt/13pt MP;color:#E9E9E9;margin-bottom:13pt}
+.cover .toc .tri{font:11pt/13pt Sym}.cover .toc .pg{text-align:right;align-self:end}
+.cover .pnum{position:absolute;left:396pt;width:135pt;top:735pt;text-align:center;font:300 20pt/20pt MP;color:#C8D1D4}

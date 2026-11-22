@@ -1,0 +1,42 @@
+# Skill card — see GOVERNANCE.md for field meanings and maturity levels
+name: exam-question-writer
+title: Exam Question Writer
+version: 0.1.0
+summary: Blueprints and writes objective-aligned SBA, short-answer and data-interpretation items, checked for item-writing flaws.
+tasks:
+- Write exam questions
+- Build a practice quiz
+- Blueprint an exam
+- Review existing items
+- Export to Moodle
+users: [educators]
+audience:
+- Course leaders
+- Assessment committees
+inputs:
+- Objectives table
+- Source of truth
+- Formative or summative purpose
+outputs:
+- Items with keys and rationales
+- Coverage table
+- Moodle GIFT / CSV export
+runs_code: false
+maturity: tested-at-origin
+tested_in:
+  claude: works
+  chatgpt: works
+  gemini: works
+  copilot: untested
+last_tested: "2026-09"
+used_at: [weizmann]
+evidence: "Used in teaching at the Weizmann Institute's Gutwirth Medical School. Tested by the author in Claude, ChatGPT and Gemini, September 2026."
+frameworks:
+- Item-writing principles (cf. NBME guide)
+origin_institution: The Miriam and Aaron Gutwirth Medical School, Weizmann Institute of Science
+derived_from: New skill
+maintainers:
+- Amit Shraga, PhD (Weizmann Institute of Science)
+reviewers: []
+license: CC-BY-4.0
+starter: false

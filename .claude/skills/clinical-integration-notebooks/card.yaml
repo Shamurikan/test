@@ -1,0 +1,46 @@
+# Skill card — see GOVERNANCE.md for field meanings and maturity levels
+name: clinical-integration-notebooks
+title: Clinical Integration Task Generator
+version: 0.1.0
+summary: Builds clinical integration sessions for a methods-based course.
+tasks:
+- Create clinical integration tasks for my course
+- Find an NEJM case that fits the methods my students have learned
+- Build a case-based team assignment from my course schedule
+- Make an integration session where students apply lab methods to a patient case
+- Generate this year's integration notebooks from my assignments and dates
+- Pick a clinical case for a physician-scientist methods course
+users:
+- educators
+- program-staff
+audience:
+- Educators
+- Program staff
+inputs:
+- 'Course assignments or materials: a zip of notebooks, slides or a methods book'
+- 'Dates: the date of each integration task, and when each method is taught'
+- 'Course profile (first run only): course name, session length, group size, presenters, language'
+- 'Optional: session themes, and cases used in past years so they are not repeated'
+outputs:
+- 'Student notebook (HTML): learning goals, case background, a handout that hides the diagnosis, a timed session plan and discussion questions'
+- 'Instructor key (HTML): verified citation, diagnosis, matched methods with their teaching dates, Q&A questions and a debrief note'
+- 'Summary table: task date, method window, case chosen, matched methods'
+- 'profile.json for reuse next year (first run only)'
+runs_code: false
+maturity: draft
+tested_in:
+  claude: works
+  chatgpt: untested
+  gemini: untested
+  copilot: untested
+last_tested: null
+used_at: []
+evidence: 'Tried by the author on the CMBC course materials, November 2026 (issue #10). The integration tasks it produces have run with two cohorts, prepared before the skill existed.'
+frameworks: []
+origin_institution: The Miriam and Aaron Gutwirth Medical School, Weizmann Institute of Science
+derived_from: New skill
+maintainers:
+- Amit Shraga (The Miriam and Aaron Gutwirth Medical School, Weizmann Institute of Science)
+reviewers: []
+license: CC-BY-4.0
+starter: false

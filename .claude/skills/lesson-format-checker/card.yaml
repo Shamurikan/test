@@ -1,0 +1,38 @@
+# Skill card — see GOVERNANCE.md for field meanings and maturity levels
+name: lesson-format-checker
+title: Lesson & Notebook Format Checker
+version: 0.1.0
+summary: Checks lesson plans and Jupyter assignment notebooks against a house-style profile and applies only approved fixes.
+tasks:
+- Check a lesson plan's format
+- Lint an assignment notebook
+- Check session timing
+- Create a lesson in the standard structure
+users: [educators]
+audience:
+- Course coordinators
+- Computational course teams
+inputs:
+- Lesson plan or .ipynb
+- Format profile (two examples included)
+outputs:
+- Findings list
+- Fixed copy with approved changes
+runs_code: true
+maturity: tested-at-origin
+tested_in:
+  claude: works
+  chatgpt: works
+  gemini: works
+  copilot: untested
+last_tested: "2026-09"
+used_at: [weizmann]
+evidence: "Used in teaching at the Weizmann Institute's Gutwirth Medical School. Tested by the author in Claude, ChatGPT and Gemini, September 2026."
+frameworks: []
+origin_institution: The Miriam and Aaron Gutwirth Medical School, Weizmann Institute of Science
+derived_from: 'Weizmann notebook format checker (generalized: profiles are pluggable; lesson plans added)'
+maintainers:
+- Amit Shraga, PhD (Weizmann Institute of Science)
+reviewers: []
+license: CC-BY-4.0
+starter: false

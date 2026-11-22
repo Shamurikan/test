@@ -1,0 +1,49 @@
+# Skill card — see GOVERNANCE.md for field meanings and maturity levels
+name: journal-club-planner
+title: Journal Club Planner
+version: 0.1.0
+summary: Helps a student prepare to present a research paper at journal club.
+tasks:
+- I'm presenting at journal club
+- Help me understand this paper
+- How should we split the figures
+- Help me make my journal club slides
+- What questions will they ask me
+- Help me lead the discussion
+users:
+- learners
+audience:
+- Graduate, MD-PhD and medical students
+- Journal club leaders
+inputs:
+- The paper, as a PDF or full text
+- The student's own reading of the paper and each figure
+- Whether they present alone or in a group, and how much time they have
+- Who the audience is
+- The course rubric or instructions, if any
+outputs:
+- Feedback on the student's reading of each figure
+- A plan for splitting the paper among presenters
+- A slide outline with a title for each figure slide and timing
+- Four to six discussion questions for the student to lead
+- The hard questions they are most likely to get
+- A check against the course rubric
+runs_code: false
+maturity: draft
+tested_in:
+  claude: works
+  chatgpt: untested
+  gemini: untested
+  copilot: untested
+last_tested: null
+used_at: []
+evidence: "Tested in Claude by the author, as reported in the submission (issue #4)."
+frameworks: []
+origin_institution: Icahn School of Medicine at Mount Sinai
+derived_from: New skill
+maintainers:
+- Talia H. Swartz, MD, PhD (Icahn School of Medicine at Mount Sinai)
+reviewers: []
+license: CC-BY-4.0
+starter: false
+short: Journal club

@@ -1,0 +1,40 @@
+# Skill card — see GOVERNANCE.md for field meanings and maturity levels
+name: pbl-rbl-session-builder
+title: PBL / RBL Session Builder
+version: 0.1.0
+summary: Design partner for case-based PBL and tool-based RBL sessions, with readers, quizzes and intro lectures.
+tasks:
+- Build a PBL session
+- Build an RBL session
+- Write a teaching case
+- Pre-reading and comprehension quiz
+users: [educators]
+audience:
+- Session designers
+- Facilitators
+inputs:
+- Course context and learner stage
+- Source of truth
+- 'Optional: gold-standard example sessions'
+outputs:
+- Interleaved student/facilitator session
+- Reader, quiz, lecture brief
+runs_code: false
+maturity: tested-at-origin
+tested_in:
+  claude: works
+  chatgpt: works
+  gemini: works
+  copilot: untested
+last_tested: "2026-09"
+used_at: [weizmann]
+evidence: "Used in teaching at the Weizmann Institute's Gutwirth Medical School. Tested by the author in Claude, ChatGPT and Gemini, September 2026."
+frameworks:
+- Pedagogical canon (in skill)
+origin_institution: The Miriam and Aaron Gutwirth Medical School, Weizmann Institute of Science
+derived_from: PBL/RBL builder used in the Weizmann MD-PhD program (course-agnostic fork)
+maintainers:
+- Amit Shraga, PhD (Weizmann Institute of Science)
+reviewers: []
+license: CC-BY-4.0
+starter: true

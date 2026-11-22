@@ -1,0 +1,18 @@
+/* Variant B: FA family names mapped to open fonts (Source Sans 3 / Source Serif 4 / Barlow Semi Condensed / DejaVu Sans) */
+@font-face{font-family:MP;src:url(fonts/source-sans-3-latin-300-normal.woff2);font-weight:300}
+@font-face{font-family:MP;src:url(fonts/source-sans-3-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:MP;src:url(fonts/source-sans-3-latin-400-italic.woff2);font-weight:400;font-style:italic}
+@font-face{font-family:MP;src:url(fonts/source-sans-3-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:MP;src:url(fonts/source-sans-3-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:MPC;src:url(fonts/barlow-semi-condensed-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:MPC;src:url(fonts/barlow-semi-condensed-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:MPC;src:url(fonts/barlow-semi-condensed-latin-700-normal.woff2);font-weight:900}
+@font-face{font-family:MPC;src:url(fonts/barlow-semi-condensed-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Electra;src:url(fonts/source-serif-4-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:Electra;src:url(fonts/source-serif-4-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Electra;src:url(fonts/source-serif-4-latin-400-italic.woff2);font-style:italic}
+@font-face{font-family:Museo;src:url(fonts/barlow-semi-condensed-latin-400-normal.woff2);font-weight:300}
+@font-face{font-family:Museo;src:url(fonts/barlow-semi-condensed-latin-600-normal.woff2);font-weight:700}
+@font-face{font-family:Museo;src:url(fonts/barlow-semi-condensed-latin-400-italic.woff2);font-weight:300;font-style:italic}
+@font-face{font-family:Sym;src:local('DejaVu Sans');unicode-range:U+2190-2194,U+25B6,U+25B8,U+0391-03C9,U+2032,U+2248,U+2260,U+2264-2265,U+00D7,U+221D,U+221A,U+2295-2296,U+2776-277E,U+2212,U+00B5}
+@font-face{font-family:Sym;src:local('DejaVu Sans Bold');font-weight:700;unicode-range:U+2190-2194,U+25B6,U+25B8,U+0391-03C9,U+2032,U+2248,U+2260,U+2264-2265,U+00D7,U+221D,U+221A,U+2295-2296,U+2776-277E,U+2212,U+00B5}

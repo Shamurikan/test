@@ -1,0 +1,18 @@
+.tg{display:inline-block;font:600 6.7pt/8.4pt MPC;letter-spacing:.06em;text-transform:uppercase;color:#fff;padding:.25pt 2.6pt 0;margin-right:3.2pt;vertical-align:.7pt;text-indent:0;white-space:nowrap}
+.tg.mech{background:#2D5676}.tg.note{background:#97A4AA}.tg.key{background:#396666}.tg.cli{background:#7E275A}.tg.mn{background:#B62234}
+p.tgp{margin-top:3pt}
+.dg{position:relative}.dg svg.lk{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
+.bx{position:relative;z-index:1;background:#fff;border:.75pt solid #8FAAB7;border-radius:2.6pt;padding:2.7pt 5.2pt 2.6pt;font:300 8pt/9.9pt Museo,MP,Sym;color:#231F20}
+.bx b,.bx .t{font-weight:700;color:#194160}.bx .t{display:block;margin-bottom:.4pt}
+.bx.sh{background:#E0F0F3;border-color:#E0F0F3}.bx.dk{background:#254F66;border-color:#254F66;color:#fff}.bx.dk b,.bx.dk .t{color:#fff}
+.bx.tl{background:#396666;border-color:#396666;color:#fff}.bx.tl b,.bx.tl .t{color:#fff}
+.bx.rd{border-color:#B62234}.bx.mr{background:#F3E6EE;border-color:#F3E6EE}.bx.c{text-align:center}
+.row{display:flex;align-items:center}.col{display:flex;flex-direction:column;justify-content:center}
+.eq{font:300 8.4pt/10.8pt Museo,MP,Sym;display:flex;align-items:center;flex-wrap:wrap;gap:3pt 5pt}
+.eq .c{border:.6pt solid #9FB6C6;background:#EEF4F8;border-radius:2pt;padding:1.4pt 4pt}
+.eq .c.d{background:#2D5676;color:#fff;border-color:#2D5676;font-weight:600}.eq .c.r{background:#FBEFF1;border-color:#E3B3B9}
+.chips{display:flex;flex-wrap:wrap;gap:3pt 4pt}
+.chips span{font:300 7.8pt/10pt Museo,MP,Sym;border:.6pt solid #9FB6C6;background:#EEF4F8;border-radius:2pt;padding:1.2pt 4pt;text-indent:0}
+.chips.red span{border-color:#E3B3B9;background:#FBEFF1}
+.vi{font:600 6.4pt/7pt MPC,MP;letter-spacing:.05em;color:#fff;background:#B62234;padding:.8pt 2.4pt .5pt;border-radius:1.5pt;margin-left:5pt;vertical-align:1pt;text-transform:uppercase}
+.dot{display:inline-block;width:6pt;height:6pt;border-radius:50%;background:#2D5676}.dot.o{background:none;border:.75pt solid #2D5676}
