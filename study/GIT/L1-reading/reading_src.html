@@ -1,0 +1,640 @@
+<title>General Principles of GI Physiology</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&family=Lora:ital,wght@1,500&display=swap">
+<style>
+/* Layout: one reading column (~68ch) with full-width instruments; Atlas Lecture Maps tokens, single "paper" theme by choice */
+:root{
+ --canvas:#f8f6f1;--paper:#ffffff;--paper-2:#fbfaf7;--rule:#ddd8ce;--rule-soft:#ebe7df;
+ --ink:#1d2330;--ink-2:#4a5262;--ink-3:#6b717c;
+ --brand:#8c1d4f;--brand-ink:#6b1239;--brand-50:#f8eaf0;--brand-100:#efd2df;--on-brand:#ffffff;
+ --t1:#2e64b0;--t2:#b0560f;--t3:#6b4fa0;--t4:#0f766c;
+ --why:#4a5262;--why-50:#f1eee8;--trap:#c23b2e;--trap-50:#fcece9;--hook:#23774b;--hook-50:#e6f3ec;--clin:#7a5a12;--clin-50:#f7efd9;
+ --blank:#b4ad9f;
+ --display:"Inter",system-ui,"DejaVu Sans",sans-serif;--sans:"Inter",system-ui,"DejaVu Sans",sans-serif;--voice:"Lora",Georgia,serif;
+ --r-sm:3px;--r-md:7px;--r-lg:10px;--r-xl:12px;
+ color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--canvas);color:var(--ink);font:400 16px/1.6 var(--sans);font-feature-settings:"cv05";
+ padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 64px}
+.wrap{max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:44px}
+.read{max-width:68ch}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;color:var(--ink)}
+h1{font-size:clamp(32px,5.4vw,52px);line-height:1.02;font-weight:800;letter-spacing:-.015em}
+h2{font-size:clamp(22px,3vw,28px);font-weight:800;line-height:1.15;display:flex;gap:12px;align-items:baseline}
+h3{font-size:16px;font-weight:700;color:var(--brand-ink)}
+h2 .no{font-size:15px;font-weight:800;color:var(--on-brand);background:var(--brand);border-radius:50%;width:30px;height:30px;display:inline-grid;place-items:center;flex:none;transform:translateY(-3px)}
+p{margin:0}
+.stack{display:flex;flex-direction:column;gap:14px}
+.label{font:700 11.5px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--brand)}
+.idea{font:italic 500 clamp(18px,2.4vw,22px)/1.4 var(--voice);color:var(--ink);max-width:56ch}
+.idea b{color:var(--brand-ink);font-weight:500}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13.5px;color:var(--ink-2)}
+.meta span b{color:var(--ink);font-variant-numeric:tabular-nums}
+.small{font-size:13.5px;line-height:1.5;color:var(--ink-2)}
+.micro{font-size:12px;line-height:1.45;color:var(--ink-3)}
+b,strong{font-weight:650}
+a{color:var(--brand-ink)}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* route map */
+.route{background:var(--paper);border:1px solid var(--rule);border-radius:var(--r-xl);padding:18px 18px 14px;display:flex;flex-direction:column;gap:10px}
+.stations{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.stations a{display:flex;gap:8px;align-items:center;text-decoration:none;color:var(--ink);font:600 14px/1.2 var(--display);padding:7px 11px 7px 7px;border:1.5px solid var(--brand-100);border-radius:999px;background:var(--paper)}
+.stations a:hover{border-color:var(--brand);background:var(--brand-50)}
+.stations a i{font-style:normal;font:800 12px/1 var(--display);color:var(--on-brand);background:var(--brand);border-radius:50%;width:22px;height:22px;display:grid;place-items:center}
+.stations .arr{color:var(--brand);font-size:14px}
+.stations a.alt{border-style:dashed}
+
+/* panels */
+.panel{background:var(--paper);border:1px solid var(--rule);border-radius:var(--r-md)}
+.howto{padding:16px 18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px 26px}
+.howto p{font-size:14px;line-height:1.5;color:var(--ink-2)}
+.howto p b{color:var(--ink)}
+section.sec{display:flex;flex-direction:column;gap:18px;scroll-margin-top:16px}
+.intro-q{font:italic 500 17px/1.4 var(--voice);color:var(--brand-ink)}
+
+/* callouts */
+.co{border-radius:var(--r-md);padding:10px 14px 11px;font-size:14.5px;line-height:1.5;display:flex;gap:10px;align-items:flex-start}
+.co .tag{flex:none;font:800 11px/1 var(--sans);letter-spacing:.06em;color:var(--on-brand);border-radius:var(--r-sm);padding:4px 6px 3px;margin-top:2px}
+.co.why{background:var(--why-50)}.co.why .tag{background:var(--why)}
+.co.trap{background:var(--trap-50)}.co.trap .tag{background:var(--trap)}
+.co.hook{background:var(--hook-50)}.co.hook .tag{background:var(--hook)}
+.co.clin{background:var(--clin-50)}.co.clin .tag{background:var(--clin)}
+.co.think{background:var(--paper);border:1.5px solid var(--brand-100)}.co.think .tag{background:var(--brand)}
+.co.think p{font:italic 500 16px/1.45 var(--voice);color:var(--ink)}
+.co .r{color:var(--trap);font-weight:800}
+
+/* terms */
+.term{border:0;border-bottom:1.5px dotted var(--brand);border-radius:0;cursor:help;color:inherit;background:none;padding:0;margin:0;font:inherit;letter-spacing:inherit;text-transform:inherit;line-height:inherit;display:inline}
+thead .term{border-bottom-color:currentColor}
+#tip{position:fixed;z-index:50;max-width:min(300px,calc(100vw - 32px));background:var(--ink);color:#fff;font:400 13.5px/1.45 var(--sans);padding:9px 11px;border-radius:var(--r-md);pointer-events:none}
+#tip b{display:block;color:#fff;font-weight:700;margin-bottom:2px}
+
+/* tables */
+.tscroll{overflow-x:auto;border:1px solid var(--rule);border-radius:var(--r-md);background:var(--paper)}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.45}
+th,td{padding:8px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule-soft)}
+tr:last-child td{border-bottom:none}
+thead th{font:700 12px/1.25 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--on-brand);background:var(--ink-2)}
+thead th.t1{background:var(--t1)}thead th.t2{background:var(--t2)}
+td.cue{font-weight:700;color:var(--ink-2);background:var(--paper-2);white-space:nowrap;font-size:13px}
+td .up{color:var(--hook);font-weight:800}td .dn{color:var(--trap);font-weight:800}
+
+/* wall explorer */
+.inst{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;padding:16px;align-items:start}
+@media (max-width:760px){.inst{grid-template-columns:1fr}}
+.inst svg{width:100%;height:auto;display:block}
+.layer{cursor:pointer}
+.layer rect.hit{fill:transparent}
+.layer.on rect.band{stroke:var(--brand);stroke-width:2}
+.lbtns{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:600 13px/1.2 var(--sans);border:1.5px solid var(--rule);background:var(--paper);color:var(--ink);border-radius:999px;padding:6px 11px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}
+.chip.t1[aria-pressed="true"]{background:var(--t1);border-color:var(--t1)}
+.chip.t2[aria-pressed="true"]{background:var(--t2);border-color:var(--t2)}
+.info{display:flex;flex-direction:column;gap:8px}
+.info .k{font:700 12px/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--brand)}
+.info h3{font-size:20px;color:var(--ink)}
+.info dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px}
+.info dt{font-weight:700;color:var(--ink-2)}.info dd{margin:0}
+
+/* simulator */
+.sim{padding:16px;display:flex;flex-direction:column;gap:12px}
+.simbar{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+.simbar .grp{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.simbar .gl{font:700 11.5px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin-right:4px}
+canvas#trace{width:100%;height:230px;display:block;background:var(--paper-2);border:1px solid var(--rule-soft);border-radius:var(--r-md)}
+.read-out{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
+.ro{background:var(--paper-2);border:1px solid var(--rule-soft);border-radius:var(--r-md);padding:8px 10px}
+.ro .k{font:700 11px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.ro .v{font:800 19px/1.25 var(--display);color:var(--ink);font-variant-numeric:tabular-nums}
+.ro .v.yes{color:var(--hook)}.ro .v.no{color:var(--ink-3)}
+input[type=range]{width:min(260px,100%);accent-color:var(--brand)}
+
+/* stepper */
+.ca{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:20px;padding:16px;align-items:start}
+@media (max-width:640px){.ca{grid-template-columns:1fr}}
+figure{margin:0;display:flex;flex-direction:column;gap:6px}
+figure img{border:1px solid var(--rule);border-radius:var(--r-md);background:var(--paper);max-width:100%}
+figcaption{font-size:12px;line-height:1.45;color:var(--ink-3)}
+ol.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;counter-reset:s}
+ol.steps li{counter-increment:s;display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:var(--r-md);border:1.5px solid var(--rule-soft);font-size:14.5px;line-height:1.45}
+ol.steps li::before{content:counter(s);flex:none;font:800 12px/1 var(--display);width:22px;height:22px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--brand);color:var(--brand-ink)}
+ol.steps li.on{border-color:var(--brand);background:var(--brand-50)}
+ol.steps li.on::before{background:var(--brand);color:var(--on-brand)}
+.btn{font:700 13.5px/1 var(--sans);background:var(--brand);color:var(--on-brand);border:0;border-radius:var(--r-md);padding:9px 14px;cursor:pointer}
+.btn.ghost{background:var(--paper);color:var(--brand-ink);border:1.5px solid var(--brand-100)}
+
+/* versus pairs */
+.vs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+
+/* coverage map */
+.cov{padding:16px;display:flex;flex-direction:column;gap:12px}
+.cov svg{width:100%;height:auto;display:block;min-width:620px}
+.covscroll{overflow-x:auto}
+
+/* hormones */
+.filters{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+tr.h td{transition:background .2s, opacity .2s}
+.hf tr.h.dim td{opacity:.32}
+.hf tr.h.hit td{background:var(--brand-50)}
+.hname{font:800 15px/1.2 var(--display);color:var(--brand-ink)}
+.cell{display:inline-block;font:800 11px/1 var(--sans);background:var(--brand);color:var(--on-brand);border-radius:var(--r-sm);padding:4px 6px 3px;margin-right:4px}
+
+/* movement */
+.mv{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.mvc{padding:14px;display:flex;flex-direction:column;gap:8px}
+.mvc svg{width:100%;height:auto;display:block}
+@keyframes segA{0%,45%{transform:scaleY(1)}50%,95%{transform:scaleY(.45)}100%{transform:scaleY(1)}}
+@keyframes segB{0%,45%{transform:scaleY(.45)}50%,95%{transform:scaleY(1)}100%{transform:scaleY(.45)}}
+@keyframes ring{0%{transform:translateX(0)}100%{transform:translateX(150px)}}
+.sa{animation:segA 3s infinite;transform-box:fill-box;transform-origin:center}
+.sb{animation:segB 3s infinite;transform-box:fill-box;transform-origin:center}
+.pr{animation:ring 3.2s linear infinite}
+@media (prefers-reduced-motion:reduce){.sa,.sb,.pr{animation:none}}
+.phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:6px;align-items:stretch}
+.ph{border-radius:var(--r-md);padding:8px 10px;font-size:13.5px;line-height:1.35;border:1.5px solid var(--brand-100);background:var(--paper)}
+.ph b{display:block;font:800 13px/1.2 var(--display);color:var(--brand-ink)}
+.ph.p3{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}.ph.p3 b{color:var(--on-brand)}
+.loop{display:grid;place-items:center;font:800 13px/1.2 var(--display);color:var(--brand-ink);padding:0 6px}
+@media (max-width:560px){.phases{grid-template-columns:1fr}.loop{padding:2px}}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13.5px}
+.flow span.s{border:1.5px solid var(--rule);background:var(--paper);border-radius:var(--r-md);padding:5px 9px}
+.flow span.s.k{background:var(--brand);border-color:var(--brand);color:var(--on-brand);font-weight:700}
+.flow .a{color:var(--brand)}
+
+/* self-check */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.card{text-align:left;background:var(--paper);border:1.5px solid var(--rule);border-radius:var(--r-md);padding:12px 14px;cursor:pointer;font:600 15px/1.4 var(--sans);color:var(--ink);display:flex;flex-direction:column;gap:8px;min-height:96px}
+.card .ans{font-weight:400;font-size:14.5px;color:var(--ink);border-top:1px dotted var(--blank);padding-top:7px}
+.card .hint{font:600 12px/1 var(--sans);color:var(--ink-3)}
+
+/* quiz */
+.qtools{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
+.score{font:800 15px/1.2 var(--display);color:var(--ink);font-variant-numeric:tabular-nums}
+.q{padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.qh{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.qid{font:800 12px/1 var(--display);color:var(--on-brand);background:var(--brand);border-radius:var(--r-sm);padding:4px 6px 3px}
+.qtag{font:700 11.5px/1 var(--sans);color:var(--brand-ink);background:var(--brand-50);border:1px solid var(--brand-100);border-radius:var(--r-sm);padding:3px 6px}
+.qstem{font-size:15.5px;line-height:1.55;max-width:75ch}
+.opts{display:flex;flex-direction:column;gap:6px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;font:400 15px/1.45 var(--sans);color:var(--ink);background:var(--paper-2);border:1.5px solid var(--rule-soft);border-radius:var(--r-md);padding:8px 11px;cursor:pointer}
+.opt .L{flex:none;font:800 13px/1.45 var(--display);color:var(--brand-ink);width:16px}
+.opt:hover{border-color:var(--brand-100)}
+.q.done .opt{cursor:default}
+.opt.ok{border-color:var(--hook);background:var(--hook-50)}
+.opt.bad{border-color:var(--trap);background:var(--trap-50)}
+.why-o{display:block;font-size:13.5px;color:var(--ink-2);margin-top:3px}
+.sa-box summary{cursor:pointer;font:700 14px/1.3 var(--sans);color:var(--brand-ink)}
+.sa-box ul{margin:6px 0 0;padding-left:20px;font-size:14px}
+textarea{width:100%;min-height:90px;font:400 15px/1.5 var(--sans);border:1.5px solid var(--rule);border-radius:var(--r-md);padding:8px 10px;background:var(--paper-2);color:var(--ink)}
+
+details.notes{padding:14px 18px}
+details.notes summary{cursor:pointer;font:700 15px/1.3 var(--display);color:var(--ink)}
+.notes-body{display:flex;flex-direction:column;gap:16px;margin-top:14px}
+footer{font-size:12.5px;color:var(--ink-3);line-height:1.5;border-top:1px solid var(--rule);padding-top:14px}
+</style>
+
+<div class="wrap">
+
+<header class="stack" style="gap:16px">
+ <div class="label">Gastrointestinal block · Physiology · Lectures 1 &amp; 2</div>
+ <h1>General Principles of GI Physiology</h1>
+ <p class="idea">The gut wall runs itself: its smooth muscle keeps a <b>rhythm</b>, the enteric nervous system decides <b>what to do with it</b>, and outside nerves and hormones only <b>turn it up or down</b>.</p>
+ <div class="meta"><span><b>~40 min</b> reading (2,000 words)</span><span><b>8</b> sections</span><span><b>5</b> instruments to try</span><span><b>19</b> practice items</span></div>
+</header>
+
+<nav class="route" aria-label="Sections">
+ <div class="label">Route through the lecture</div>
+ <div class="stations">
+  <a href="#s1"><i>1</i>Wall &amp; muscle</a><span class="arr">→</span>
+  <a href="#s2"><i>2</i>Contraction</a><span class="arr">→</span>
+  <a href="#s3"><i>3</i>Electrical rhythm</a><span class="arr">→</span>
+  <a href="#s4"><i>4</i>Outside nerves</a><span class="arr">→</span>
+  <a href="#s5"><i>5</i>Enteric nervous system</a><span class="arr">→</span>
+  <a href="#s6"><i>6</i>Hormones</a><span class="arr">→</span>
+  <a href="#s7"><i>7</i>Reflexes</a><span class="arr">→</span>
+  <a href="#s8"><i>8</i>Movement &amp; blood flow</a>
+  <a class="alt" href="#check"><i>✓</i>Self-check</a>
+  <a class="alt" href="#practice"><i>?</i>Practice bank</a>
+ </div>
+</nav>
+
+<div class="panel howto">
+ <p><b>Read it alone or in a small group.</b> Each section opens with the question it answers. Work the instruments before reading the text under them.</p>
+ <p><b>Dotted words</b> show a plain-language definition on hover or tap. All of them are collected in the glossary at the end.</p>
+ <p><b>THINK boxes</b> are discussion prompts, not graded questions. Aim to understand the mechanism; the self-check and practice bank test recall and application.</p>
+ <p class="micro" style="grid-column:1/-1">Source: Physiology Team 445. <i>General principles of GIT physiology, Lectures 1 &amp; 2</i> [team lecture notes, 21 pp.]. Med445; 2025. Prepared with AI assistance from this source; not yet reviewed by a faculty member. Where the notes differ from standard textbooks, this page keeps the notes and says so.</p>
+</div>
+
+<!-- 1 -->
+<section class="sec" id="s1">
+ <h2><span class="no">1</span>The wall and its two muscle layers</h2>
+ <p class="intro-q">What is the gut wall built from, and why do two muscle layers make sense?</p>
+ <div class="panel inst">
+  <div>
+   <svg viewBox="0 0 420 250" role="img" aria-label="Cross-section of the GI wall, inner surface at the top">
+    <text x="12" y="16" font-size="11" font-weight="700" letter-spacing="1.4" fill="#4a5262">LUMEN</text>
+    <g class="layer" data-l="mucosa"><rect class="band" x="10" y="42" width="400" height="40" rx="4" fill="#f8eaf0" stroke="#efd2df"/>
+     <g fill="#f8eaf0" stroke="#efd2df"><rect x="22" y="22" width="16" height="36" rx="8"/><rect x="50" y="22" width="16" height="36" rx="8"/><rect x="78" y="22" width="16" height="36" rx="8"/><rect x="106" y="22" width="16" height="36" rx="8"/><rect x="134" y="22" width="16" height="36" rx="8"/><rect x="162" y="22" width="16" height="36" rx="8"/><rect x="190" y="22" width="16" height="36" rx="8"/><rect x="218" y="22" width="16" height="36" rx="8"/><rect x="246" y="22" width="16" height="36" rx="8"/><rect x="274" y="22" width="16" height="36" rx="8"/><rect x="302" y="22" width="16" height="36" rx="8"/><rect x="330" y="22" width="16" height="36" rx="8"/><rect x="358" y="22" width="16" height="36" rx="8"/><rect x="386" y="22" width="16" height="36" rx="8"/></g>
+     <line x1="10" x2="410" y1="78" y2="78" stroke="#8c1d4f" stroke-width="2.2"/>
+     <rect class="hit" x="10" y="20" width="400" height="62"/></g>
+    <g class="layer" data-l="submucosa"><rect class="band" x="10" y="84" width="400" height="40" rx="4" fill="#fbfaf7" stroke="#ebe7df"/>
+     <circle cx="70" cy="96" r="4" fill="#c23b2e"/><circle cx="82" cy="96" r="4" fill="#2e64b0"/><circle cx="270" cy="96" r="4" fill="#c23b2e"/><circle cx="282" cy="96" r="4" fill="#2e64b0"/>
+     <rect class="hit" x="10" y="84" width="400" height="22"/></g>
+    <g class="layer" data-l="meissner"><line x1="10" x2="410" y1="113" y2="113" stroke="#0f766c" stroke-width="1.2"/>
+     <g fill="#0f766c"><ellipse cx="40" cy="113" rx="9" ry="5"/><ellipse cx="140" cy="113" rx="9" ry="5"/><ellipse cx="240" cy="113" rx="9" ry="5"/><ellipse cx="340" cy="113" rx="9" ry="5"/></g>
+     <rect class="hit" x="10" y="106" width="400" height="18"/></g>
+    <g class="layer" data-l="circular"><rect class="band" x="10" y="126" width="400" height="46" rx="4" fill="#fcece9" stroke="#f1b9b1"/>
+     <g fill="none" stroke="#e3a59c" stroke-width="1.1"><circle cx="26" cy="138" r="5"/><circle cx="46" cy="138" r="5"/><circle cx="66" cy="138" r="5"/><circle cx="86" cy="138" r="5"/><circle cx="106" cy="138" r="5"/><circle cx="126" cy="138" r="5"/><circle cx="146" cy="138" r="5"/><circle cx="166" cy="138" r="5"/><circle cx="186" cy="138" r="5"/><circle cx="206" cy="138" r="5"/><circle cx="226" cy="138" r="5"/><circle cx="246" cy="138" r="5"/><circle cx="266" cy="138" r="5"/><circle cx="286" cy="138" r="5"/><circle cx="306" cy="138" r="5"/><circle cx="326" cy="138" r="5"/><circle cx="346" cy="138" r="5"/><circle cx="366" cy="138" r="5"/><circle cx="386" cy="138" r="5"/>
+     <circle cx="36" cy="159" r="5"/><circle cx="56" cy="159" r="5"/><circle cx="76" cy="159" r="5"/><circle cx="96" cy="159" r="5"/><circle cx="116" cy="159" r="5"/><circle cx="136" cy="159" r="5"/><circle cx="156" cy="159" r="5"/><circle cx="176" cy="159" r="5"/><circle cx="196" cy="159" r="5"/><circle cx="216" cy="159" r="5"/><circle cx="236" cy="159" r="5"/><circle cx="256" cy="159" r="5"/><circle cx="276" cy="159" r="5"/><circle cx="296" cy="159" r="5"/><circle cx="316" cy="159" r="5"/><circle cx="336" cy="159" r="5"/><circle cx="356" cy="159" r="5"/><circle cx="376" cy="159" r="5"/><circle cx="396" cy="159" r="5"/></g>
+     <rect class="hit" x="10" y="126" width="400" height="46"/></g>
+    <g class="layer on" data-l="auerbach"><line x1="10" x2="410" y1="180" y2="180" stroke="#0f766c" stroke-width="1.2"/>
+     <g fill="#0f766c"><ellipse cx="80" cy="180" rx="11" ry="6"/><ellipse cx="190" cy="180" rx="11" ry="6"/><ellipse cx="300" cy="180" rx="11" ry="6"/><ellipse cx="398" cy="180" rx="9" ry="6"/></g>
+     <rect class="band" x="10" y="172" width="400" height="16" rx="3" fill="none" stroke="none"/>
+     <rect class="hit" x="10" y="172" width="400" height="16"/></g>
+    <g class="layer" data-l="longitudinal"><rect class="band" x="10" y="188" width="400" height="34" rx="4" fill="#fcece9" stroke="#f1b9b1"/>
+     <g stroke="#e3a59c" stroke-width="1.1"><line x1="14" x2="406" y1="197" y2="197"/><line x1="14" x2="406" y1="205" y2="205"/><line x1="14" x2="406" y1="213" y2="213"/></g>
+     <rect class="hit" x="10" y="188" width="400" height="34"/></g>
+    <g class="layer" data-l="serosa"><rect class="band" x="10" y="224" width="400" height="14" rx="3" fill="#e6f3ec" stroke="#b7d9c5"/>
+     <rect class="hit" x="10" y="224" width="400" height="16"/></g>
+   </svg>
+   <p class="micro" style="margin-top:6px">Schematic drawn for this reading (not a source figure). Tap a layer, or use the buttons.</p>
+  </div>
+  <div class="info" aria-live="polite">
+   <div class="lbtns" role="group" aria-label="Wall layers">
+    <button class="chip" data-l="mucosa" aria-pressed="false">Mucosa</button><button class="chip" data-l="submucosa" aria-pressed="false">Submucosa</button><button class="chip" data-l="meissner" aria-pressed="false">Submucosal plexus</button><button class="chip" data-l="circular" aria-pressed="false">Circular</button><button class="chip" data-l="auerbach" aria-pressed="true">Myenteric plexus</button><button class="chip" data-l="longitudinal" aria-pressed="false">Longitudinal</button><button class="chip" data-l="serosa" aria-pressed="false">Serosa</button>
+   </div>
+   <div class="k" id="lk">Between the two muscle layers</div>
+   <h3 id="lt">Myenteric (Auerbach) plexus</h3>
+   <dl id="ld"><dt>Controls</dt><dd>Mainly movement (motility)</dd><dt>Contains</dt><dd>A linear chain of interconnecting neurons; abundant ICC pacemakers</dd><dt>See</dt><dd>Section 5</dd></dl>
+  </div>
+ </div>
+
+ <div class="read stack">
+  <p>From the lumen outward the wall is <b>mucosa → submucosa → circular muscle → longitudinal muscle → serosa</b>. Sparse bundles of {{t:dense|mucosal muscle}} lie in the deep mucosa. The two nerve networks sit at the two muscle boundaries: the submucosal plexus in the submucosa, the myenteric plexus between the muscle layers.</p>
+  <p>Its job is to supply the body with water, electrolytes and nutrients. That needs five things: <b>motility, secretion, digestion, absorption,</b> and <b>circulation</b> to carry absorbed material away. Local, nervous and hormonal systems control all five.</p>
+ </div>
+
+ <div class="vs">
+  <div class="tscroll"><table>
+   <thead><tr><th></th><th>Circular</th><th>Longitudinal</th></tr></thead>
+   <tbody>
+    <tr><td class="cue">Build</td><td>Thicker, more powerful</td><td>Thinner, less powerful</td></tr>
+    <tr><td class="cue">{{t:gap|Gap junctions}}</td><td>More</td><td>Fewer</td></tr>
+    <tr><td class="cue">Contraction</td><td>Lumen <span class="dn">↓</span> diameter, segment <span class="up">↑</span> length</td><td>Segment shortens, lumen widens</td></tr>
+    <tr><td class="cue">ENS motor input</td><td>Excitatory + inhibitory</td><td>Mainly excitatory</td></tr>
+    <tr><td class="cue">Ca²⁺ source</td><td>Intracellular release</td><td>Influx from outside</td></tr>
+   </tbody></table></div>
+  <div class="tscroll"><table>
+   <thead><tr><th></th><th>{{t:unitary|Unitary}}</th><th>{{t:multiunit|Multiunit}}</th></tr></thead>
+   <tbody>
+    <tr><td class="cue">Wiring</td><td>100–1000 fibers in sheets; many gap junctions; an AP spreads in all directions</td><td>Each fiber contracts independently</td></tr>
+    <tr><td class="cue">Trigger</td><td>Spontaneous; responds to stretch without nerves or hormones</td><td>Mainly nerve signals; ignores stretch</td></tr>
+    <tr><td class="cue">Where</td><td>Stomach, intestine, bile ducts, ureters, uterus, blood vessels</td><td>Esophagus, gallbladder (per notes); iris, ciliary, piloerector</td></tr>
+   </tbody></table></div>
+ </div>
+ <div class="co think"><span class="tag">THINK</span><p>A drug blocks gap junctions. Which layer would you expect to lose more of its coordinated contraction, and what would happen to how a contraction spreads across a sheet of {{t:unitary|unitary}} muscle?</p></div>
+</section>
+
+<!-- 2 -->
+<section class="sec" id="s2">
+ <h2><span class="no">2</span>How a smooth muscle cell contracts</h2>
+ <p class="intro-q">What turns a Ca²⁺ signal into force, and how can a sphincter stay shut for hours?</p>
+ <div class="panel ca">
+  <figure><img src="{{IMG:cam}}" alt="Diagram of the Ca2+, calmodulin and MLCK pathway, steps 1 to 5" width="240" height="295">
+   <figcaption>Fig 1. Ca²⁺–calmodulin–MLCK pathway, steps 1–5. As reproduced in the source notes, p. 10 (original source not credited there).</figcaption></figure>
+  <div class="stack" style="gap:10px">
+   <ol class="steps" id="steps">
+    <li class="on">Intracellular Ca²⁺ rises: entry from outside, or release from the {{t:sr|sarcoplasmic reticulum}}</li>
+    <li>Ca²⁺ binds {{t:cam|calmodulin}}</li>
+    <li>Ca²⁺–calmodulin activates {{t:mlck|myosin light chain kinase}}</li>
+    <li>MLCK phosphorylates the myosin light chains, raising myosin ATPase activity</li>
+    <li>Active cross-bridges slide along actin: tension</li>
+   </ol>
+   <div style="display:flex;gap:8px"><button class="btn ghost" id="prev">Back</button><button class="btn" id="next">Next step</button></div>
+  </div>
+ </div>
+ <div class="read stack">
+  <p>Force leaves the cell through {{t:dense|dense bodies}}: actin filaments anchor to them, and dense bodies of neighbouring cells are bridged by protein, so force passes from cell to cell. Fibers are 200–500 µm long and 2–10 µm wide, packed up to 1000 per bundle and coupled by gap junctions. Each layer therefore acts as a {{t:syncytium|syncytium}}.</p>
+ </div>
+ <div class="co trap"><span class="tag">TRAP</span><span>What stops actin binding myosin at rest is the <b>myosin light chain</b> (the doctor's question). Smooth muscle switches on at the myosin, via MLCK.</span></div>
+ <div class="tscroll"><table>
+  <thead><tr><th></th><th>{{t:phasic|Phasic}} (rhythmical)</th><th>{{t:tonic|Tonic}} (maintained)</th></tr></thead>
+  <tbody>
+   <tr><td class="cue">Pattern</td><td>Contract, relax, repeat</td><td>Held for minutes to hours; <b>not tied to slow waves</b></td></tr>
+   <tr><td class="cue">Where</td><td>Esophagus, gastric antrum, small intestine</td><td>Orad stomach; lower esophageal, ileocecal, internal anal sphincters</td></tr>
+   <tr><td class="cue">Caused by</td><td>Spikes on slow-wave peaks (Section 3)</td><td><b>Repetitive spikes · hormones · continuous Ca²⁺ entry</b> (no membrane-potential change)</td></tr>
+  </tbody></table></div>
+ <p class="micro">Doctor's note: tone is not <i>directly</i> tied to slow waves, but a slow wave can still trigger the spikes that sustain it.</p>
+ <div class="co think"><span class="tag">THINK</span><p>Circular muscle relies more on internal Ca²⁺ release, longitudinal more on influx. If a drug blocked membrane Ca²⁺ channels, which layer would weaken more, and would the gut tend to narrow or to shorten?</p></div>
+</section>
+
+<!-- 3 -->
+<section class="sec" id="s3">
+ <h2><span class="no">3</span>The electrical rhythm</h2>
+ <p class="intro-q">If slow waves never cause contraction on their own, why does every gut contraction follow their beat?</p>
+ <div class="panel sim">
+  <div class="simbar">
+   <div class="grp" role="group" aria-label="Gut region"><span class="gl">Region</span>
+    <button class="chip" data-f="3" aria-pressed="false">Stomach body</button><button class="chip" data-f="8.5" aria-pressed="false">Terminal ileum</button><button class="chip" data-f="12" aria-pressed="true">Duodenum</button></div>
+   <div class="grp" role="group" aria-label="Input"><span class="gl">Input</span>
+    <button class="chip t2" data-s="-1" aria-pressed="false">Norepinephrine · sympathetic</button><button class="chip" data-s="0" aria-pressed="false">Rest</button><button class="chip t1" data-s="1" aria-pressed="true">Stretch · ACh · parasympathetic</button></div>
+   <div class="grp"><label class="gl" for="stim">Fine-tune</label><input id="stim" type="range" min="-100" max="100" value="100"></div>
+  </div>
+  <canvas id="trace" width="1000" height="230" aria-label="Membrane potential trace over 30 seconds"></canvas>
+  <div class="read-out">
+   <div class="ro"><div class="k">Slow waves</div><div class="v" id="o-f">12 /min</div></div>
+   <div class="ro"><div class="k">Baseline · peak</div><div class="v" id="o-v">−43 · −36 mV</div></div>
+   <div class="ro"><div class="k">Spikes per wave</div><div class="v" id="o-s">5</div></div>
+   <div class="ro"><div class="k">Ca²⁺ entry</div><div class="v yes" id="o-c">At peaks</div></div>
+   <div class="ro"><div class="k">Contraction</div><div class="v yes" id="o-k">Rhythmic</div></div>
+  </div>
+  <p class="micro">Teaching model built from the lecture's numbers (RMP −50 to −60 mV, threshold −40 mV, slow waves 5–15 mV at 3, 8–9 and 12 per minute). Not recorded data; spike counts are illustrative.</p>
+ </div>
+ <div class="tscroll"><table>
+  <thead><tr><th></th><th>{{t:slow|Slow waves}} (basic electrical rhythm)</th><th>{{t:spike|Spike potentials}}</th></tr></thead>
+  <tbody>
+   <tr><td class="cue">What</td><td>Oscillating {{t:rmp|RMP}}, cause unknown; <b>not action potentials</b></td><td><b>True action potentials</b>, firing when the membrane rises above <b>−40 mV</b></td></tr>
+   <tr><td class="cue">Ions</td><td>Na⁺ entry, little Ca²⁺ → no contraction alone</td><td>Mostly Ca²⁺ (some Na⁺) through slow Ca²⁺–Na⁺ channels → contraction</td></tr>
+   <tr><td class="cue">Numbers</td><td>5–15 mV; 3/min stomach body, 12/min duodenum, 8–9/min terminal ileum</td><td>1–10 per second; 10–20 ms each, 10–40× longer than a large-nerve AP</td></tr>
+   <tr><td class="cue">Source</td><td>{{t:icc|Interstitial cells of Cajal}}, the GI pacemaker, networked between the muscle layers</td><td>Slow-wave peaks; higher peak → more spikes</td></tr>
+  </tbody></table></div>
+ <div class="read stack">
+  <p>So the slow wave sets the <b>timing</b> and the spikes deliver the <b>Ca²⁺</b>. Anything that depolarizes the membrane (stretch, acetylcholine from parasympathetic nerves, some GI hormones) lifts slow-wave peaks over threshold. Norepinephrine, epinephrine and sympathetic stimulation hyperpolarize it and silence the spikes. Per the notes, parasympathetic input also raises slow-wave amplitude and frequency, and sympathetic input lowers them.</p>
+ </div>
+ <div class="co why"><span class="tag">NOTE</span><span>Standard texts (eg Costanzo) say slow-wave frequency is intrinsic to each region and not changed by nerves; nerves mainly change amplitude and spike firing. The model above holds frequency at each region's value, since the notes give no size for the nerve effect.</span></div>
+ <div class="co think"><span class="tag">THINK</span><p>Stretch both the stomach body and the duodenum in the simulator. Which can contract more times per minute, and why can no amount of stimulation push it past that limit?</p></div>
+</section>
+
+<!-- 4 -->
+<section class="sec" id="s4">
+ <h2><span class="no">4</span>Nerves from outside</h2>
+ <p class="intro-q">Which outside nerves reach which part of the tube, and what do they do there?</p>
+ <div class="panel cov">
+  <div class="covscroll"><svg viewBox="0 0 760 210" role="img" aria-label="Autonomic coverage along the GI tract">
+   <g font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#1d2330">
+    <g fill="#fbfaf7" stroke="#ddd8ce"><rect x="100" y="20" width="90" height="34" rx="6"/><rect x="194" y="20" width="110" height="34" rx="6"/><rect x="308" y="20" width="56" height="34" rx="6"/><rect x="368" y="20" width="160" height="34" rx="6"/><rect x="532" y="20" width="96" height="34" rx="6"/><rect x="632" y="20" width="96" height="34" rx="6"/></g>
+    <g text-anchor="middle" font-weight="700"><text x="145" y="41">Esophagus</text><text x="249" y="41">Stomach</text><text x="336" y="41">Pancreas</text><text x="448" y="41">Small intestine</text><text x="580" y="35">Large int.</text><text x="580" y="49" font-weight="400" font-size="11">first half</text><text x="680" y="35">Large int.</text><text x="680" y="49" font-weight="400" font-size="11">distal + anus</text></g>
+    <text x="8" y="88" font-weight="800" fill="#2e64b0">Vagus</text><text x="8" y="102" font-size="11" fill="#4a5262">cranial</text>
+    <rect x="100" y="78" width="528" height="16" rx="8" fill="#2e64b0"/>
+    <text x="8" y="126" font-weight="800" fill="#2e64b0">Pelvic</text><text x="8" y="140" font-size="11" fill="#4a5262">S2–S4</text>
+    <rect x="632" y="116" width="96" height="16" rx="8" fill="#2e64b0"/>
+    <text x="8" y="168" font-weight="800" fill="#b0560f">Sympathetic</text><text x="8" y="182" font-size="11" fill="#4a5262">T5–L2</text>
+    <rect x="100" y="158" width="628" height="16" rx="8" fill="#b0560f"/>
+    <text x="414" y="200" text-anchor="middle" font-size="11.5" fill="#4a5262">via celiac, superior mesenteric and inferior mesenteric ganglia · postganglionic fibers release norepinephrine</text>
+    <text x="364" y="112" text-anchor="middle" font-size="11.5" fill="#4a5262">postganglionic neurons sit in the myenteric and submucosal plexuses</text>
+   </g></svg></div>
+  <p class="micro">Schematic drawn for this reading from the lecture text (not a source figure). Bar lengths show regions supplied, not fiber numbers.</p>
+ </div>
+ <div class="vs">
+  <div class="co" style="background:var(--paper);border:1.5px solid #2e64b0"><span class="tag" style="background:var(--t1)">PARA</span><span><b>General increase in activity of the whole ENS.</b> Pelvic nerves also execute the defecation reflexes.</span></div>
+  <div class="co" style="background:var(--paper);border:1.5px solid #b0560f"><span class="tag" style="background:var(--t2)">SYMP</span><span><b>Inhibits GI smooth muscle</b> (except mucosal muscle). Strong stimulation can stop food moving through the tract.</span></div>
+ </div>
+ <div class="read stack">
+  <p>Traffic also runs the other way. Afferent fibers, with cell bodies in the ENS or in dorsal root ganglia, respond to mucosal irritation, excessive distention and specific chemicals. They can excite or inhibit movement and secretion. <b>About 80% of vagal fibers are afferent</b>: they carry gut signals to the medulla, which answers through the vagus in {{t:vagovagal|vagovagal reflexes}}.</p>
+ </div>
+ <div class="co think"><span class="tag">THINK</span><p>A spinal injury damages S2–S4 but spares the vagus. Using the map, which functions would you expect to fail, and why could gastric motility still be normal?</p></div>
+</section>
+
+<!-- 5 -->
+<section class="sec" id="s5">
+ <h2><span class="no">5</span>The enteric nervous system</h2>
+ <p class="intro-q">How can the gut run without the brain, and how is the work split between its two plexuses?</p>
+ <div class="read stack">
+  <p>The {{t:ens|ENS}} lies entirely in the gut wall from esophagus to anus and holds about <b>100 million neurons</b>, as many as the spinal cord. It works on its own; outside nerves only enhance or inhibit it. Its sensory endings feed both plexuses and also send fibers to the {{t:prevert|prevertebral ganglia}}, the spinal cord and, via the vagus, the brain stem. They can drive reflexes entirely inside the wall.</p>
+ </div>
+ <div class="tscroll"><table>
+  <thead><tr><th></th><th>{{t:myenteric|Myenteric (Auerbach)}}</th><th>{{t:submucosal|Submucosal (Meissner)}}</th></tr></thead>
+  <tbody>
+   <tr><td class="cue">Where</td><td>Outer; between longitudinal and circular layers</td><td>Inner; in the submucosa</td></tr>
+   <tr><td class="cue">Runs</td><td><b>Motility</b></td><td><b>Secretion</b> and <b>local blood flow</b></td></tr>
+   <tr><td class="cue">Effects</td><td><span class="up">↑</span> tone · <span class="up">↑</span> intensity and rate of rhythmic contraction · <span class="up">↑</span> conduction velocity</td><td>Local secretion · local absorption · submucosal-muscle contraction that folds the mucosa</td></tr>
+   <tr><td class="cue">Also</td><td>Inhibitory motor neurons too (eg pyloric, ileocecal sphincters)</td><td>—</td></tr>
+  </tbody></table></div>
+ <div class="co hook"><span class="tag">HOOK</span><span><b class="r">M</b>yenteric → <b class="r">M</b>otility; <b class="r">S</b>ubmucosal → <b class="r">S</b>ecretion.</span></div>
+ <div class="tscroll"><table>
+  <thead><tr><th>Transmitter</th><th>Smooth muscle</th><th>Secretion</th><th>Role in ENS</th></tr></thead>
+  <tbody>
+   <tr><td class="cue">Acetylcholine</td><td>Contracts wall, relaxes sphincters</td><td><span class="up">↑</span> salivary, gastric, pancreatic</td><td>Excitatory motor; {{t:secretomotor|secretomotor}}</td></tr>
+   <tr><td class="cue">Substance P</td><td>Contracts (cosecreted with ACh)</td><td><span class="up">↑</span> salivary</td><td>Excitatory motor</td></tr>
+   <tr><td class="cue">Norepinephrine</td><td>Relaxes wall, contracts sphincters</td><td><span class="up">↑</span> salivary</td><td>Adrenergic neurons</td></tr>
+   <tr><td class="cue">VIP</td><td>Relaxes</td><td><span class="up">↑</span> intestinal, pancreatic</td><td>Secretomotor; inhibitory motor</td></tr>
+   <tr><td class="cue">GRP (bombesin)</td><td>—</td><td><span class="up">↑</span> gastrin</td><td>Gastric mucosa neurons</td></tr>
+   <tr><td class="cue">Enkephalins</td><td>Contracts</td><td><span class="dn">↓</span> intestinal</td><td>Opiates</td></tr>
+   <tr><td class="cue">Neuropeptide Y</td><td>Relaxes</td><td><span class="dn">↓</span> intestinal</td><td>—</td></tr>
+   <tr><td class="cue">Histamine</td><td>—</td><td>—</td><td>Secretomotor</td></tr>
+   <tr><td class="cue">ATP, NO</td><td>Suppress contraction</td><td>—</td><td>Inhibitory motor</td></tr>
+  </tbody></table></div>
+ <p class="micro">Secretomotor neurons release water, electrolytes and mucus from the {{t:crypts|crypts of Lieberkühn}}. The notes stress that the specific roles of many GI transmitters are still not well known.</p>
+ <div class="co think"><span class="tag">THINK</span><p>A segment of intestine is transplanted, so it has lost every outside nerve. What should it still be able to do, and which responses from Section 4 would be missing?</p></div>
+</section>
+
+<!-- 6 -->
+<section class="sec" id="s6">
+ <h2><span class="no">6</span>Hormones</h2>
+ <p class="intro-q">Which hormone answers which signal from the meal?</p>
+ <div class="read"><p>Endocrine cells in the pancreas and in the mucosa and submucosa of the stomach and intestine release hormones that act on secretory cells, smooth muscle and sphincters. <b>All GI hormones are peptides.</b> Pick a stimulus to see which hormones respond to it.</p></div>
+ <div class="filters" role="group" aria-label="Filter hormones by stimulus">
+  <button class="chip" data-st="all" aria-pressed="true">All</button><button class="chip" data-st="protein" aria-pressed="false">Protein</button><button class="chip" data-st="fat" aria-pressed="false">Fatty acids</button><button class="chip" data-st="acid" aria-pressed="false">Acid</button><button class="chip" data-st="glucose" aria-pressed="false">Oral glucose</button><button class="chip" data-st="distention" aria-pressed="false">Distention</button><button class="chip" data-st="nerve" aria-pressed="false">Nerve / vagal</button>
+ </div>
+ <div class="tscroll hf" id="hf"><table>
+  <thead><tr><th>Hormone</th><th>Released by</th><th>Responds to</th><th>Stimulates</th><th>Inhibits</th></tr></thead>
+  <tbody>
+   <tr class="h" data-st="protein distention nerve"><td><span class="hname">Gastrin</span><div class="micro">doctor: "most common"</div></td><td><span class="cell">G</span>antrum, duodenum, jejunum</td><td>Protein; gastric distention; vagal (GRP); food</td><td><b>Gastric H⁺ secretion</b>; gastric mucosal growth</td><td>—</td></tr>
+   <tr class="h" data-st="protein fat acid"><td><span class="hname">CCK</span></td><td><span class="cell">I</span>duodenum, jejunum, ileum</td><td>Protein; fatty acids; acids</td><td>Pancreatic HCO₃⁻ + enzymes; gallbladder contraction; {{t:oddi|sphincter of Oddi}} relaxation; exocrine pancreas and gallbladder growth</td><td><b>Gastric emptying</b></td></tr>
+   <tr class="h" data-st="fat acid"><td><span class="hname">Secretin</span></td><td><span class="cell">S</span>duodenum, jejunum, ileum</td><td>Acid and fatty acids in the duodenum</td><td>Pepsin; pancreatic and biliary HCO₃⁻</td><td>Gastric H⁺; gastrin's trophic effect</td></tr>
+   <tr class="h" data-st="protein fat glucose"><td><span class="hname">GIP</span><div class="micro">glucose-dependent insulinotropic peptide</div></td><td><span class="cell">K</span>duodenum, jejunum</td><td>Amino acids; fatty acids; <b>oral glucose</b></td><td>Insulin from pancreatic β cells</td><td>Gastric H⁺</td></tr>
+   <tr class="h" data-st="fat acid nerve"><td><span class="hname">Motilin</span></td><td><span class="cell">M</span>duodenum, jejunum</td><td>Fatty acids; acid; nerve</td><td>Gastric and intestinal motility; <b>starts the MMC</b></td><td>—</td></tr>
+  </tbody></table></div>
+ <div class="co think"><span class="tag">THINK</span><p>Filter by fatty acids. Four hormones respond, and their effects on the stomach do not all point the same way. Which ones slow the stomach down, which one speeds it up, and what might explain that?</p></div>
+</section>
+
+<!-- 7 -->
+<section class="sec" id="s7">
+ <h2><span class="no">7</span>Reflexes</h2>
+ <p class="intro-q">How far does a signal travel before the gut answers it?</p>
+ <div class="panel" style="padding:14px 16px;overflow-x:auto">
+  <svg viewBox="0 0 900 250" style="width:100%;min-width:680px;height:auto;display:block" role="img" aria-label="Three reflex routes of increasing length">
+   <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8c1d4f"/></marker></defs>
+   <g font-family="Inter,system-ui,sans-serif" fill="#1d2330">
+    <rect x="20" y="200" width="860" height="34" rx="8" fill="#f8eaf0" stroke="#efd2df"/><text x="450" y="222" text-anchor="middle" font-size="13" font-weight="700" fill="#6b1239">GUT WALL (enteric nervous system)</text>
+    <g fill="none" stroke="#8c1d4f" stroke-width="2" marker-end="url(#ah)"><path d="M80 200 C80 160 200 160 200 196"/><path d="M370 200 V120 H520 V196"/><path d="M660 200 V40 H840 V196"/></g>
+    <rect x="390" y="100" width="110" height="34" rx="8" fill="#fff" stroke="#8c1d4f" stroke-width="1.5"/><text x="445" y="114" text-anchor="middle" font-size="11.5" font-weight="700">Prevertebral</text><text x="445" y="128" text-anchor="middle" font-size="11.5" font-weight="700">ganglia</text>
+    <rect x="680" y="22" width="140" height="34" rx="8" fill="#fff" stroke="#8c1d4f" stroke-width="1.5"/><text x="750" y="36" text-anchor="middle" font-size="11.5" font-weight="700">Spinal cord /</text><text x="750" y="50" text-anchor="middle" font-size="11.5" font-weight="700">brain stem</text>
+    <text x="140" y="146" text-anchor="middle" font-size="15" font-weight="800" fill="#6b1239">Local</text>
+    <text x="445" y="88" text-anchor="middle" font-size="15" font-weight="800" fill="#6b1239">Short</text>
+    <text x="750" y="14" text-anchor="middle" font-size="15" font-weight="800" fill="#6b1239">Long</text>
+   </g></svg>
+ </div>
+ <div class="vs" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+  <div class="panel" style="padding:12px 14px"><h3>Local · within the wall</h3><p class="small" style="margin-top:4px">Control secretion, peristalsis, mixing contractions and local inhibition.</p></div>
+  <div class="panel" style="padding:12px 14px"><h3>Short · via prevertebral ganglia</h3><p class="small" style="margin-top:4px"><b>Gastrocolic</b>: stomach → colon, <span class="up">↑</span> colonic motility (evacuation).<br><b>Enterogastric</b>: colon and small intestine → stomach, <span class="dn">↓</span> gastric motility and secretion.<br><b>Colonoileal</b>: colon → ileum, <span class="dn">↓</span> ileal emptying into colon.</p></div>
+  <div class="panel" style="padding:12px 14px"><h3>Long · via spinal cord or brain stem</h3><p class="small" style="margin-top:4px"><b>Vagovagal</b>: stomach and duodenum → brain stem → stomach; gastric motility and secretion.<br><b>Defecation</b>: colon and rectum → spinal cord → strong colonic, rectal, abdominal contractions.<br><b>Pain</b>: general inhibition of the whole tract.</p></div>
+ </div>
+ <div class="co trap"><span class="tag">TRAP</span><span>Defecation is a <b>long</b> reflex, not a short one: it routes through the spinal cord. (A lecture MCQ.) Some textbooks use "short" for reflexes inside the wall; these notes use it for the prevertebral-ganglia route.</span></div>
+ <div class="co think"><span class="tag">THINK</span><p>Why would pain inhibit the entire GI tract rather than just the painful segment? Consider what only a long reflex can reach.</p></div>
+</section>
+
+<!-- 8 -->
+<section class="sec" id="s8">
+ <h2><span class="no">8</span>Movement and blood flow</h2>
+ <p class="intro-q">How does the gut mix, move and clear its contents, and how does blood flow keep up?</p>
+ <div class="mv">
+  <div class="panel mvc"><h3>{{t:segmentation|Segmentation}} · mixing</h3>
+   <svg viewBox="0 0 300 70" aria-hidden="true"><rect x="0" y="20" width="300" height="30" fill="#fbfaf7"/>
+    <g fill="#fcece9" stroke="#c23b2e" stroke-width="1.2"><rect class="sa" x="40" y="10" width="14" height="50" rx="7"/><rect class="sb" x="100" y="10" width="14" height="50" rx="7"/><rect class="sa" x="160" y="10" width="14" height="50" rx="7"/><rect class="sb" x="220" y="10" width="14" height="50" rx="7"/></g>
+    <line x1="0" x2="300" y1="20" y2="20" stroke="#c23b2e"/><line x1="0" x2="300" y1="50" y2="50" stroke="#c23b2e"/></svg>
+   <p class="small">Alternate rings of circular muscle contract at the middle of the chyme, relax, and re-form between the previous ones. Little or no net movement. Blends juices with chyme and brings digestion products to the absorptive surface. Triggered by distention; <b>not propagated</b>.</p>
+  </div>
+  <div class="panel mvc"><h3>{{t:peristalsis|Peristalsis}} · propulsion</h3>
+   <svg viewBox="0 0 300 70" aria-hidden="true"><line x1="0" x2="300" y1="20" y2="20" stroke="#c23b2e"/><line x1="0" x2="300" y1="50" y2="50" stroke="#c23b2e"/>
+    <g class="pr"><rect x="30" y="10" width="12" height="50" rx="6" fill="#fcece9" stroke="#c23b2e" stroke-width="1.2"/><ellipse cx="76" cy="35" rx="26" ry="12" fill="#f7efd9" stroke="#7a5a12"/></g>
+    <text x="4" y="66" font-size="9" fill="#6b717c" font-family="Inter,sans-serif">ORAD</text><text x="296" y="66" font-size="9" fill="#6b717c" text-anchor="end" font-family="Inter,sans-serif">CAUDAD</text></svg>
+   <p class="small">A ring forms on the {{t:orad|orad}} side of the distended segment and travels caudad 5–10 cm. Behind the bolus, circular contracts and longitudinal relaxes; ahead, longitudinal contracts and circular relaxes. Triggered by distention or mucosal irritation. <b>Needs the myenteric plexus</b>; {{t:atropine|atropine}} depresses it.</p>
+  </div>
+ </div>
+ <figure style="max-width:420px"><img src="{{IMG:segment}}" alt="Segmentation: two rows of intestine with alternating constrictions pushing contents back and forth" width="420" height="216">
+  <figcaption>Fig 2. Segmentation: alternating sets of constrictions. As reproduced in the source notes, p. 17 (original source not credited there).</figcaption></figure>
+ <div class="panel" style="padding:14px 16px;display:flex;flex-direction:column;gap:10px">
+  <h3>{{t:mmc|Migrating motor complex}} · housekeeping between meals</h3>
+  <div class="phases"><div class="ph"><b>Phase 1</b>quiescence</div><div class="ph"><b>Phase 2</b>irregular electrical and mechanical activity</div><div class="ph p3"><b>Phase 3</b>burst of regular activity</div><div class="loop">↻ every 90 min</div></div>
+  <p class="small">During <b>fasting</b>, cycles sweep from the stomach to the distal ileum at 5 cm/min. They are initiated by <b>motilin</b>, come with ↑ gastric, bile and pancreatic secretion, and clear the stomach and small intestine of leftover contents. Phase boxes are not drawn to scale; the notes give no phase durations.</p>
+ </div>
+ <div class="panel" style="padding:14px 16px;display:flex;flex-direction:column;gap:10px">
+  <h3>{{t:splanchnic|Splanchnic circulation}}</h3>
+  <div class="flow"><span class="s">Aorta</span><span class="a">→</span><span class="s">Celiac trunk: left gastric, splenic, common hepatic</span><span class="a">→</span><span class="s">Gut, spleen, pancreas</span><span class="a">→</span><span class="s k">Portal vein</span><span class="a">→</span><span class="s">Liver sinusoids</span><span class="a">→</span><span class="s">Hepatic veins</span><span class="a">→</span><span class="s">Vena cava</span></div>
+  <p class="small">Flow tracks local activity. <span class="up">↑</span> by most peptide hormones (CCK, VIP, gastrin, secretin), {{t:kinins|kinins}} (kallidin, bradykinin), falling O₂ via {{t:adenosine|adenosine}} (+50–100%), and parasympathetic stimulation alongside secretion. <span class="dn">↓</span> by sympathetic stimulation, until local metabolic vasodilators from falling O₂ override it and flow returns to normal.</p>
+ </div>
+ <div class="co think"><span class="tag">THINK</span><p>Why is it useful that metabolic vasodilation can override sympathetic constriction in the gut wall? What might happen to the mucosa if it could not?</p></div>
+</section>
+
+<!-- self-check -->
+<section class="sec" id="check">
+ <h2><span class="no">✓</span>Self-check</h2>
+ <p class="small">Quick confidence check. Tap a card to reveal it.</p>
+ <div class="cards">
+  <button class="card" aria-expanded="false"><span>Which cells generate slow waves?</span><span class="ans" hidden>Interstitial cells of Cajal, the GI pacemaker.</span><span class="hint">Tap to reveal</span></button>
+  <button class="card" aria-expanded="false"><span>Above what voltage do spikes fire?</span><span class="ans" hidden>About −40 mV (RMP is −50 to −60 mV).</span><span class="hint">Tap to reveal</span></button>
+  <button class="card" aria-expanded="false"><span>Three causes of tonic contraction?</span><span class="ans" hidden>Repetitive spike potentials, hormones, continuous Ca²⁺ entry.</span><span class="hint">Tap to reveal</span></button>
+  <button class="card" aria-expanded="false"><span>Slow-wave rate in stomach body, duodenum, terminal ileum?</span><span class="ans" hidden>3, 12 and 8–9 per minute.</span><span class="hint">Tap to reveal</span></button>
+  <button class="card" aria-expanded="false"><span>What share of vagal fibers is afferent?</span><span class="ans" hidden>About 80%.</span><span class="hint">Tap to reveal</span></button>
+  <button class="card" aria-expanded="false"><span>Which hormone starts the MMC?</span><span class="ans" hidden>Motilin, during fasting.</span><span class="hint">Tap to reveal</span></button>
+ </div>
+</section>
+
+<!-- practice -->
+<section class="sec" id="practice">
+ <h2><span class="no">?</span>Practice bank</h2>
+ <div class="qtools"><p class="small" style="max-width:62ch">Seventeen single-best-answer items and two short answers, each tagged to one objective (O1–O13, listed in the notes below). Pick an option to see why each answer is right or wrong.</p><div class="score" id="score">0 / 17 answered · 0 correct</div></div>
+ {{QUIZ}}
+ {{SHORT}}
+</section>
+
+<section class="sec" id="glossary">
+ <h2><span class="no">G</span>Glossary</h2>
+ {{GLOSSARY}}
+</section>
+
+<div class="panel"><details class="notes"><summary>Objectives, coverage and source notes</summary>
+ <div class="notes-body">
+  {{OBJTABLE}}
+  {{BLUEPRINT}}
+  <div class="stack" style="gap:8px"><h3>Where the notes differ from standard texts</h3>
+   <ul class="small" style="margin:0;padding-left:20px">
+    <li>Slow-wave frequency changed by autonomic nerves (notes) vs intrinsic and nerve-independent (standard texts). Section 3.</li>
+    <li>Esophagus and gallbladder listed as multiunit (notes); standard texts treat GI smooth muscle as mainly unitary. Section 1.</li>
+    <li>"Short reflex" = gut → prevertebral ganglia (notes, Guyton's second type); some texts use "short" for reflexes within the wall. Section 7.</li>
+    <li>The SAQ "4 basic events" while the slide lists five requirements; circulation is the transport step. Section 1.</li>
+    <li>The notes warn the male lecturer changed this year, so "last years" doctor's notes may not apply.</li>
+   </ul></div>
+  <p class="small">Practice items were drafted with AI assistance for formative self-study and checked against the source notes and the item-writing flaw checklist. Any summative use needs review by content experts and, ideally, piloting and item analysis. Keys follow the source notes; no textbook was supplied to check against.</p>
+ </div></details></div>
+
+<footer>Built with the <i>reading-material-generator</i> and <i>exam-question-writer</i> skills (AI Skills Without Borders) in the Atlas Lecture Maps palette. Schematics are drawn for this reading; Figs 1–2 are reproduced from the source notes for personal study.</footer>
+</div>
+<div id="tip" hidden></div>
+
+<script>
+(function(){
+ // tooltips
+ const tip=document.getElementById('tip');let pinned=null;
+ function show(el){tip.innerHTML='<b>'+el.dataset.name+'</b>'+el.dataset.def;tip.hidden=false;const r=el.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight;
+  let x=Math.min(Math.max(12,r.left),window.innerWidth-w-12),y=r.bottom+8;if(y+h>window.innerHeight-8)y=r.top-h-8;tip.style.left=x+'px';tip.style.top=y+'px'}
+ function hide(){tip.hidden=true;pinned=null}
+ document.querySelectorAll('.term').forEach(el=>{el.addEventListener('mouseenter',()=>show(el));el.addEventListener('mouseleave',()=>{if(pinned!==el)hide()});
+  el.addEventListener('focus',()=>show(el));el.addEventListener('blur',hide);el.addEventListener('click',e=>{e.preventDefault();if(pinned===el){hide()}else{pinned=el;show(el)}})});
+ window.addEventListener('scroll',()=>{if(!tip.hidden)hide()},{passive:true});
+
+ // wall explorer
+ const L={mucosa:["Innermost","Mucosa","Lining epithelium and glands","Sparse mucosal muscle (muscularis mucosae) in its deep layer","—"],
+  submucosa:["Second layer","Submucosa","Submucosal glands, arteries and veins","Holds the submucosal (Meissner) plexus","Section 5"],
+  meissner:["Inside the submucosa","Submucosal (Meissner) plexus","Mainly secretion and local blood flow","Inner ENS plexus","Section 5"],
+  circular:["Inner muscle coat","Circular muscle","Narrows the lumen and lengthens the segment","Thicker; more gap junctions; excitatory + inhibitory ENS input","Above"],
+  auerbach:["Between the two muscle layers","Myenteric (Auerbach) plexus","Mainly movement (motility)","A linear chain of interconnecting neurons; abundant ICC pacemakers","Section 5"],
+  longitudinal:["Outer muscle coat","Longitudinal muscle","Shortens the segment and widens the lumen","Thinner; fewer gap junctions; mainly excitatory ENS input","Above"],
+  serosa:["Outermost","Serosa","Covers the gut","Visceral peritoneum","—"]};
+ const keys=['Does','Contains','See'];
+ function pick(id){const d=L[id];document.getElementById('lk').textContent=d[0];document.getElementById('lt').textContent=d[1];
+  document.getElementById('ld').innerHTML=keys.map((k,i)=>'<dt>'+k+'</dt><dd>'+d[i+2]+'</dd>').join('');
+  document.querySelectorAll('.layer').forEach(g=>g.classList.toggle('on',g.dataset.l===id));
+  document.querySelectorAll('.lbtns .chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===id))}
+ document.querySelectorAll('.layer').forEach(g=>g.addEventListener('click',()=>pick(g.dataset.l)));
+ document.querySelectorAll('.lbtns .chip').forEach(b=>b.addEventListener('click',()=>pick(b.dataset.l)));
+ pick('auerbach');
+
+ // Ca stepper
+ const st=[...document.querySelectorAll('#steps li')];let si=0;
+ function setStep(i){si=(i+st.length)%st.length;st.forEach((li,k)=>li.classList.toggle('on',k===si));document.getElementById('next').textContent=si===st.length-1?'Start again':'Next step'}
+ document.getElementById('next').onclick=()=>setStep(si+1);document.getElementById('prev').onclick=()=>setStep(si-1);
+ st.forEach((li,k)=>li.addEventListener('click',()=>setStep(k)));
+
+ // simulator
+ const cv=document.getElementById('trace'),cx=cv.getContext('2d');let F=12,S=1;
+ const css=getComputedStyle(document.documentElement),C=n=>css.getPropertyValue(n).trim();
+ function model(){const base=-55+12*S, amp=S>=0?5+2.5*S:5+2*S, f=F, peak=base+amp;
+  const over=peak-(-40), n=over>0?Math.max(1,Math.min(10,Math.round(over*0.7))):0;return {base,amp,f,peak,n}}
+ function draw(){const m=model(),W=cv.width,H=cv.height,pl=56,pr=12,pt=14,pb=28,T=30;
+  const y=v=>pt+(-v-0)/(75)*(H-pt-pb)*1, x=t=>pl+t/T*(W-pl-pr);
+  cx.clearRect(0,0,W,H);cx.font='600 20px Inter,system-ui,sans-serif';cx.fillStyle=C('--ink-3');cx.strokeStyle=C('--rule');cx.lineWidth=1;
+  for(const v of [0,-20,-40,-60]){cx.beginPath();cx.moveTo(pl,y(v));cx.lineTo(W-pr,y(v));cx.stroke();cx.fillText((v?'−'+(-v):'0'),8,y(v)+7)}
+  cx.fillText('mV',8,H-6);cx.textAlign='right';cx.fillText('30 s',W-pr,H-6);cx.textAlign='left';
+  cx.setLineDash([10,7]);cx.strokeStyle=C('--trap');cx.lineWidth=2;cx.beginPath();cx.moveTo(pl,y(-40));cx.lineTo(W-pr,y(-40));cx.stroke();cx.setLineDash([]);
+  cx.fillStyle=C('--trap');cx.textAlign='right';cx.fillText('threshold −40 mV',W-pr-4,y(-40)+24);cx.textAlign='left';
+  cx.strokeStyle=C('--brand');cx.lineWidth=3;cx.beginPath();const fs=m.f/60;
+  for(let i=0;i<=1200;i++){const t=i/1200*T,v=m.base+m.amp*Math.sin(2*Math.PI*fs*t);i?cx.lineTo(x(t),y(v)):cx.moveTo(x(t),y(v))}cx.stroke();
+  if(m.n){cx.strokeStyle=C('--trap');cx.lineWidth=2;const per=1/fs;
+   for(let k=0;k*per<T;k++){const tp=k*per+per/4;if(tp>T)break;const w=Math.min(per*0.35,1.4);
+    for(let j=0;j<m.n;j++){const ts=tp-w/2+(m.n>1?j*w/(m.n-1):w/2);if(ts<0||ts>T)continue;const xs=x(ts);cx.beginPath();cx.moveTo(xs-2,y(-41));cx.lineTo(xs,y(-4));cx.lineTo(xs+2,y(-41));cx.stroke()}}}
+  const r=v=>Math.round(v).toString().replace('-','−');
+  document.getElementById('o-f').textContent=(Math.round(m.f*10)/10)+' /min';
+  document.getElementById('o-v').textContent=r(m.base)+' · '+r(m.peak)+' mV';
+  document.getElementById('o-s').textContent=m.n?String(m.n):'0';
+  const c=document.getElementById('o-c'),k=document.getElementById('o-k');
+  c.textContent=m.n?'At peaks':'Minimal';c.className='v '+(m.n?'yes':'no');k.textContent=m.n?'Rhythmic':'None';k.className='v '+(m.n?'yes':'no')}
+ const rng=document.getElementById('stim');
+ function setS(v,fromBtn){S=v;rng.value=Math.round(v*100);document.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',fromBtn&&+b.dataset.s===v));draw()}
+ document.querySelectorAll('[data-s]').forEach(b=>b.addEventListener('click',()=>setS(+b.dataset.s,true)));
+ rng.addEventListener('input',()=>setS(rng.value/100,false));
+ document.querySelectorAll('[data-f]').forEach(b=>b.addEventListener('click',()=>{F=+b.dataset.f;document.querySelectorAll('[data-f]').forEach(c=>c.setAttribute('aria-pressed',c===b));draw()}));
+ document.fonts&&document.fonts.ready.then(draw);draw();
+
+ // hormone filter
+ const hf=document.getElementById('hf');
+ document.querySelectorAll('[data-st]').forEach(b=>{if(b.tagName!=='BUTTON')return;b.addEventListener('click',()=>{const s=b.dataset.st;
+  document.querySelectorAll('.filters .chip').forEach(c=>c.setAttribute('aria-pressed',c===b));
+  hf.querySelectorAll('tr.h').forEach(tr=>{const m=s==='all'||tr.dataset.st.split(' ').includes(s);tr.classList.toggle('dim',!m);tr.classList.toggle('hit',m&&s!=='all')})})});
+
+ // self-check
+ document.querySelectorAll('.card').forEach(c=>c.addEventListener('click',()=>{const a=c.querySelector('.ans'),o=a.hidden;a.hidden=!o;c.querySelector('.hint').textContent=o?'Tap to hide':'Tap to reveal';c.setAttribute('aria-expanded',o)}));
+
+ // quiz
+ let answered=0,correct=0;const total=document.querySelectorAll('.q[data-key]').length;
+ document.querySelectorAll('.q[data-key]').forEach(q=>{const key=+q.dataset.key;q.querySelectorAll('.opt').forEach((o,i)=>o.addEventListener('click',()=>{
+  if(q.classList.contains('done'))return;q.classList.add('done');answered++;if(i===key)correct++;
+  q.querySelectorAll('.opt').forEach((p,j)=>{p.querySelector('.why-o').hidden=false;if(j===key)p.classList.add('ok');else if(j===i)p.classList.add('bad');p.setAttribute('aria-disabled','true')});
+  document.getElementById('score').textContent=answered+' / '+total+' answered · '+correct+' correct'}))});
+})();
+</script>
