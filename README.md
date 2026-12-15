@@ -8,10 +8,19 @@ Question-bank exam practice in the browser: import your own JSON question banks,
 
 ```bash
 npm install
-npm run dev          # development server (Vite)
+npm run dev          # development server (Vite; HTML entry is web/index.html)
 npm run build        # type-check + production build into dist/
 npm start            # serve dist/ on http://localhost:7777 (PORT env var overrides)
+npm run publish:site # build, then copy dist/ to the repo root for GitHub Pages
 ```
+
+## Publishing (GitHub Pages)
+
+The site is served from the **repo root of `main`** (Settings → Pages → Deploy from a branch). The root `index.html`, `assets/index-*`, `sw.js`, `manifest.webmanifest` and icons are generated build output. After changing the app, run `npm run publish:site` and commit the result; CI fails if the published files are stale. Live site: https://shamurikan.github.io/test/
+
+## Use on iPhone
+
+Open https://shamurikan.github.io/test/ in **Safari**, tap Share → Add to Home Screen. Data stays on the device: export backups from Settings regularly, because iOS can evict browser storage.
 
 Tests:
 
@@ -46,6 +55,7 @@ The e2e run writes screenshots to `test-results/screenshots/`.
 src/domain/   pure logic: questions/ (types, normalize), exam/ (engine, profiles, scoring), reports/
 src/data/     import pipeline, IndexedDB (Dexie), backup/restore
 src/ui/       React screens and components
+web/          Vite HTML entry (index.html)
 public/       manifest, service worker, icons, sample bank
 server.cjs    production static server with security headers
 tests/        Vitest tests and the Playwright e2e runner

@@ -11,7 +11,8 @@
     "preview": "vite preview",
     "start": "node server.cjs",
     "test": "vitest run",
-    "test:e2e": "node tests/e2e/run.mjs"
+    "test:e2e": "node tests/e2e/run.mjs",
+    "publish:site": "npm run build && node scripts/publish-site.mjs"
   },
   "repository": {
     "type": "git",
