@@ -55,7 +55,7 @@ export function LibraryScreen() {
   };
 
   const loadSample = () =>
-    runImport(fetch('/sample-bank.json').then(async (r) => ({ files: [{ path: 'Samples/example-bank.json', data: new Uint8Array(await r.arrayBuffer()) }], rejected: [] })));
+    runImport(fetch('./sample-bank.json').then(async (r) => ({ files: [{ path: 'Samples/example-bank.json', data: new Uint8Array(await r.arrayBuffer()) }], rejected: [] })));
 
   const filtered = banks.filter((b) => !query || `${b.title} ${b.folderPath} ${b.sourceFilename}`.toLowerCase().includes(query.toLowerCase()));
   const folders = useMemo(() => {

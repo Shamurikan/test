@@ -23,7 +23,7 @@ export function App() {
     <>
       <a className="skip-link" href="#main">Skip to content</a>
       <header className="shell-header">
-        <a className="brand" href="#/"><img src="/icon-192.png" alt="" /> Luminate</a>
+        <a className="brand" href="#/"><img src="./icon-192.png" alt="" /> Luminate</a>
         <nav className="shell-nav" aria-label="Main">
           {NAV.map((n) => <a key={n.name} href={n.hash} aria-current={current === n.name ? 'page' : undefined}>{n.label}</a>)}
           {active && <a href="#/exam">Resume ▸</a>}

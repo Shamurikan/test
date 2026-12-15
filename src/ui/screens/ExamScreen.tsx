@@ -70,7 +70,7 @@ export function ExamScreen() {
   const header = (
     <header className="exam-header">
       <div className="left">
-        <img className="exam-mark-small" src="/icon-192.png" alt="" />
+        <img className="exam-mark-small" src="./icon-192.png" alt="" />
         <span className="brand-text small">Luminate</span>
       </div>
       <div className="block-label">{blockLabel}</div>
