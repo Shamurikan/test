@@ -1,0 +1,62 @@
+{
+  "as_of": "2026-12-15",
+  "profiles": [
+    {
+      "id": "usmle-step-1-2026",
+      "title": "USMLE Step 1 (2026 software)",
+      "source": "https://www.usmle.org/step-exams/step-1/step-1-exam-content",
+      "effective_from": "2026-05-14",
+      "verification_status": "officially_verified_at_as_of_date",
+      "blocks": 14,
+      "minutes_per_block": 30,
+      "max_items_per_block": 20,
+      "max_total_items": 280,
+      "exam_session_hours": 8,
+      "minimum_break_minutes": 55,
+      "optional_tutorial_minutes": 5,
+      "review_scope": "current_block_only",
+      "lock_previous_block_after_close": true
+    },
+    {
+      "id": "usmle-step-2-ck-2026",
+      "title": "USMLE Step 2 CK (2026 software)",
+      "source": "https://www.usmle.org/test-delivery-software-updates-step-2-ck-and-step-1-coming-may-2026",
+      "effective_from": "2026-05-07",
+      "verification_status": "official_transition_announcement_verified; recheck current exam-content page before release",
+      "blocks": 16,
+      "minutes_per_block": 30,
+      "items_per_block_min": 18,
+      "items_per_block_max": 20,
+      "exam_day_hours": 9,
+      "review_scope": "current_block_only",
+      "lock_previous_block_after_close": true
+    },
+    {
+      "id": "usmle-step-3-2026",
+      "title": "USMLE Step 3 (2026 software)",
+      "source": "https://www.usmle.org/test-delivery-software-updates-place-step-1",
+      "effective_from": "2026-03-10",
+      "verification_status": "software-update-effective-date verified; block/profile details require separate current official verification",
+      "blocks": null,
+      "minutes_per_block": null,
+      "items_per_block_min": null,
+      "items_per_block_max": null,
+      "ccs_support": "not implemented by this MCQ engine; do not simulate CCS as ordinary MCQ"
+    },
+    {
+      "id": "custom-practice",
+      "title": "Custom practice block",
+      "verification_status": "user_defined_not_official",
+      "blocks": 1,
+      "minutes_per_block": 30,
+      "max_items_per_block": 20,
+      "review_scope": "configurable",
+      "lock_previous_block_after_close": false
+    }
+  ],
+  "notes": [
+    "These seeds are configuration data, not a substitute for current official verification.",
+    "A custom or study mode may intentionally differ from an official profile; label it clearly.",
+    "Step 3 CCS is a separate interaction model and must not be faked as an ordinary multiple-choice block."
+  ]
+}

@@ -1,0 +1,58 @@
+# Luminate Skills Catalog
+
+**38 skills** in the complete library. Each skill is a standalone Agent Skill with its own SKILL.md and direct reference resources.
+
+| # | Skill | Use for |
+|---:|---|---|
+| 1 | `product-planning` | Converts a product idea or change request into clear user stories, scope, constraints, priorities, and measurable acceptance criteria. Use when defining Luminate features, clarifying requirements, or deciding what should be built before implementation. |
+| 2 | `project-orchestration` | Orchestrates multi-stage Luminate development across research, UX, implementation, data, testing, deployment, and documentation. Use for complete builds, major redesigns, cross-cutting changes, or work spanning several specialist skills. |
+| 3 | `evidence-based-research` | Researches current official specifications, browser/platform capabilities, standards, and product behavior; records evidence, dates, and uncertainty. Use when Luminate depends on current USMLE/NBME, browser, iOS, PWA, security, framework, or cloud-platform facts. |
+| 4 | `usmle-interface-audit` | Inspects official USMLE and NBME tutorials and references to extract examination-screen behavior, navigation, tools, block rules, keyboard shortcuts, and review restrictions. Use before designing or changing the exam simulation interface. |
+| 5 | `exam-center-ux-design` | Designs a focused computer-based medical examination experience with realistic exam navigation, question layout, timing, review flags, and settings. Use when building or revising the active exam screen and its pre/post-block flows. |
+| 6 | `interaction-design` | Designs predictable, low-friction interactions, state transitions, feedback, keyboard shortcuts, and error recovery for Luminate. Use when implementing controls, dialogs, question navigation, settings, and exam lifecycle behavior. |
+| 7 | `luminate-design-system` | Creates and maintains Luminate visual foundations: typography, layout, color, spacing, surfaces, controls, iconography, themes, and reusable UI tokens. Use when establishing or modifying the product-wide design system. |
+| 8 | `visual-asset-production` | Creates original, performant visual assets, icons, question-media containers, diagrams, and interface illustrations for Luminate. Use when producing or adapting logos, SVGs, icons, decorative assets, diagrams, and product imagery. |
+| 9 | `frontend-architecture` | Designs maintainable frontend architecture, routes, component boundaries, state ownership, service layers, and data flow for Luminate. Use before major implementation or when refactoring an existing frontend. |
+| 10 | `react-typescript-engineering` | Implements reliable React and TypeScript code using typed domain models, composable components, hooks, forms, and maintainable error handling. Use when building or refactoring Luminate frontend features in React/TypeScript. |
+| 11 | `frontend-implementation` | Implements approved Luminate screens and components from an existing design specification while preserving visual consistency, behavior, and project conventions. Use when coding UI features after requirements and designs are defined. |
+| 12 | `responsive-ui` | Designs and implements Luminate layouts that adapt across desktop, tablet, iPhone, and iPad without losing question readability or exam-tool usability. Use for breakpoints, responsive exam screens, file import, navigation, and mobile layout fixes. |
+| 13 | `accessibility-audit` | Audits and improves Luminate accessibility using semantic HTML, keyboard operation, focus management, screen-reader labels, contrast, zoom, reduced motion, and WCAG 2.2 principles. Use before release and whenever interactive UI is changed. |
+| 14 | `question-bank-schema` | Designs versioned, extensible JSON schemas and normalized domain models for heterogeneous MCQ, multi-select, true/false, SAQ, essay, cloze, matching, ordering, audio, and image-based question banks. Use when defining or changing import/export contracts. |
+| 15 | `question-bank-ingestion` | Imports question-bank JSON and related media from files, folders, ZIPs, cloud exports, or pasted JSON; detects supported shapes, maps fields, previews interpretation, and reports errors without data loss. Use when implementing or troubleshooting bank ingestion. |
+| 16 | `question-bank-data-quality` | Validates imported question banks for completeness, duplicate IDs, broken media, ambiguous answer keys, unresolved flags, schema errors, and source traceability. Use before a bank becomes quiz-ready and when reviewing changed imports. |
+| 17 | `rich-question-rendering` | Renders diverse question content—clinical vignettes, tables, images, charts, audio, structured text, and multi-part cases—faithfully and accessibly. Use when implementing question stems, media viewers, laboratory data, or complex stimuli. |
+| 18 | `exam-session-engine` | Implements reliable timed exam blocks, question navigation, answer state, review flags, pause/resume, block locking, break handling, and session recovery. Use for the core examination lifecycle or any change to timing and progression rules. |
+| 19 | `grading-review-engine` | Implements correct and auditable scoring, answer reveal policies, explanations, distractor review, partial/self-assessment rules, and post-block feedback. Use when building grading or reviewing how answers are evaluated. |
+| 20 | `exam-navigation-tools` | Implements exam-center navigation and utilities such as question palette, mark-for-review, notes, highlighting, strike-through, lab values, search, text sizing, image zoom/contrast/inversion, and keyboard shortcuts. Use when building or revising examinee tools. |
+| 21 | `performance-analytics` | Builds accurate and interpretable performance reports from immutable attempt data, including block, topic, timing, answer, confidence, and longitudinal trends. Use when designing dashboards, score summaries, weak-area analysis, or exportable reports. |
+| 22 | `persistence-backup` | Implements local persistence, IndexedDB data models, autosave, backup/restore, migrations, cross-tab consistency, and crash recovery. Use when storing question banks, attempts, settings, annotations, or when fixing data-loss issues. |
+| 23 | `cloud-folder-sync` | Designs safe imports and synchronization with local or cloud-synced folders, file pickers, project bundles, and optional provider APIs. Use when supporting organized lecture banks, folder refresh, file changes, or multi-device bank libraries. |
+| 24 | `pwa-ios-compatibility` | Builds and diagnoses Progressive Web App behavior across Safari/iOS, embedded editors, desktop browsers, local previews, and static hosting. Use when enabling home-screen installation, offline support, iOS file/storage features, or debugging preview compatibility. |
+| 25 | `security-privacy` | Secures Luminate against malicious imported JSON/media, XSS, path traversal, unsafe exports, data leakage, insecure auth, and privacy failures. Use during architecture, imports, deployment, and security review. |
+| 26 | `test-engineering` | Designs and implements layered automated tests for Luminate domain logic, import normalization, exam sessions, grading, persistence, reports, accessibility, and deployment. Use when adding features, debugging regressions, or preparing releases. |
+| 27 | `browser-visual-qa` | Performs real-browser visual and interaction verification for Luminate exam screens, navigation, responsive layouts, themes, media tools, and saved-state flows. Use after significant UI work and before releases. |
+| 28 | `debugging-reliability` | Diagnoses Luminate defects systematically from reproduction to root cause, minimal fix, regression test, and user-safe recovery. Use when the app fails to load, loses data, renders incorrectly, or behaves inconsistently across browsers. |
+| 29 | `web-performance` | Optimizes Luminate load time, exam-screen responsiveness, media rendering, database access, analytics queries, and offline performance without compromising exam accuracy. Use when profiling or resolving performance bottlenecks. |
+| 30 | `replit-deployment` | Builds, configures, deploys, and verifies Luminate in Replit or an equivalent static/full-stack hosting environment. Use when setting up the project, managing secrets, publishing HTTPS, or troubleshooting deployment. |
+| 31 | `documentation-onboarding` | Creates clear technical documentation, user guides, import examples, troubleshooting, architecture decisions, and onboarding for Luminate. Use when shipping features, changing workflows, or preparing the product for another device/user. |
+| 32 | `release-migration` | Plans and performs safe Luminate releases, schema migrations, import compatibility changes, backup/restore upgrades, rollback, and deprecation. Use when versioning the app, updating storage contracts, changing URLs, or removing features. |
+| 33 | `medical-content-integrity` | Protects the integrity and provenance of medical educational questions, answer keys, explanations, and source references during import, display, editing, and review. Use when handling medical question content or deciding whether content may be corrected or marked quiz-ready. |
+| 34 | `exam-profile-configuration` | Designs configurable exam profiles for USMLE Step 1, Step 2 CK, Step 3, NBME-like self-assessments, and custom question-bank practice. Use when implementing block size, timing, breaks, review restrictions, or configurable exam presets. |
+| 35 | `lab-reference-tools` | Implements searchable laboratory reference tables and clinical utility panels suitable for exam practice. Use when adding a lab-values panel, reference ranges, category search, units, or source-version handling. |
+| 36 | `question-bank-export` | Exports normalized question banks, attempt data, annotations, media, and reports into versioned portable JSON/ZIP packages. Use when implementing download, data portability, archive generation, or interoperability with other question-bank systems. |
+| 37 | `browser-storage-sync` | Coordinates multi-tab browser state, offline mutation queues, cross-device data sync, conflict resolution, and storage quota behavior. Use when expanding Luminate beyond single-device local persistence or handling cross-tab races. |
+| 38 | `visual-regression-design` | Creates and evaluates repeatable visual regression tests for Luminate screens, theme variants, viewport sizes, and long-form medical question content. Use when building screenshot-based QA or diagnosing styling regressions. |
+
+## Recommended orchestration
+
+Use `project-orchestration` as the coordinating skill for a major build. It selects specialist skills on demand. Do not load all skills into every small request.
+
+## Platform mapping
+
+- **Claude.ai:** upload the one `Luminate Complete Suite` master Skill ZIP; it routes to all 38 modules stored as references. Optional individual ZIPs are included only if separate skill entries are preferred.
+- **Claude Code:** run the package installer to install all 38 modules under `.claude/skills/`, plus agents, commands, and project context.
+- **Replit/other coding agents:** use root project instructions and give the relevant SKILL.md files as context unless the environment explicitly supports Claude Code skill discovery.
+
+## Product-specific reference files
+
+Read `product-reference/03_PRODUCT_AND_UX_SPEC.md` and `product-reference/04_TECHNICAL_ARCHITECTURE.md` for detailed feature and module requirements. `USMLE_2026_REFERENCE.md` and `.claude/skills/exam-profile-configuration/exam-profile-seeds.json` capture the verified reference baseline with explicit caveats.

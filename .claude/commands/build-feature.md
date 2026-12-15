@@ -1,0 +1,1 @@
+Implement the approved Luminate feature in small vertical slices. Read the relevant design and architecture docs, use the relevant Skills, preserve existing behavior, add tests, and verify the actual build. Report changed files and unverified items. Request: $ARGUMENTS
