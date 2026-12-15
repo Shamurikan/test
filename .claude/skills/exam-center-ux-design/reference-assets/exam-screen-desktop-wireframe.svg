@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960">
+<defs><style>.t{font-family:Arial,sans-serif;fill:#20252b}.muted{fill:#64707b}.line{stroke:#d8dde2;stroke-width:1}.small{font-size:15px}.med{font-size:18px}.label{font-size:13px;letter-spacing:1px;fill:#64707b}.body{font-size:22px}.opt{font-size:19px}.box{fill:#fff;stroke:#d8dde2;stroke-width:1}.blue{fill:#365f82}.selected{fill:#eaf1f7;stroke:#365f82;stroke-width:2}.hint{font-size:12px;fill:#8b5e27}</style></defs>
+<rect width="1440" height="960" fill="#f5f6f7"/>
+<rect x="0" y="0" width="1440" height="68" fill="#edf0f3"/><path d="M0 68H1440" class="line"/>
+<rect x="34" y="14" width="40" height="40" rx="9" fill="#fff" stroke="#d8dde2"/><text x="86" y="42" class="t med" font-weight="700">Luminate</text>
+<text x="650" y="41" text-anchor="middle" class="t small" font-weight="700">PRACTICE BLOCK 01</text>
+<text x="1110" y="41" class="t small">ITEM 07 / 20</text><rect x="1240" y="14" width="115" height="40" rx="4" class="box"/><text x="1298" y="40" text-anchor="middle" class="t med" font-weight="700">23:14</text>
+<rect x="1370" y="14" width="40" height="40" rx="4" class="box"/><path d="M1382 27h16M1382 34h16M1382 41h16" stroke="#4c5863" stroke-width="2"/>
+<rect x="190" y="105" width="1060" height="740" rx="4" fill="#fff" stroke="#d8dde2"/>
+<text x="235" y="151" class="label">QUESTION 07</text><text x="1205" y="151" text-anchor="end" class="hint">BLUEPRINT — NOT AN OFFICIAL SCREENSHOT</text><path d="M225 173H1215" class="line"/>
+<text x="235" y="222" class="t body">A 27-year-old patient presents with a hypothetical clinical problem. The history is</text>
+<text x="235" y="258" class="t body">provided here as a long-form vignette. Relevant examination findings and test results</text>
+<text x="235" y="294" class="t body">are presented in clear paragraphs or structured tables, preserving the source format.</text>
+<text x="235" y="356" class="t body" font-weight="700">Which of the following is the most appropriate answer?</text>
+<g transform="translate(235 402)">
+ <rect width="970" height="67" rx="4" class="box"/><circle cx="31" cy="33" r="15" fill="#fff" stroke="#aeb8c1"/><text x="31" y="39" text-anchor="middle" class="t small">A</text><text x="65" y="40" class="t opt">First response option</text>
+ <rect y="79" width="970" height="67" rx="4" class="selected"/><circle cx="31" cy="112" r="15" fill="#365f82"/><text x="31" y="118" text-anchor="middle" fill="#fff" class="small">B</text><text x="65" y="119" class="t opt">Second response option — selected</text>
+ <rect y="158" width="970" height="67" rx="4" class="box"/><circle cx="31" cy="191" r="15" fill="#fff" stroke="#aeb8c1"/><text x="31" y="197" text-anchor="middle" class="t small">C</text><text x="65" y="198" class="t opt">Third response option</text>
+ <rect y="237" width="970" height="67" rx="4" class="box"/><circle cx="31" cy="270" r="15" fill="#fff" stroke="#aeb8c1"/><text x="31" y="276" text-anchor="middle" class="t small">D</text><text x="65" y="277" class="t opt">Fourth response option</text>
+ <rect y="316" width="970" height="67" rx="4" class="box"/><circle cx="31" cy="349" r="15" fill="#fff" stroke="#aeb8c1"/><text x="31" y="355" text-anchor="middle" class="t small">E</text><text x="65" y="356" class="t opt">Fifth response option</text>
+</g>
+<rect x="225" y="815" width="990" height="1" fill="#d8dde2"/>
+<rect x="225" y="865" width="125" height="44" rx="4" class="box"/><text x="287" y="893" text-anchor="middle" class="t small">Previous</text>
+<rect x="1085" y="865" width="130" height="44" rx="4" fill="#365f82"/><text x="1150" y="893" text-anchor="middle" fill="#fff" class="small">Next</text>
+<rect x="510" y="865" width="170" height="44" rx="4" class="box"/><text x="595" y="893" text-anchor="middle" class="t small">Mark for review</text>
+<text x="720" y="893" text-anchor="middle" class="muted small">Question navigation / review grid opens separately</text>
+<text x="720" y="942" text-anchor="middle" class="muted small">Luminate visual blueprint — exact control positions must be verified against the current official tutorial.</text>
+</svg>

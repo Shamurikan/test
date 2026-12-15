@@ -1,0 +1,240 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_version": "1.0.0",
+  "dataset": {
+    "title": "Luminate Import Example",
+    "course": "Demonstration only",
+    "scope_note": "Synthetic examples; no real examination content."
+  },
+  "sources": [
+    {
+      "source_id": "demo",
+      "filename": "example-bank.json",
+      "coverage": "complete"
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "case-01",
+      "title": "Demonstration vignette",
+      "context": "A fictional student is reviewing a basic concept. The following questions share this context.",
+      "asset_ids": []
+    }
+  ],
+  "questions": [
+    {
+      "occurrence_id": "demo-q1",
+      "kind": "mcq",
+      "case_id": "case-01",
+      "location": {
+        "source_id": "demo",
+        "question_label_as_printed": "Q1"
+      },
+      "original": {
+        "stem": "Which option is the best answer to this demonstration question?",
+        "options": [
+          {
+            "label": "A",
+            "text": "First option"
+          },
+          {
+            "label": "B",
+            "text": "Second option"
+          },
+          {
+            "label": "C",
+            "text": "Third option"
+          },
+          {
+            "label": "D",
+            "text": "Fourth option"
+          }
+        ],
+        "answer_as_printed": "B"
+      },
+      "modified": {
+        "stem": "Which option is the best answer to this demonstration question?",
+        "options": [
+          {
+            "label": "A",
+            "text": "First option"
+          },
+          {
+            "label": "B",
+            "text": "Second option"
+          },
+          {
+            "label": "C",
+            "text": "Third option"
+          },
+          {
+            "label": "D",
+            "text": "Fourth option"
+          }
+        ],
+        "answer": {
+          "option_labels": [
+            "B"
+          ],
+          "text": "Second option",
+          "confidence": "verified"
+        },
+        "rationale": "Synthetic rationale for testing the interface."
+      },
+      "review": {
+        "status": "verified_unchanged",
+        "ready_for_study": true,
+        "issues": []
+      },
+      "mapping": {
+        "primary_unit": "Demonstration",
+        "objective_id": "demo-objective"
+      },
+      "provenance": "historical"
+    },
+    {
+      "occurrence_id": "demo-q2",
+      "kind": "multi_select",
+      "location": {
+        "source_id": "demo",
+        "question_label_as_printed": "Q2"
+      },
+      "original": {
+        "stem": "Select both demonstration answers.",
+        "options": [
+          {
+            "label": "A",
+            "text": "Choice A"
+          },
+          {
+            "label": "B",
+            "text": "Choice B"
+          },
+          {
+            "label": "C",
+            "text": "Choice C"
+          }
+        ]
+      },
+      "modified": {
+        "stem": "Select both demonstration answers.",
+        "options": [
+          {
+            "label": "A",
+            "text": "Choice A"
+          },
+          {
+            "label": "B",
+            "text": "Choice B"
+          },
+          {
+            "label": "C",
+            "text": "Choice C"
+          }
+        ],
+        "answer": {
+          "option_labels": [
+            "A",
+            "C"
+          ],
+          "text": "A and C"
+        },
+        "rationale": "Synthetic multi-response explanation."
+      },
+      "review": {
+        "status": "verified_unchanged",
+        "ready_for_study": true,
+        "issues": []
+      },
+      "mapping": {
+        "primary_unit": "Demonstration"
+      },
+      "provenance": "historical"
+    },
+    {
+      "occurrence_id": "demo-q3",
+      "kind": "saq",
+      "location": {
+        "source_id": "demo",
+        "question_label_as_printed": "Q3"
+      },
+      "original": {
+        "stem": "Write two key points about the demonstration topic.",
+        "answer_as_printed": "Two points"
+      },
+      "modified": {
+        "stem": "Write two key points about the demonstration topic.",
+        "answer": {
+          "text": "Point one; point two"
+        },
+        "answer_components": [
+          "Point one",
+          "Point two"
+        ],
+        "rationale": "Compare your response with each component."
+      },
+      "review": {
+        "status": "verified_unchanged",
+        "ready_for_study": true,
+        "issues": []
+      },
+      "mapping": {
+        "primary_unit": "Demonstration"
+      },
+      "provenance": "historical"
+    },
+    {
+      "occurrence_id": "demo-q4",
+      "kind": "mcq",
+      "location": {
+        "source_id": "demo",
+        "question_label_as_printed": "Q4"
+      },
+      "original": {
+        "stem": "This record is deliberately unresolved.",
+        "options": [
+          {
+            "label": "A",
+            "text": "Option A"
+          },
+          {
+            "label": "B",
+            "text": "Option B"
+          }
+        ]
+      },
+      "modified": {
+        "stem": "This record is deliberately unresolved.",
+        "options": [
+          {
+            "label": "A",
+            "text": "Option A"
+          },
+          {
+            "label": "B",
+            "text": "Option B"
+          }
+        ],
+        "answer": {
+          "option_labels": [],
+          "text": ""
+        }
+      },
+      "review": {
+        "status": "conflicting_sources",
+        "ready_for_study": false,
+        "issues": [
+          "Synthetic example: answer key intentionally unresolved."
+        ]
+      },
+      "mapping": {
+        "primary_unit": "Demonstration"
+      },
+      "provenance": "historical"
+    }
+  ],
+  "repeat_clusters": [],
+  "assets": [],
+  "reconciliation": [],
+  "generated_practice": []
+}

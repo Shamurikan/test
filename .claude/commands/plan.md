@@ -1,0 +1,1 @@
+Plan a Luminate change. Read project context, inspect the repository, select relevant Skills, research current facts, define acceptance criteria and dependencies. Do not implement until the plan is complete. $ARGUMENTS

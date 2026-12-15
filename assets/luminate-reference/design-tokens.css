@@ -1,0 +1,55 @@
+/* Luminate examination simulator design tokens — initial proposal, not official USMLE CSS. */
+:root {
+  color-scheme: light;
+  --exam-bg: #f5f6f7;
+  --exam-surface: #ffffff;
+  --exam-panel: #fbfcfd;
+  --exam-text: #20252b;
+  --exam-muted: #5f6872;
+  --exam-border: #d8dde2;
+  --exam-border-strong: #aeb8c1;
+  --exam-accent: #365f82;
+  --exam-accent-soft: #eaf1f7;
+  --exam-focus: #135fa5;
+  --exam-marked: #a66a17;
+  --exam-marked-soft: #fbf2e4;
+  --exam-correct: #286443;
+  --exam-correct-soft: #edf6f0;
+  --exam-incorrect: #9d3440;
+  --exam-incorrect-soft: #faeef0;
+  --exam-header: #edf0f3;
+  --exam-shadow: 0 1px 2px rgb(20 35 50 / 0.06);
+  --exam-font: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --exam-font-size: 17px;
+  --exam-line-height: 1.62;
+  --exam-reading-width: 960px;
+  --exam-control-height: 42px;
+  --exam-radius: 4px;
+  --motion-fast: 120ms;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --exam-bg: #17191c;
+  --exam-surface: #202327;
+  --exam-panel: #25292e;
+  --exam-text: #edf0f3;
+  --exam-muted: #b2bac3;
+  --exam-border: #41484f;
+  --exam-border-strong: #68737d;
+  --exam-accent: #9ebbd4;
+  --exam-accent-soft: #2c3945;
+  --exam-focus: #9ccaff;
+  --exam-marked: #e7bb6c;
+  --exam-marked-soft: #403525;
+  --exam-correct: #9bd0ad;
+  --exam-correct-soft: #263d30;
+  --exam-incorrect: #e9a1a8;
+  --exam-incorrect-soft: #432b30;
+  --exam-header: #292e33;
+  --exam-shadow: 0 1px 2px rgb(0 0 0 / 0.25);
+}
+html { font-family: var(--exam-font); font-size: var(--exam-font-size); }
+body { margin: 0; background: var(--exam-bg); color: var(--exam-text); line-height: var(--exam-line-height); }
+button, input, textarea, select { font: inherit; }
+:focus-visible { outline: 3px solid var(--exam-focus); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
