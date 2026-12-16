@@ -1,6 +1,6 @@
 /* Luminate service worker: app-shell caching only. Question banks and attempts live in IndexedDB, never here.
    All URLs are resolved against the worker's scope so it works at a domain root or under /<repo>/. */
-const CACHE = 'luminate-shell-v2';
+const CACHE = 'luminate-shell-v3';
 const scope = new URL(self.registration.scope);
 const u = (p) => new URL(p, scope).href;
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon-180.png', 'favicon-32.png', 'sample-bank.json'].map(u);
@@ -27,8 +27,8 @@ self.addEventListener('fetch', (e) => {
     );
     return;
   }
-  if (url.href.startsWith(u('assets/index-'))) {
-    // Hashed build bundles are immutable: cache first.
+  if (url.href.startsWith(u('assets/'))) {
+    // Hashed build files (scripts, styles, fonts) are immutable: cache first.
     e.respondWith(caches.match(req).then((hit) => hit || fetch(req).then((res) => { if (res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); } return res; })));
     return;
   }

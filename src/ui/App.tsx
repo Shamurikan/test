@@ -2,12 +2,11 @@ import { ExamScreen } from './screens/ExamScreen';
 import { SetupScreen } from './screens/SetupScreen';
 import { ReportScreen, ReportsList } from './screens/ReportScreen';
 import { HomeScreen, SettingsScreen } from './screens/HomeSettings';
+import { Mark } from './components/Mark';
 import { useStore, type Route } from './store';
 
 const NAV: { label: string; hash: string; active: (r: Route, h: string) => boolean }[] = [
   { label: 'Home', hash: '#/', active: (r, h) => r.name === 'home' && h !== '#/banks' },
-  { label: 'Question banks', hash: '#/banks', active: (_r, h) => h === '#/banks' },
-  { label: 'New session', hash: '#/setup', active: (r) => r.name === 'setup' },
   { label: 'Reports', hash: '#/reports', active: (r) => r.name === 'reports' || r.name === 'report' },
   { label: 'Settings', hash: '#/settings', active: (r) => r.name === 'settings' },
 ];
@@ -22,7 +21,7 @@ export function App() {
     <>
       <a className="skip-link" href="#main">Skip to content</a>
       <header className="shell-header">
-        <a className="brand" href="#/"><img src="./icon-192.png" alt="" /> Luminate</a>
+        <a className="brand" href="#/"><Mark size={26} /> <span>Luminate</span></a>
         <nav className="shell-nav" aria-label="Main">
           {NAV.map((n) => <a key={n.label} href={n.hash} aria-current={n.active(route, hash) ? 'page' : undefined}>{n.label}</a>)}
           {active && <a href="#/exam">Resume ▸</a>}
