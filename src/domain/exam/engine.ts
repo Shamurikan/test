@@ -19,6 +19,8 @@ export interface ItemResponse {
   visits: number;
   revealed: boolean;
   confidence?: 1 | 2 | 3;
+  /** Quiz mode: the per-question countdown ended before the item was answered/checked. */
+  timedOut?: boolean;
   selfGrade?: 'correct' | 'partial' | 'incorrect';
 }
 
@@ -51,6 +53,8 @@ export interface Session {
   sourceBankIds: string[];
   /** Option display order per item (after safe shuffling). */
   optionOrder: Record<string, string[]>;
+  /** Quiz mode: wall-clock deadline of each visited item's countdown. */
+  itemDeadlines?: Record<string, number>;
 }
 
 export interface BuildOptions {
@@ -140,6 +144,23 @@ export function remainingMs(s: Session, now: number): number | null {
   return Math.max(0, b.deadline - now);
 }
 
+const isQuiz = (s: Session) => !!s.profile.secondsPerQuestion;
+
+/** Quiz mode: milliseconds left on the current item's countdown (null when not applicable). */
+export function itemRemainingMs(s: Session, now: number): number | null {
+  if (!isQuiz(s) || s.state !== 'block_active') return null;
+  const qid = currentQuestionId(s);
+  if (!qid || s.responses[qid].revealed) return null;
+  const d = s.itemDeadlines?.[qid];
+  return d === undefined ? null : Math.max(0, d - now);
+}
+
+/** Start the countdown the first time an item is shown (quiz mode). */
+function armItem(s: Session, qid: string, now: number): Session {
+  if (!isQuiz(s) || s.responses[qid].revealed || s.itemDeadlines?.[qid] !== undefined) return s;
+  return { ...s, itemDeadlines: { ...(s.itemDeadlines ?? {}), [qid]: now + s.profile.secondsPerQuestion! * 1000 } };
+}
+
 function accrueTime(s: Session, now: number): Session {
   const qid = currentQuestionId(s);
   if (!qid || s.itemEnteredAt === undefined || (s.state !== 'block_active')) return s;
@@ -160,11 +181,20 @@ export function startBlock(s: Session, now: number): Session {
   );
   const qid = b.itemIds[0];
   const r = s.responses[qid];
-  return touch({ ...s, blocks, state: 'block_active', currentItem: 0, itemEnteredAt: now, responses: { ...s.responses, [qid]: { ...r, visits: r.visits + 1 } } }, now);
+  return touch(armItem({ ...s, blocks, state: 'block_active', currentItem: 0, itemEnteredAt: now, responses: { ...s.responses, [qid]: { ...r, visits: r.visits + 1 } } }, qid, now), now);
 }
 
 /** Apply timeout if the deadline has passed. Call on every tick and on load. */
 export function tick(s: Session, now: number): Session {
+  if (isQuiz(s) && s.state === 'block_active') {
+    const qid = currentQuestionId(s);
+    const d = qid ? s.itemDeadlines?.[qid] : undefined;
+    if (qid && d !== undefined && now >= d && !s.responses[qid].revealed) {
+      // Time is up: lock the item with whatever was selected and show the answer.
+      const at = accrueTime(s, d);
+      return touch({ ...at, responses: { ...at.responses, [qid]: { ...at.responses[qid], revealed: true, timedOut: true } } }, now);
+    }
+  }
   const b = currentBlock(s);
   if (!isLive(s) || !b || b.deadline === undefined || now < b.deadline) return s;
   return sealBlock(s, b.deadline, 'timeout');
@@ -175,10 +205,16 @@ export function goTo(s: Session, index: number, now: number): Session {
   if (s.state !== 'block_active' && s.state !== 'block_review') return s;
   const b = currentBlock(s);
   if (index < 0 || index >= b.itemIds.length) return s;
+  if (isQuiz(s)) {
+    // Quiz: no skipping ahead. You may go back to finished questions, or on to the very next one once this one is answered or timed out.
+    const here = s.responses[b.itemIds[s.currentItem]];
+    if (index > s.currentItem && (index !== s.currentItem + 1 || !here.revealed)) return s;
+    if (index < s.currentItem && s.state === 'block_review') return s;
+  }
   if (s.state === 'block_active') s = accrueTime(s, now);
   const qid = b.itemIds[index];
   const r = s.responses[qid];
-  return touch({ ...s, state: 'block_active', currentItem: index, itemEnteredAt: now, responses: { ...s.responses, [qid]: { ...r, visits: r.visits + 1 } } }, now);
+  return touch(armItem({ ...s, state: 'block_active', currentItem: index, itemEnteredAt: now, responses: { ...s.responses, [qid]: { ...r, visits: r.visits + 1 } } }, qid, now), now);
 }
 
 export const next = (s: Session, now: number) => goTo(s, s.currentItem + 1, now);
@@ -201,6 +237,8 @@ export function selectOption(s: Session, optionId: string, now: number): Session
       const selected = r.selected.includes(optionId) ? r.selected.filter((x) => x !== optionId) : [...r.selected, optionId];
       return { ...r, selected };
     }
+    // Quiz mode: a single-answer choice is final and the answer/explanation appear immediately.
+    if (isQuiz(s) && (q.type === 'single_best_answer' || q.type === 'true_false')) return { ...r, selected: [optionId], revealed: true };
     return { ...r, selected: [optionId] };
   });
 }
@@ -229,6 +267,7 @@ export function setSelfGrade(s: Session, qid: string, grade: ItemResponse['selfG
 
 export function openReview(s: Session, now: number): Session {
   s = tick(s, now);
+  if (isQuiz(s)) return s; // quizzes have no whole-block review screen
   if (s.state !== 'block_active') return s;
   s = accrueTime(s, now);
   return touch({ ...s, state: 'block_review', itemEnteredAt: undefined }, now);

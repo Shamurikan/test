@@ -4,7 +4,8 @@ import { planImport, unzipEntries, type FileReport, type InputFile } from '../..
 import type { BankMeta, CanonicalQuestion } from '../../domain/questions/types';
 import { richToPlain } from '../../domain/questions/normalize';
 import { href, useStore } from '../store';
-import { Modal } from '../components/Modal';
+import { Modal } from './Modal';
+import { detectRepo, fetchRepoBanks } from '../../data/repoBanks';
 
 async function readFiles(list: FileList | File[]): Promise<{ files: InputFile[]; rejected: FileReport[] }> {
   const files: InputFile[] = [];
@@ -27,7 +28,7 @@ async function readFiles(list: FileList | File[]): Promise<{ files: InputFile[];
   return { files, rejected };
 }
 
-export function LibraryScreen() {
+export function BankLibrary() {
   const { banks, refreshBanks } = useStore();
   const [busy, setBusy] = useState(false);
   const [reports, setReports] = useState<FileReport[] | null>(null);
@@ -54,6 +55,23 @@ export function LibraryScreen() {
     }
   };
 
+  const [repoNote, setRepoNote] = useState<string | null>(null);
+  const syncRepo = async () => {
+    setBusy(true); setError(null); setReports(null); setRepoNote(null);
+    try {
+      const ref = detectRepo();
+      const r = await fetchRepoBanks(ref);
+      setRepoNote(r.found === 0
+        ? `No question banks found in ${ref.owner}/${ref.repo} → banks/. Upload .json or .zip files there on github.com, then try again.`
+        : `Found ${r.found} file(s) in ${ref.owner}/${ref.repo} → banks/.${r.skipped.length ? ' Skipped: ' + r.skipped.join('; ') : ''}${r.truncated ? ' (GitHub truncated the file list.)' : ''}`);
+      setBusy(false);
+      if (r.found > 0) await runImport(Promise.resolve({ files: r.files, rejected: r.rejected }));
+    } catch (e) {
+      setBusy(false);
+      setError(`Could not load from GitHub: ${(e as Error).message}`);
+    }
+  };
+
   const loadSample = () =>
     runImport(fetch('./sample-bank.json').then(async (r) => ({ files: [{ path: 'Samples/example-bank.json', data: new Uint8Array(await r.arrayBuffer()) }], rejected: [] })));
 
@@ -67,9 +85,8 @@ export function LibraryScreen() {
   const toggle = (ids: string[], on: boolean) => setSelected((prev) => { const n = new Set(prev); ids.forEach((i) => (on ? n.add(i) : n.delete(i))); return n; });
 
   return (
-    <main className="page" id="main">
-      <h1>Question banks</h1>
-      <section className="panel" aria-labelledby="imp">
+    <div id="banks" className="bank-library">
+      <section className="panel accent-blue" aria-labelledby="imp">
         <h2 id="imp" style={{ marginTop: 0 }}>Import</h2>
         <div
           className={`dropzone${over ? ' over' : ''}`}
@@ -87,27 +104,32 @@ export function LibraryScreen() {
                 <input type="file" className="sr-only" multiple disabled={busy} {...({ webkitdirectory: '' } as Record<string, string>)} onChange={(e) => { const fl = e.target.files; if (fl?.length) runImport(readFiles([...fl])); e.target.value = ''; }} />
               </label>
             )}
+            <button className="btn teal" onClick={syncRepo} disabled={busy}>Load banks from GitHub</button>
             <button className="btn" onClick={loadSample} disabled={busy}>Load sample bank</button>
           </div>
-          <p className="small muted">ZIP keeps your folder structure and images/audio referenced relative to each JSON file. Files stay on this device.</p>
+          <p className="small muted">Upload from this device, or add files to the repository's <code>banks/</code> folder on GitHub and press <em>Load banks from GitHub</em>. ZIP keeps your folder structure and images/audio referenced relative to each JSON file. Imported banks are stored on this device only.</p>
         </div>
         <details style={{ marginTop: '0.75rem' }}>
           <summary className="small">Paste JSON instead (useful where file pickers are restricted)</summary>
           <textarea aria-label="Paste question-bank JSON" value={paste} onChange={(e) => setPaste(e.target.value)} placeholder='[{"stem": "...", "options": ["..."], "answer": "A"}]' />
           <button className="btn small" disabled={!paste.trim() || busy} onClick={() => runImport(Promise.resolve({ files: [{ path: `Pasted/pasted-${new Date().toISOString().slice(0, 19).replace(/:/g, '')}.json`, data: new TextEncoder().encode(paste) }], rejected: [] }))}>Import pasted JSON</button>
         </details>
-        {busy && <p role="status">Importing…</p>}
+        {busy && <p role="status">Working…</p>}
+        {repoNote && <p className="banner" role="status">{repoNote}</p>}
         {error && <p className="banner error" role="alert">{error}</p>}
         {reports && <ImportResults reports={reports} />}
       </section>
 
       <section aria-labelledby="lib">
         <div className="row">
-          <h2 id="lib" style={{ margin: 0 }}>Library</h2>
+          <h2 id="lib" style={{ margin: 0 }}>Your question banks</h2>
           <span className="spacer" />
           <input type="search" placeholder="Search banks" aria-label="Search banks" value={query} onChange={(e) => setQuery(e.target.value)} />
+          <a className={`btn teal${selected.size ? '' : ' disabled'}`} aria-disabled={!selected.size} href={selected.size ? href({ name: 'setup', bankIds: [...selected], profile: 'quiz-2min' }) : undefined}>
+            Quiz selected{selected.size ? ` (${selected.size})` : ''}
+          </a>
           <a className={`btn primary${selected.size ? '' : ' disabled'}`} aria-disabled={!selected.size} href={selected.size ? href({ name: 'setup', bankIds: [...selected] }) : undefined}>
-            Start with {selected.size || 'selected'} bank{selected.size === 1 ? '' : 's'}
+            Exam selected{selected.size ? ` (${selected.size})` : ''}
           </a>
         </div>
         {banks.length === 0 && <p className="muted">No banks yet. Import a file or load the sample bank.</p>}
@@ -132,7 +154,8 @@ export function LibraryScreen() {
                   </div>
                 </div>
                 <div className="row">
-                  <a className="btn small" href={href({ name: 'setup', bankIds: [b.id] })}>Start</a>
+                  <a className="btn small teal" href={href({ name: 'setup', bankIds: [b.id], profile: 'quiz-2min' })}>Quiz</a>
+                  <a className="btn small" href={href({ name: 'setup', bankIds: [b.id] })}>Exam</a>
                   <button className="btn small" onClick={() => setInspect(b)}>Details</button>
                 </div>
               </div>
@@ -141,7 +164,7 @@ export function LibraryScreen() {
         ))}
       </section>
       {inspect && <BankDetails bank={inspect} onClose={() => setInspect(null)} onDeleted={async () => { setInspect(null); await refreshBanks(); }} />}
-    </main>
+    </div>
   );
 }
 

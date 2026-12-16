@@ -13,6 +13,7 @@ export interface ItemResult {
   topic: string;
   type: string;
   selfGrade?: string;
+  timedOut: boolean;
 }
 
 export interface Tally {
@@ -28,6 +29,7 @@ export interface AttemptReport {
   items: ItemResult[];
   objective: Tally;
   ungraded: number;
+  timedOut: number;
   written: { total: number; selfCorrect: number; selfPartial: number; selfIncorrect: number; unrated: number };
   marked: { total: number; correct: number; incorrect: number; unanswered: number };
   byTopic: { key: string; tally: Tally }[];
@@ -71,6 +73,7 @@ export function buildReport(s: Session): AttemptReport {
         topic: q.topic ?? q.subject ?? 'Unspecified',
         type: q.type,
         selfGrade: r.selfGrade,
+        timedOut: !!r.timedOut,
       });
     });
   }
@@ -82,6 +85,7 @@ export function buildReport(s: Session): AttemptReport {
   return {
     items,
     objective,
+    timedOut: items.filter((i) => i.timedOut).length,
     ungraded: items.filter((i) => !i.autoGraded && i.type !== 'short_answer').length,
     written: {
       total: written.length,

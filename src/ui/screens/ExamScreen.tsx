@@ -63,9 +63,10 @@ export function ExamScreen() {
 
   const block = E.currentBlock(s);
   const strict = s.profile.mode === 'strict';
-  const remaining = E.remainingMs(s, now);
-  const warn = remaining !== null && remaining <= settings.timerWarningMinutes * 60_000;
-  const blockLabel = s.blocks.length > 1 ? `Block ${s.currentBlock + 1} of ${s.blocks.length}` : s.profile.mode === 'study' ? 'Study session' : 'Practice block';
+  const quiz = !!s.profile.secondsPerQuestion;
+  const remaining = quiz ? E.itemRemainingMs(s, now) : E.remainingMs(s, now);
+  const warn = remaining !== null && (quiz ? remaining <= 20_000 : remaining <= settings.timerWarningMinutes * 60_000);
+  const blockLabel = quiz ? 'Quiz' : s.blocks.length > 1 ? `Block ${s.currentBlock + 1} of ${s.blocks.length}` : s.profile.mode === 'study' ? 'Study session' : 'Practice block';
 
   const header = (
     <header className="exam-header">
@@ -77,7 +78,7 @@ export function ExamScreen() {
       <div className="right">
         {s.state === 'block_active' && <span className="item-count">Item {s.currentItem + 1} / {block.itemIds.length}</span>}
         {remaining !== null && (
-          <span className={`timer${warn ? ' warn' : ''}`} role="timer" aria-label={`Time remaining in block ${fmtDuration(remaining)}`}>
+          <span className={`timer${warn ? ' warn' : ''}`} role="timer" aria-label={`Time remaining ${quiz ? 'for this question' : 'in block'} ${fmtDuration(remaining)}`}>
             {fmtDuration(remaining)}
           </span>
         )}
@@ -106,14 +107,16 @@ export function ExamScreen() {
             <p><strong>Next: {blockLabel}</strong> — {block.itemIds.length} item{block.itemIds.length === 1 ? '' : 's'}
               {s.profile.minutesPerBlock ? `, ${s.profile.minutesPerBlock} minutes` : ', untimed'}.</p>
             <ul className="small">
+              {quiz && <li>Each question has its own {Math.round(s.profile.secondsPerQuestion! / 60 * 10) / 10}-minute countdown that starts when the question appears.</li>}
+              {quiz && <li>The answer and explanation appear immediately when you choose an answer, or when time runs out. Then continue to the next question.</li>}
               {s.profile.minutesPerBlock && <li>The timer starts when you press <em>Start block</em> and keeps running if you leave or reload the page.</li>}
               {strict && <li>You can move freely within this block. Once you end the block, you cannot return to it.</li>}
               {strict && <li>Answers and explanations are shown only after the session ends.</li>}
-              {s.profile.revealAfterItem && <li>Study mode: check each answer to see the key and explanation immediately.</li>}
+              {s.profile.revealAfterItem && !quiz && <li>Study mode: check each answer to see the key and explanation immediately.</li>}
               <li>Keyboard: ←/→ or P/N to move, A–E to choose, M to mark.</li>
             </ul>
             <div className="row">
-              <button className="btn primary" onClick={() => act(E.startBlock)} autoFocus>Start block</button>
+              <button className="btn primary" onClick={() => act(E.startBlock)} autoFocus>{quiz ? 'Start quiz' : 'Start block'}</button>
               <span className="spacer" />
               <button className="btn quiet" onClick={() => setConfirmEnd('session')}>End session</button>
             </div>
@@ -177,7 +180,7 @@ export function ExamScreen() {
       {header}
       <div className="exam-toolbar" role="toolbar" aria-label="Item tools">
         <button className="btn small" aria-pressed={r.marked} onClick={() => act(E.toggleMark)}>⚑ {r.marked ? 'Marked' : 'Mark'}</button>
-        <button className="btn small" aria-expanded={panel === 'nav'} onClick={() => setPanel(panel === 'nav' ? 'none' : 'nav')}>Navigator</button>
+        {!quiz && <button className="btn small" aria-expanded={panel === 'nav'} onClick={() => setPanel(panel === 'nav' ? 'none' : 'nav')}>Navigator</button>}
         <button className="btn small" aria-expanded={panel === 'notes'} onClick={() => setPanel(panel === 'notes' ? 'none' : 'notes')}>Notes{r.note ? ' •' : ''}</button>
         {settings.showConfidence && !reveal && (
           <span className="row small" role="group" aria-label="Confidence">
@@ -199,7 +202,7 @@ export function ExamScreen() {
           />
           {s.profile.revealAfterItem && !reveal && (
             <div style={{ maxWidth: 'var(--exam-reading-width)', margin: '0.75rem auto 0' }}>
-              <button className="btn primary" disabled={!r.selected.length && !r.text?.trim()} onClick={() => act(E.reveal)}>Check answer</button>
+              <button className={`btn ${quiz ? 'teal' : 'primary'}`} disabled={!quiz && !r.selected.length && !r.text?.trim()} onClick={() => act(E.reveal)}>{quiz && !r.selected.length && !r.text?.trim() ? 'Show answer' : 'Check answer'}</button>
             </div>
           )}
         </main>
@@ -230,10 +233,15 @@ export function ExamScreen() {
       <nav className="exam-footer" aria-label="Item navigation">
         <button className="btn" onClick={() => act(E.prev)} disabled={s.currentItem === 0}>Previous</button>
         <div className="center">
-          <button className="btn" onClick={() => act(E.openReview)}>Review block</button>
+          {quiz ? <span className="small muted" aria-live="polite">{reveal ? (r.timedOut ? "Time's up" : 'Answered') : 'Choose an answer'} · {sum.items.filter((i) => i.answered).length}/{sum.total} done</span>
+            : <button className="btn" onClick={() => act(E.openReview)}>Review block</button>}
         </div>
-        {isLast ? <button className="btn primary" onClick={() => act(E.openReview)}>Review &amp; end</button>
-          : <button className="btn primary" onClick={() => act(E.next)}>Next</button>}
+        {quiz
+          ? isLast
+            ? <button className="btn teal" disabled={!reveal} onClick={() => act((x, t) => E.sealBlock(x, t, 'submitted'))}>Finish quiz</button>
+            : <button className="btn teal" disabled={!reveal} onClick={() => act(E.next)}>Next question</button>
+          : isLast ? <button className="btn primary" onClick={() => act(E.openReview)}>Review &amp; end</button>
+            : <button className="btn primary" onClick={() => act(E.next)}>Next</button>}
       </nav>
       {endSessionModal}{settingsModal}
     </div>

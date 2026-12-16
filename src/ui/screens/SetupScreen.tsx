@@ -1,15 +1,16 @@
 import { useEffect, useMemo, useState } from 'react';
 import { db } from '../../data/db';
 import * as E from '../../domain/exam/engine';
-import { PROFILES, getProfile } from '../../domain/exam/profiles';
+import { PROFILES, QUIZ_SECONDS, getProfile } from '../../domain/exam/profiles';
 import type { CanonicalQuestion } from '../../domain/questions/types';
 import { navigate, useStore } from '../store';
 
-export function SetupScreen({ preselected }: { preselected?: string[] }) {
+export function SetupScreen({ preselected, profile: preProfile }: { preselected?: string[]; profile?: string }) {
   const { banks, active, setActive } = useStore();
   const [bankIds, setBankIds] = useState<Set<string>>(new Set(preselected ?? []));
-  const [profileId, setProfileId] = useState(PROFILES[0].id);
-  const [count, setCount] = useState(20);
+  const [profileId, setProfileId] = useState(preProfile && getProfile(preProfile) ? preProfile : PROFILES[0].id);
+  const [count, setCount] = useState(preProfile === 'quiz-2min' ? 10 : 20);
+  const [seconds, setSeconds] = useState(QUIZ_SECONDS);
   const [minutes, setMinutes] = useState(60);
   const [order, setOrder] = useState<'random' | 'source'>('random');
   const [shuffleOpts, setShuffleOpts] = useState(false);
@@ -21,9 +22,15 @@ export function SetupScreen({ preselected }: { preselected?: string[] }) {
   const profile = getProfile(profileId)!;
 
   useEffect(() => { if (preselected) setBankIds(new Set(preselected)); }, [preselected?.join(',')]);
+  useEffect(() => { if (preProfile && getProfile(preProfile)) pickProfile(preProfile); }, [preProfile]);
+  const pickProfile = (id: string) => { setProfileId(id); setCount(id === 'quiz-2min' ? 10 : 20); };
   useEffect(() => {
-    db.questions.where('bankId').anyOf([...bankIds]).filter((q) => q.readiness === 'ready').toArray().then(setPool);
-  }, [bankIds]);
+    db.questions.where('bankId').anyOf([...bankIds]).filter((q) => q.readiness === 'ready').toArray().then((qs) => {
+      // Keep the order of the source files: banks as listed, then each question's position in its file.
+      const rank = new Map(banks.map((b, i) => [b.id, i]));
+      setPool(qs.sort((a, b) => (rank.get(a.bankId) ?? 0) - (rank.get(b.bankId) ?? 0) || (a.seq ?? 0) - (b.seq ?? 0)));
+    });
+  }, [bankIds, banks]);
   useEffect(() => {
     db.sessions.toArray().then((ss) => setSeen(new Set(ss.flatMap((s) => Object.entries(s.responses).filter(([, r]) => r.visits > 0).map(([id]) => id)))));
   }, []);
@@ -42,7 +49,9 @@ export function SetupScreen({ preselected }: { preselected?: string[] }) {
         const tag = (q: CanonicalQuestion) => (seen.has(q.id) ? 1 : 0) + rand() * 0.5;
         candidates = [...eligible].sort((a, b) => tag(a) - tag(b));
       }
-      const p = profile.id === 'custom-timed' ? { ...profile, minutesPerBlock: minutes || null, itemsPerBlock: Math.max(1, effective) } : profile;
+      const p = profile.id === 'custom-timed' ? { ...profile, minutesPerBlock: minutes || null, itemsPerBlock: Math.max(1, effective) }
+        : profile.id === 'quiz-2min' ? { ...profile, secondsPerQuestion: Math.max(10, seconds || QUIZ_SECONDS) }
+        : profile;
       const s = E.buildSession(candidates, p, {
         id: `s_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 7)}`,
         count: effective,
@@ -94,8 +103,13 @@ export function SetupScreen({ preselected }: { preselected?: string[] }) {
 
         <section className="panel" aria-labelledby="prof">
           <h2 id="prof" style={{ marginTop: 0 }}>Session</h2>
+          <div className="mode-switch" role="group" aria-label="Session type">
+            <button type="button" className="btn teal-outline" aria-pressed={profileId === 'quiz-2min'} onClick={() => pickProfile('quiz-2min')}>Quiz<small>2 min / question · instant answers</small></button>
+            <button type="button" className="btn" aria-pressed={profile.mode === 'strict'} onClick={() => pickProfile('usmle-step1-style-block')}>Exam block<small>timed · answers at the end</small></button>
+            <button type="button" className="btn" aria-pressed={profileId === 'study-tutor'} onClick={() => pickProfile('study-tutor')}>Study<small>untimed · instant answers</small></button>
+          </div>
           <label className="field"><span>Profile</span>
-            <select value={profileId} onChange={(e) => setProfileId(e.target.value)}>
+            <select value={profileId} onChange={(e) => pickProfile(e.target.value)}>
               {PROFILES.map((p) => <option key={p.id} value={p.id}>{p.title}</option>)}
             </select>
           </label>
@@ -103,6 +117,11 @@ export function SetupScreen({ preselected }: { preselected?: string[] }) {
           <label className="field"><span>Number of questions (available: {maxCount})</span>
             <input type="number" min={1} max={Math.max(1, maxCount)} value={count} onChange={(e) => setCount(Math.max(1, +e.target.value || 1))} />
           </label>
+          {profile.id === 'quiz-2min' && (
+            <label className="field"><span>Seconds per question (default {QUIZ_SECONDS} = 2 minutes)</span>
+              <input type="number" min={10} max={1800} step={10} value={seconds} onChange={(e) => setSeconds(Math.max(0, +e.target.value || 0))} />
+            </label>
+          )}
           {profile.id === 'custom-timed' && (
             <label className="field"><span>Minutes for the block (0 = untimed)</span>
               <input type="number" min={0} max={600} value={minutes} onChange={(e) => setMinutes(Math.max(0, +e.target.value || 0))} />
@@ -116,11 +135,11 @@ export function SetupScreen({ preselected }: { preselected?: string[] }) {
           <label className="check"><input type="checkbox" checked={unseenFirst} onChange={(e) => setUnseenFirst(e.target.checked)} />Prefer questions I have not seen</label>
           <label className="check"><input type="checkbox" checked={shuffleOpts} onChange={(e) => setShuffleOpts(e.target.checked)} />Shuffle answer options (skipped for items that refer to option letters)</label>
           <p className="small">
-            {profile.minutesPerBlock || profile.id === 'custom-timed' ? '' : 'Untimed. '}
-            {effective > 0 && profile.id !== 'custom-timed' && `${Math.ceil(effective / profile.itemsPerBlock)} block(s) of up to ${profile.itemsPerBlock} items${profile.minutesPerBlock ? `, ${profile.minutesPerBlock} min each` : ''}.`}
+            {profile.minutesPerBlock || profile.id === 'custom-timed' || profile.id === 'quiz-2min' ? '' : 'Untimed. '}
+            {effective > 0 && profile.id !== 'custom-timed' && profile.id !== 'quiz-2min' && `${Math.ceil(effective / profile.itemsPerBlock)} block(s) of up to ${profile.itemsPerBlock} items${profile.minutesPerBlock ? `, ${profile.minutesPerBlock} min each` : ''}.`}
           </p>
           {error && <p className="banner error" role="alert">{error}</p>}
-          <button className="btn primary" disabled={effective === 0} onClick={start}>Create session</button>
+          <button className={`btn ${profile.id === 'quiz-2min' ? 'teal' : 'primary'}`} disabled={effective === 0} onClick={start}>{profile.id === 'quiz-2min' ? 'Create quiz' : 'Create session'}</button>
         </section>
       </div>
     </main>

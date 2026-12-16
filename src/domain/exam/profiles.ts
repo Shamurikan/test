@@ -13,6 +13,8 @@ export interface ExamProfile {
   itemsPerBlock: number;
   /** null = untimed. */
   minutesPerBlock: number | null;
+  /** Quiz mode: each question has its own countdown and is revealed when answered or when time is up. */
+  secondsPerQuestion?: number | null;
   /** Once closed, a block cannot be reopened. */
   lockBlockOnSubmit: boolean;
   /** Show correctness/explanations after each item (study only). */
@@ -23,6 +25,8 @@ export interface ExamProfile {
   asOf: string;
   note?: string;
 }
+
+export const QUIZ_SECONDS = 120;
 
 export const PROFILES: ExamProfile[] = [
   {
@@ -68,6 +72,20 @@ export const PROFILES: ExamProfile[] = [
     allowPause: true,
     verification: 'User-defined Luminate practice profile; not an official exam structure.',
     asOf: '2026-12-15',
+  },
+  {
+    id: 'quiz-2min',
+    version: '1',
+    title: 'Quiz (2 min per question, instant feedback)',
+    mode: 'study',
+    itemsPerBlock: 1000,
+    minutesPerBlock: null,
+    secondsPerQuestion: QUIZ_SECONDS,
+    lockBlockOnSubmit: false,
+    revealAfterItem: true,
+    allowPause: false,
+    verification: 'Luminate quiz mode: a 2-minute countdown per question; the answer and explanation appear as soon as you answer or time runs out. Not an official exam structure.',
+    asOf: '2026-12-16',
   },
   {
     id: 'study-tutor',

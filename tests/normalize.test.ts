@@ -82,4 +82,14 @@ describe('normalizeBank', () => {
     expect(r.adapter).toBe('none');
     expect(r.diagnostics[0].level).toBe('error');
   });
+
+  it('records each question position in its file so "source order" can be honoured', () => {
+    const many = Array.from({ length: 12 }, (_, i) => ({ id: `e${i + 1}`, stem: 's', options: ['a', 'b'], answer: 'A' }));
+    const { questions } = normalizeBank(many, 'b');
+    expect(questions.map((q) => q.seq)).toEqual(many.map((_, i) => i));
+    // database key order would be e1, e10, e11, e12, e2...; seq restores file order
+    const byKey = [...questions].sort((a, b) => a.id.localeCompare(b.id));
+    expect(byKey[1].id).toBe('b:e10');
+    expect([...byKey].sort((a, b) => a.seq! - b.seq!).map((q) => q.id.split(':')[1]).slice(0, 3)).toEqual(['e1', 'e2', 'e3']);
+  });
 });

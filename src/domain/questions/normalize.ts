@@ -359,6 +359,7 @@ export function normalizeRecord(raw: unknown, index: number, bankId: string, see
     id: `${bankId}:${baseId}`,
     bankId,
     occurrenceId: nonEmpty(rec.occurrence_id),
+    seq: index,
     type,
     stem,
     sharedContext: toRich(play.case_context) ?? toRich(rec.case_context) ?? toRich(rec.context) ?? toRich(rec.vignette),

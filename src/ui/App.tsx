@@ -1,16 +1,15 @@
 import { ExamScreen } from './screens/ExamScreen';
-import { LibraryScreen } from './screens/LibraryScreen';
 import { SetupScreen } from './screens/SetupScreen';
 import { ReportScreen, ReportsList } from './screens/ReportScreen';
 import { HomeScreen, SettingsScreen } from './screens/HomeSettings';
 import { useStore, type Route } from './store';
 
-const NAV: { name: Route['name']; label: string; hash: string }[] = [
-  { name: 'home', label: 'Home', hash: '#/' },
-  { name: 'library', label: 'Question banks', hash: '#/library' },
-  { name: 'setup', label: 'New session', hash: '#/setup' },
-  { name: 'reports', label: 'Reports', hash: '#/reports' },
-  { name: 'settings', label: 'Settings', hash: '#/settings' },
+const NAV: { label: string; hash: string; active: (r: Route, h: string) => boolean }[] = [
+  { label: 'Home', hash: '#/', active: (r, h) => r.name === 'home' && h !== '#/banks' },
+  { label: 'Question banks', hash: '#/banks', active: (_r, h) => h === '#/banks' },
+  { label: 'New session', hash: '#/setup', active: (r) => r.name === 'setup' },
+  { label: 'Reports', hash: '#/reports', active: (r) => r.name === 'reports' || r.name === 'report' },
+  { label: 'Settings', hash: '#/settings', active: (r) => r.name === 'settings' },
 ];
 
 export function App() {
@@ -18,21 +17,20 @@ export function App() {
   if (!ready) return <p role="status" style={{ padding: '2rem' }}>Loading Luminate…</p>;
   const error = storageError && <p className="banner error" role="alert" style={{ margin: '0.5rem 1rem' }}>{storageError}</p>;
   if (route.name === 'exam') return <>{error}<ExamScreen /></>;
-  const current = route.name === 'report' ? 'reports' : route.name;
+  const hash = window.location.hash;
   return (
     <>
       <a className="skip-link" href="#main">Skip to content</a>
       <header className="shell-header">
         <a className="brand" href="#/"><img src="./icon-192.png" alt="" /> Luminate</a>
         <nav className="shell-nav" aria-label="Main">
-          {NAV.map((n) => <a key={n.name} href={n.hash} aria-current={current === n.name ? 'page' : undefined}>{n.label}</a>)}
+          {NAV.map((n) => <a key={n.label} href={n.hash} aria-current={n.active(route, hash) ? 'page' : undefined}>{n.label}</a>)}
           {active && <a href="#/exam">Resume ▸</a>}
         </nav>
       </header>
       {error}
       {route.name === 'home' && <HomeScreen />}
-      {route.name === 'library' && <LibraryScreen />}
-      {route.name === 'setup' && <SetupScreen preselected={route.bankIds} />}
+      {route.name === 'setup' && <SetupScreen preselected={route.bankIds} profile={route.profile} />}
       {route.name === 'report' && <ReportScreen sessionId={route.sessionId} />}
       {route.name === 'reports' && <ReportsList />}
       {route.name === 'settings' && <SettingsScreen />}

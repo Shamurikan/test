@@ -7,17 +7,20 @@ import * as E from '../domain/exam/engine';
 export type Route =
   | { name: 'home' }
   | { name: 'library' }
-  | { name: 'setup'; bankIds?: string[] }
+  | { name: 'setup'; bankIds?: string[]; profile?: string }
   | { name: 'exam' }
   | { name: 'report'; sessionId: string }
   | { name: 'reports' }
   | { name: 'settings' };
 
 export function parseHash(h: string): Route {
-  const [, name, arg] = h.replace(/^#\/?/, '#/').split('/');
+  const [, name, arg, profile] = h.replace(/^#\/?/, '#/').split('/');
+  const ids = arg && arg !== '-' ? decodeURIComponent(arg).split(',') : undefined;
   switch (name) {
-    case 'library': return { name: 'library' };
-    case 'setup': return { name: 'setup', bankIds: arg ? decodeURIComponent(arg).split(',') : undefined };
+    // The question-bank library now lives on the home page.
+    case 'library':
+    case 'banks': return { name: 'home' };
+    case 'setup': return { name: 'setup', bankIds: ids, profile: profile ? decodeURIComponent(profile) : undefined };
     case 'exam': return { name: 'exam' };
     case 'report': return arg ? { name: 'report', sessionId: decodeURIComponent(arg) } : { name: 'reports' };
     case 'reports': return { name: 'reports' };
@@ -28,7 +31,10 @@ export function parseHash(h: string): Route {
 
 export const href = (r: Route): string => {
   switch (r.name) {
-    case 'setup': return `#/setup${r.bankIds?.length ? '/' + encodeURIComponent(r.bankIds.join(',')) : ''}`;
+    case 'setup': {
+      const ids = r.bankIds?.length ? encodeURIComponent(r.bankIds.join(',')) : '-';
+      return r.profile ? `#/setup/${ids}/${encodeURIComponent(r.profile)}` : r.bankIds?.length ? `#/setup/${ids}` : '#/setup';
+    }
     case 'report': return `#/report/${encodeURIComponent(r.sessionId)}`;
     case 'home': return '#/';
     default: return `#/${r.name}`;

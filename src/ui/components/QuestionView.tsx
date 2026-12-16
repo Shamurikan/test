@@ -1,6 +1,7 @@
 import type { CanonicalQuestion } from '../../domain/questions/types';
 import type { ItemResponse } from '../../domain/exam/engine';
 import { Rich, Media } from './Rich';
+import { gradeObjective } from '../../domain/exam/scoring';
 
 interface Props {
   q: CanonicalQuestion;
@@ -71,7 +72,15 @@ export function QuestionView({ q, r, order, number, total, reveal, readOnly, onS
       )}
 
       {reveal && (
-        <section className="feedback" aria-label="Answer and explanation">
+        <section className="feedback" aria-label="Answer and explanation" aria-live="polite">
+          {(() => {
+            const o = gradeObjective(q, r);
+            if (r.timedOut) return <p className="verdict-banner v-time">⏱ Time&apos;s up{r.selected.length ? '' : ' — no answer was given'}.</p>;
+            if (o === 'correct') return <p className="verdict-banner v-ok">✓ Correct</p>;
+            if (o === 'incorrect') return <p className="verdict-banner v-bad">✗ Incorrect</p>;
+            if (o === 'unanswered' && q.type !== 'short_answer') return <p className="verdict-banner v-time">Not answered</p>;
+            return null;
+          })()}
           {!q.answerKey.verified && <p className="banner warn">This item has no verified answer key and is not auto-graded.</p>}
           {q.type === 'short_answer' && q.answerKey.modelAnswer && (<><h3>Model answer</h3><Rich content={q.answerKey.modelAnswer} /></>)}
           {q.explanation && (<><h3>Explanation</h3><Rich content={q.explanation} /></>)}
