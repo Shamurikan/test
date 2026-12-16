@@ -86,15 +86,15 @@ export function BankLibrary() {
 
   return (
     <div id="banks" className="bank-library">
-      <section className="panel accent-blue" aria-labelledby="imp">
-        <h2 id="imp" style={{ marginTop: 0 }}>Import</h2>
+      <section className="panel" aria-labelledby="imp">
+        <h2 id="imp" style={{ marginTop: 0 }}>Add question banks</h2>
         <div
           className={`dropzone${over ? ' over' : ''}`}
           onDragOver={(e) => { e.preventDefault(); setOver(true); }}
           onDragLeave={() => setOver(false)}
           onDrop={(e) => { e.preventDefault(); setOver(false); runImport(readFiles(e.dataTransfer.files)); }}
         >
-          <p style={{ marginTop: 0 }}>Drop a <strong>.zip</strong> of your bank folders or <strong>.json</strong> files here, or choose:</p>
+          <p>Drop <strong>.zip</strong> or <strong>.json</strong> files here, or choose:</p>
           <div className="row" style={{ justifyContent: 'center' }}>
             <label className="btn primary">Choose ZIP or JSON files
               <input type="file" accept=".json,.zip,application/json,application/zip" multiple className="sr-only" onChange={(e) => { const fl = e.target.files; if (fl?.length) runImport(readFiles([...fl])); e.target.value = ''; }} disabled={busy} />
@@ -104,10 +104,10 @@ export function BankLibrary() {
                 <input type="file" className="sr-only" multiple disabled={busy} {...({ webkitdirectory: '' } as Record<string, string>)} onChange={(e) => { const fl = e.target.files; if (fl?.length) runImport(readFiles([...fl])); e.target.value = ''; }} />
               </label>
             )}
-            <button className="btn teal" onClick={syncRepo} disabled={busy}>Load banks from GitHub</button>
+            <button className="btn accent" onClick={syncRepo} disabled={busy}>Load banks from GitHub</button>
             <button className="btn" onClick={loadSample} disabled={busy}>Load sample bank</button>
           </div>
-          <p className="small muted">Upload from this device, or add files to the repository's <code>banks/</code> folder on GitHub and press <em>Load banks from GitHub</em>. ZIP keeps your folder structure and images/audio referenced relative to each JSON file. Imported banks are stored on this device only.</p>
+          <p className="small muted" style={{ margin: '0.9rem 0 0' }}>Or upload files to the repository&rsquo;s <code>banks/</code> folder on GitHub and press <em>Load banks from GitHub</em>. Banks are stored on this device only.</p>
         </div>
         <details style={{ marginTop: '0.75rem' }}>
           <summary className="small">Paste JSON instead (useful where file pickers are restricted)</summary>
@@ -122,10 +122,10 @@ export function BankLibrary() {
 
       <section aria-labelledby="lib">
         <div className="row">
-          <h2 id="lib" style={{ margin: 0 }}>Your question banks</h2>
+          <h2 id="lib" style={{ margin: 0 }}>Library</h2>
           <span className="spacer" />
           <input type="search" placeholder="Search banks" aria-label="Search banks" value={query} onChange={(e) => setQuery(e.target.value)} />
-          <a className={`btn teal${selected.size ? '' : ' disabled'}`} aria-disabled={!selected.size} href={selected.size ? href({ name: 'setup', bankIds: [...selected], profile: 'quiz-2min' }) : undefined}>
+          <a className={`btn accent${selected.size ? '' : ' disabled'}`} aria-disabled={!selected.size} href={selected.size ? href({ name: 'setup', bankIds: [...selected], profile: 'quiz-2min' }) : undefined}>
             Quiz selected{selected.size ? ` (${selected.size})` : ''}
           </a>
           <a className={`btn primary${selected.size ? '' : ' disabled'}`} aria-disabled={!selected.size} href={selected.size ? href({ name: 'setup', bankIds: [...selected] }) : undefined}>
@@ -154,7 +154,7 @@ export function BankLibrary() {
                   </div>
                 </div>
                 <div className="row">
-                  <a className="btn small teal" href={href({ name: 'setup', bankIds: [b.id], profile: 'quiz-2min' })}>Quiz</a>
+                  <a className="btn small accent" href={href({ name: 'setup', bankIds: [b.id], profile: 'quiz-2min' })}>Quiz</a>
                   <a className="btn small" href={href({ name: 'setup', bankIds: [b.id] })}>Exam</a>
                   <button className="btn small" onClick={() => setInspect(b)}>Details</button>
                 </div>

@@ -3,6 +3,7 @@ import * as E from '../../domain/exam/engine';
 import { fmtDuration } from '../../domain/reports/analytics';
 import { QuestionView } from '../components/QuestionView';
 import { Modal } from '../components/Modal';
+import { Mark } from '../components/Mark';
 import { useStore } from '../store';
 
 function useNow(active: boolean) {
@@ -71,8 +72,8 @@ export function ExamScreen() {
   const header = (
     <header className="exam-header">
       <div className="left">
-        <img className="exam-mark-small" src="./icon-192.png" alt="" />
-        <span className="brand-text small">Luminate</span>
+        <Mark size={22} />
+        <span className="brand-text">Luminate</span>
       </div>
       <div className="block-label">{blockLabel}</div>
       <div className="right">
@@ -202,7 +203,7 @@ export function ExamScreen() {
           />
           {s.profile.revealAfterItem && !reveal && (
             <div style={{ maxWidth: 'var(--exam-reading-width)', margin: '0.75rem auto 0' }}>
-              <button className={`btn ${quiz ? 'teal' : 'primary'}`} disabled={!quiz && !r.selected.length && !r.text?.trim()} onClick={() => act(E.reveal)}>{quiz && !r.selected.length && !r.text?.trim() ? 'Show answer' : 'Check answer'}</button>
+              <button className={`btn ${quiz ? 'accent' : 'primary'}`} disabled={!quiz && !r.selected.length && !r.text?.trim()} onClick={() => act(E.reveal)}>{quiz && !r.selected.length && !r.text?.trim() ? 'Show answer' : 'Check answer'}</button>
             </div>
           )}
         </main>
@@ -238,8 +239,8 @@ export function ExamScreen() {
         </div>
         {quiz
           ? isLast
-            ? <button className="btn teal" disabled={!reveal} onClick={() => act((x, t) => E.sealBlock(x, t, 'submitted'))}>Finish quiz</button>
-            : <button className="btn teal" disabled={!reveal} onClick={() => act(E.next)}>Next question</button>
+            ? <button className="btn accent" disabled={!reveal} onClick={() => act((x, t) => E.sealBlock(x, t, 'submitted'))}>Finish quiz</button>
+            : <button className="btn accent" disabled={!reveal} onClick={() => act(E.next)}>Next question</button>
           : isLast ? <button className="btn primary" onClick={() => act(E.openReview)}>Review &amp; end</button>
             : <button className="btn primary" onClick={() => act(E.next)}>Next</button>}
       </nav>

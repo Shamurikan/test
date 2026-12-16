@@ -50,8 +50,8 @@ try {
   page.on('pageerror', (e) => consoleErrors.push(e.message));
   await page.goto(BASE);
 
-  await check('home renders with hero, tiles and the question-bank library', async () => {
-    await page.getByRole('heading', { name: 'Practice smarter with Luminate' }).waitFor();
+  await check('home renders with simple header and the question-bank library', async () => {
+    await page.getByRole('heading', { name: /Today.s practice/ }).waitFor();
     await page.getByRole('heading', { name: 'Question banks', level: 2, exact: true }).waitFor(); // library lives on Home
     await page.getByRole('button', { name: 'Load banks from GitHub' }).waitFor();
     await page.getByRole('link', { name: /Start a quiz/ }).waitFor();
@@ -302,7 +302,7 @@ try {
     await c5.close();
   });
 
-  await check('home on phone: hero, tiles and banks, no horizontal overflow (light + dark)', async () => {
+  await check('home on phone: header and banks, no horizontal overflow (light + dark)', async () => {
     const c6 = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 });
     const h = await c6.newPage();
     await h.goto(`${BASE}/#/`);

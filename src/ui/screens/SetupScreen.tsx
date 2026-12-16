@@ -104,7 +104,7 @@ export function SetupScreen({ preselected, profile: preProfile }: { preselected?
         <section className="panel" aria-labelledby="prof">
           <h2 id="prof" style={{ marginTop: 0 }}>Session</h2>
           <div className="mode-switch" role="group" aria-label="Session type">
-            <button type="button" className="btn teal-outline" aria-pressed={profileId === 'quiz-2min'} onClick={() => pickProfile('quiz-2min')}>Quiz<small>2 min / question · instant answers</small></button>
+            <button type="button" className="btn accent-outline" aria-pressed={profileId === 'quiz-2min'} onClick={() => pickProfile('quiz-2min')}>Quiz<small>2 min / question · instant answers</small></button>
             <button type="button" className="btn" aria-pressed={profile.mode === 'strict'} onClick={() => pickProfile('usmle-step1-style-block')}>Exam block<small>timed · answers at the end</small></button>
             <button type="button" className="btn" aria-pressed={profileId === 'study-tutor'} onClick={() => pickProfile('study-tutor')}>Study<small>untimed · instant answers</small></button>
           </div>
@@ -139,7 +139,7 @@ export function SetupScreen({ preselected, profile: preProfile }: { preselected?
             {effective > 0 && profile.id !== 'custom-timed' && profile.id !== 'quiz-2min' && `${Math.ceil(effective / profile.itemsPerBlock)} block(s) of up to ${profile.itemsPerBlock} items${profile.minutesPerBlock ? `, ${profile.minutesPerBlock} min each` : ''}.`}
           </p>
           {error && <p className="banner error" role="alert">{error}</p>}
-          <button className={`btn ${profile.id === 'quiz-2min' ? 'teal' : 'primary'}`} disabled={effective === 0} onClick={start}>{profile.id === 'quiz-2min' ? 'Create quiz' : 'Create session'}</button>
+          <button className={`btn ${profile.id === 'quiz-2min' ? 'accent' : 'primary'}`} disabled={effective === 0} onClick={start}>{profile.id === 'quiz-2min' ? 'Create quiz' : 'Create session'}</button>
         </section>
       </div>
     </main>

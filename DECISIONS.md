@@ -17,3 +17,7 @@ Use this file to record durable architectural/product decisions. Each entry: dat
 - **Consequences:** Exam engine is pure and framework-independent; sessions store immutable question snapshots and `gradingPolicyVersion`.
 - **Migration impact:** Dexie schema version 1; future changes must add a versioned migration.
 - **Review trigger:** When cloud sync or multi-device accounts are added.
+
+## Visual identity: Lune crescent mark (applied to Luminate)
+- Mark, palette (ink/white dominant, soft lavender/moonbeam accents under 25%), and type (Instrument Serif, Inter, DM Mono) applied; fonts self-hosted via @fontsource so the offline PWA works. App name stays Luminate.
+- Interface simplified: nav is Home / Reports / Settings; Home is a single column (start quiz/exam, banks). Correct/incorrect use muted green/red plus text labels.

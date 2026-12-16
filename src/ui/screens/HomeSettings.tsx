@@ -20,58 +20,51 @@ export function HomeScreen() {
   const reports = recent.map(buildReport);
   const graded = reports.reduce((a, r) => a + r.objective.graded, 0);
   const correct = reports.reduce((a, r) => a + r.objective.correct, 0);
+  const kind = (x: E.Session) => (x.profile.secondsPerQuestion ? 'Quiz' : x.profile.mode === 'strict' ? 'Exam' : x.profile.mode === 'study' ? 'Study' : 'Practice');
   return (
-    <main id="main">
-      <section className="hero" aria-labelledby="hero-title">
-        <div className="hero-inner">
-          <p className="eyebrow">Question-bank practice</p>
-          <h1 id="hero-title">Practice smarter with Luminate</h1>
-          <p className="hero-sub">Timed exam blocks, or quick quizzes with instant answers and explanations, on your own question banks.</p>
-          <div className="row hero-actions">
-            <a className="btn hero-quiz" href={href({ name: 'setup', profile: 'quiz-2min' })}>Start a quiz <span className="muted-on-dark">· 2 min / question</span></a>
-            <a className="btn hero-exam" href={href({ name: 'setup' })}>Start an exam block</a>
-            {active && <a className="btn hero-resume" href="#/exam">Resume session ▸</a>}
-          </div>
+    <main id="main" className="page">
+      <header className="home-head">
+        <p className="label">Question-bank practice</p>
+        <h1>Today&rsquo;s practice</h1>
+        <p className="lede">Quizzes with instant answers, or timed exam blocks, on your own question banks.</p>
+        <div className="row">
+          <a className="btn primary" href={href({ name: 'setup', profile: 'quiz-2min' })}>Start a quiz</a>
+          <a className="btn" href={href({ name: 'setup' })}>Start an exam block</a>
+          {active && <a className="btn quiet" href="#/exam">Resume session →</a>}
         </div>
-      </section>
+        <p className="figures label" aria-label="Overview">
+          {banks.length} bank{banks.length === 1 ? '' : 's'} · {ready} ready · {recent.length} attempt{recent.length === 1 ? '' : 's'} · {fmtPct(graded ? (100 * correct) / graded : null)} correct
+        </p>
+      </header>
 
-      <div className="page">
-        {active && (
-          <section className="panel accent-amber" aria-label="Continue">
-            <strong>Continue where you left off</strong>
-            <p style={{ margin: '0.25rem 0 0.6rem' }}>{active.title} — {active.state === 'block_active' || active.state === 'block_review' ? `question ${active.currentItem + 1} of ${E.currentBlock(active).itemIds.length}` : `block ${active.currentBlock + 1} ready to start`} ({E.blockSummary(active).answered} answered).</p>
-            <a className="btn primary" href="#/exam">Resume session</a>
-          </section>
-        )}
-
-        <section className="tiles" aria-label="Overview">
-          <div className="tile t-blue"><b>{banks.length}</b><span>Question banks</span></div>
-          <div className="tile t-teal"><b>{ready}</b><span>Study-ready questions</span></div>
-          <div className="tile t-violet"><b>{recent.length}</b><span>Completed attempts</span></div>
-          <div className="tile t-green"><b>{fmtPct(graded ? (100 * correct) / graded : null)}</b><span>Overall raw % correct</span></div>
+      {active && (
+        <section className="panel" aria-label="Continue">
+          <p className="label">In progress</p>
+          <p style={{ margin: '0.2rem 0 0.8rem' }}>{active.title} — {active.state === 'block_active' || active.state === 'block_review' ? `question ${active.currentItem + 1} of ${E.currentBlock(active).itemIds.length}` : `block ${active.currentBlock + 1} ready to start`}.</p>
+          <a className="btn primary" href="#/exam">Resume</a>
         </section>
+      )}
 
-        {recent.length > 0 && (
-          <section className="panel" aria-labelledby="recent">
-            <h2 id="recent" style={{ marginTop: 0 }}>Recent attempts</h2>
-            <ul className="recent-list">
-              {recent.slice(0, 5).map((s, i) => { const r = reports[i]; return (
-                <li key={s.id}>
-                  <span className={`badge ${s.profile.secondsPerQuestion ? 'badge-teal' : s.profile.mode === 'strict' ? 'badge-blue' : 'badge-violet'}`}>{s.profile.secondsPerQuestion ? 'Quiz' : s.profile.mode === 'strict' ? 'Exam' : s.profile.mode === 'study' ? 'Study' : 'Practice'}</span>
-                  <a href={href({ name: 'report', sessionId: s.id })}>{new Date(s.completedAt ?? s.createdAt).toLocaleDateString()} · {s.title}</a>
-                  <span className="spacer" />
-                  <strong>{fmtPct(r.objective.percent)}</strong> <span className="muted small">({r.objective.correct}/{r.objective.graded})</span>
-                </li>
-              ); })}
-            </ul>
-            <a href="#/reports" className="small">All reports</a>
-          </section>
-        )}
+      {recent.length > 0 && (
+        <section aria-labelledby="recent">
+          <h2 id="recent">Recent attempts</h2>
+          <ul className="recent-list">
+            {recent.slice(0, 5).map((s, i) => { const r = reports[i]; return (
+              <li key={s.id}>
+                <span className="label kind">{kind(s)}</span>
+                <a href={href({ name: 'report', sessionId: s.id })}>{new Date(s.completedAt ?? s.createdAt).toLocaleDateString()} · {s.title}</a>
+                <span className="spacer" />
+                <strong>{fmtPct(r.objective.percent)}</strong> <span className="muted small">{r.objective.correct}/{r.objective.graded}</span>
+              </li>
+            ); })}
+          </ul>
+          <a href="#/reports" className="small">All reports</a>
+        </section>
+      )}
 
-        <h2 className="section-title" id="banks-title">Question banks</h2>
-        <BankLibrary />
-        <p className="disclaimer">Luminate is an independent study tool and is not affiliated with USMLE, NBME, FSMB or ECFMG. It does not produce official scores.</p>
-      </div>
+      <h2 id="banks-title">Question banks</h2>
+      <BankLibrary />
+      <p className="disclaimer">Luminate is an independent study tool, not affiliated with USMLE, NBME, FSMB or ECFMG. It does not produce official scores.</p>
     </main>
   );
 }
