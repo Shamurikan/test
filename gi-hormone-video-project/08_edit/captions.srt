@@ -1,0 +1,519 @@
+1
+00:00:00,500 --> 00:00:03,951
+After a meal, your gut does far more than digest.
+
+2
+00:00:04,001 --> 00:00:13,453
+It senses what has arrived, and it sends chemical signals that coordinate acid, enzymes, bile, motility, absorption, and even hunger.
+
+3
+00:00:13,503 --> 00:00:17,597
+This video follows one meal from fasting to the fed state.
+
+4
+00:00:17,647 --> 00:00:20,027
+First, a warning about vocabulary.
+
+5
+00:00:20,077 --> 00:00:24,599
+There is no single agreed list of all gastrointestinal hormones.
+
+6
+00:00:24,649 --> 00:00:26,743
+We will keep the groups apart.
+
+7
+00:00:26,793 --> 00:00:32,887
+Classical endocrine hormones are gastrin, cholecystokinin, secretin, GIP, and motilin.
+
+8
+00:00:32,937 --> 00:00:38,960
+Other gut-derived peptides include ghrelin, the proglucagon products, and peptide YY.
+
+9
+00:00:39,010 --> 00:00:42,604
+Somatostatin, histamine, and serotonin act locally.
+
+10
+00:00:42,654 --> 00:00:45,676
+Enteric neurocrines are released by nerves.
+
+11
+00:00:45,726 --> 00:00:49,463
+Insulin and glucagon belong to the pancreatic islets.
+
+12
+00:00:49,513 --> 00:00:54,393
+Bile acids and short-chain fatty acids are signals, but not hormones.
+
+13
+00:00:55,667 --> 00:01:00,517
+Enteroendocrine cells are scattered in the epithelium of the stomach and intestine.
+
+14
+00:01:00,567 --> 00:01:05,653
+Their apical surface samples the lumen, detecting nutrients, acid, and other chemicals.
+
+15
+00:01:05,703 --> 00:01:09,314
+In response they release peptides from their basolateral side.
+
+16
+00:01:09,364 --> 00:01:10,376
+The route matters.
+
+17
+00:01:10,426 --> 00:01:15,158
+In endocrine signaling, the peptide enters the blood and acts on distant targets.
+
+18
+00:01:15,208 --> 00:01:19,527
+In paracrine signaling, it diffuses a short distance to neighboring cells.
+
+19
+00:01:19,577 --> 00:01:22,951
+In neurocrine signaling, it is released by a nerve ending.
+
+20
+00:01:23,001 --> 00:01:27,143
+Some peptides use more than one route, so the label depends on context.
+
+21
+00:01:27,193 --> 00:01:30,804
+Throughout this video, we will name the route for each signal.
+
+22
+00:01:32,083 --> 00:01:35,650
+Gastrin comes from G cells, mostly in the gastric antrum.
+
+23
+00:01:35,700 --> 00:01:44,597
+Peptides and amino acids in the stomach, gastric distension, and vagal stimulation through gastrin-releasing peptide all trigger its release.
+
+24
+00:01:44,647 --> 00:01:48,277
+Gastrin travels through the blood and acts on two targets.
+
+25
+00:01:48,327 --> 00:01:52,718
+It binds CCK-B receptors on parietal cells to stimulate acid directly.
+
+26
+00:01:52,768 --> 00:01:56,716
+More importantly, it stimulates ECL cells to release histamine.
+
+27
+00:01:56,766 --> 00:01:58,175
+Histamine is paracrine.
+
+28
+00:01:58,225 --> 00:02:03,378
+It acts on H2 receptors on parietal cells, increasing hydrochloric acid secretion.
+
+29
+00:02:03,428 --> 00:02:06,678
+Gastrin also has a trophic effect on gastric mucosa.
+
+30
+00:02:06,728 --> 00:02:14,038
+Clinically, a gastrin-secreting tumor causes Zollinger-Ellison syndrome, with severe acid hypersecretion and ulcers.
+
+31
+00:02:15,333 --> 00:02:18,105
+Acid secretion must also be switched off.
+
+32
+00:02:18,155 --> 00:02:22,854
+As luminal acidity rises in the antrum, D cells release somatostatin.
+
+33
+00:02:22,904 --> 00:02:25,263
+Somatostatin is a paracrine signal.
+
+34
+00:02:25,313 --> 00:02:33,591
+It inhibits gastrin release from G cells, inhibits histamine release from ECL cells, and acts directly on parietal cells.
+
+35
+00:02:33,641 --> 00:02:39,854
+This is classic negative feedback, and it prevents the stomach from over-acidifying itself.
+
+36
+00:02:39,904 --> 00:02:46,943
+Histamine and somatostatin illustrate why local mediators must not be confused with classical hormones.
+
+37
+00:02:46,993 --> 00:02:52,243
+They act over very short distances, and they are essential to the regulation.
+
+38
+00:02:52,293 --> 00:02:54,032
+Drugs make the same point.
+
+39
+00:02:54,082 --> 00:03:01,259
+H2 blockers block the histamine receptor, while proton pump inhibitors block the parietal cell acid pump.
+
+40
+00:03:02,583 --> 00:03:05,487
+Secretin comes from S cells of the duodenum.
+
+41
+00:03:05,537 --> 00:03:07,434
+Its central stimulus is acid.
+
+42
+00:03:07,484 --> 00:03:14,416
+When acidic chyme leaves the stomach and the duodenal pH falls, S cells release secretin into the blood.
+
+43
+00:03:14,466 --> 00:03:19,988
+Secretin acts on pancreatic duct cells to produce a watery, bicarbonate-rich fluid.
+
+44
+00:03:20,038 --> 00:03:24,284
+It also stimulates bicarbonate-rich bile from the biliary ducts.
+
+45
+00:03:24,334 --> 00:03:30,058
+It reduces gastric acid delivery by inhibiting gastric secretion and slowing emptying.
+
+46
+00:03:30,108 --> 00:03:31,467
+The purpose is clear.
+
+47
+00:03:31,517 --> 00:03:39,121
+Bicarbonate neutralizes the acid, protects the mucosa, and raises the pH to a range where pancreatic enzymes work.
+
+48
+00:03:39,171 --> 00:03:41,739
+Secretin and CCK potentiate each other.
+
+49
+00:03:41,789 --> 00:03:47,177
+In cystic fibrosis, defective chloride channels impair this bicarbonate response.
+
+50
+00:03:48,500 --> 00:03:53,526
+Cholecystokinin, or CCK, comes from I cells of the duodenum and jejunum.
+
+51
+00:03:53,576 --> 00:03:58,954
+Its stimuli are long-chain fatty acids and the products of protein digestion.
+
+52
+00:03:59,004 --> 00:04:05,229
+CCK is the main hormonal stimulus for enzyme-rich pancreatic secretion from acinar cells.
+
+53
+00:04:05,279 --> 00:04:11,996
+It contracts the gallbladder and relaxes the sphincter of Oddi, so bile flows into the duodenum.
+
+54
+00:04:12,046 --> 00:04:19,822
+It slows gastric emptying, which gives the intestine time to process the load, and it contributes to satiation.
+
+55
+00:04:19,872 --> 00:04:22,007
+Remember the division of labor.
+
+56
+00:04:22,057 --> 00:04:27,647
+CCK drives enzymes, secretin drives bicarbonate, and each potentiates the other.
+
+57
+00:04:27,697 --> 00:04:33,851
+Gallbladder imaging with a CCK analogue is used clinically to test gallbladder emptying.
+
+58
+00:04:35,167 --> 00:04:42,008
+Glucose-dependent insulinotropic polypeptide, or GIP, comes from K cells in the duodenum and proximal jejunum.
+
+59
+00:04:42,058 --> 00:04:45,766
+Glucose, fatty acids, and amino acids stimulate its release.
+
+60
+00:04:45,816 --> 00:04:51,718
+GIP was first named gastric inhibitory peptide, because at high doses it inhibits gastric acid.
+
+61
+00:04:51,768 --> 00:04:55,351
+But in normal physiology its major role is as an incretin.
+
+62
+00:04:55,401 --> 00:05:00,112
+It amplifies glucose-dependent insulin secretion from pancreatic beta cells.
+
+63
+00:05:00,162 --> 00:05:02,242
+This explains the incretin effect.
+
+64
+00:05:02,292 --> 00:05:09,196
+The same amount of glucose given by mouth causes a larger insulin response than when it is given intravenously.
+
+65
+00:05:09,246 --> 00:05:12,077
+GIP and GLP-1 are the two principal incretins.
+
+66
+00:05:12,127 --> 00:05:15,711
+Insulin itself is a pancreatic hormone, not a gut hormone.
+
+67
+00:05:16,1000 --> 00:05:19,329
+Between meals the gut is not idle.
+
+68
+00:05:19,379 --> 00:05:26,677
+Motilin is released from endocrine cells of the upper small intestine in a cyclic pattern during fasting.
+
+69
+00:05:26,727 --> 00:05:37,943
+It helps coordinate the migrating motor complex, a recurring wave of strong contractions that sweeps from the stomach and upper small intestine toward the ileum.
+
+70
+00:05:37,993 --> 00:05:42,841
+This housekeeping wave clears residual food, secretions, and bacteria.
+
+71
+00:05:42,891 --> 00:05:49,768
+It recurs roughly every ninety to one hundred and twenty minutes, but timing varies between people.
+
+72
+00:05:49,818 --> 00:05:54,667
+When you eat, the pattern stops and is replaced by fed-state motility.
+
+73
+00:05:54,717 --> 00:06:01,384
+Erythromycin acts as a motilin receptor agonist, which is why it can stimulate gastric emptying.
+
+74
+00:06:02,667 --> 00:06:07,062
+Ghrelin is made mainly by X over A-like cells of the gastric fundus.
+
+75
+00:06:07,112 --> 00:06:14,252
+Unlike most gut hormones, it rises during fasting and before expected meals, and falls after nutrients arrive.
+
+76
+00:06:14,302 --> 00:06:21,704
+Acylation by an enzyme called GOAT activates ghrelin, which then acts on the growth hormone secretagogue receptor.
+
+77
+00:06:21,754 --> 00:06:25,103
+In the hypothalamus it stimulates appetite circuits.
+
+78
+00:06:25,153 --> 00:06:29,941
+It also stimulates growth hormone release and influences gastric motility.
+
+79
+00:06:29,991 --> 00:06:34,582
+Note that your summary lists epsilon cells of the islets as the source.
+
+80
+00:06:34,632 --> 00:06:37,916
+The pancreatic epsilon cell is only a minor source.
+
+81
+00:06:37,966 --> 00:06:39,746
+The stomach is the main one.
+
+82
+00:06:39,796 --> 00:06:43,733
+Ghrelin is a gut-derived peptide, not a classical GI hormone.
+
+83
+00:06:44,1000 --> 00:06:54,408
+Glucagon-like peptide one, or GLP-1, comes from L cells, which are most numerous in the distal small intestine and colon.
+
+84
+00:06:54,458 --> 00:07:01,364
+Carbohydrates and fats stimulate its release, partly through neural and proximal signals.
+
+85
+00:07:01,414 --> 00:07:10,587
+GLP-1 enhances glucose-dependent insulin secretion, suppresses glucagon, slows gastric emptying, and promotes satiety.
+
+86
+00:07:10,637 --> 00:07:13,401
+It is the second principal incretin.
+
+87
+00:07:13,451 --> 00:07:20,201
+Native GLP-1 is rapidly degraded by the enzyme DPP-4, so its half-life is only minutes.
+
+88
+00:07:20,251 --> 00:07:30,597
+That explains two drug classes: DPP-4 inhibitors, which preserve native GLP-1, and GLP-1 receptor agonists, which resist degradation.
+
+89
+00:07:30,647 --> 00:07:34,739
+Tirzepatide acts on both the GIP and GLP-1 receptors.
+
+90
+00:07:35,1000 --> 00:07:38,970
+Several more peptides come from L cells.
+
+91
+00:07:39,020 --> 00:07:40,934
+GLP-2 is a trophic signal.
+
+92
+00:07:40,984 --> 00:07:47,125
+It promotes mucosal growth, absorptive capacity, barrier function, and blood flow.
+
+93
+00:07:47,175 --> 00:07:51,882
+Teduglutide, a GLP-2 analogue, is used in short bowel syndrome.
+
+94
+00:07:51,932 --> 00:07:55,884
+Peptide YY rises after meals, especially fatty meals.
+
+95
+00:07:55,934 --> 00:08:06,305
+It mediates the ileal brake, slowing gastric emptying and intestinal transit when nutrients reach the distal gut, and it promotes satiety.
+
+96
+00:08:06,355 --> 00:08:14,082
+Oxyntomodulin and glicentin are other proglucagon products, and they are distinct from GLP-1 and GLP-2.
+
+97
+00:08:14,132 --> 00:08:16,423
+Oxyntomodulin reduces appetite.
+
+98
+00:08:16,473 --> 00:08:21,407
+Neurotensin, released from N cells, is a further advanced example.
+
+99
+00:08:21,457 --> 00:08:24,956
+Pancreatic polypeptide is pancreatic in origin.
+
+100
+00:08:26,250 --> 00:08:31,261
+The wider network includes serotonin, released by enterochromaffin cells.
+
+101
+00:08:31,311 --> 00:08:37,779
+It acts as a paracrine signal on enteric and sensory nerves and drives the peristaltic reflex.
+
+102
+00:08:37,829 --> 00:08:40,621
+Enteric neurons use several transmitters.
+
+103
+00:08:40,671 --> 00:08:45,197
+Acetylcholine and substance P stimulate contraction and secretion.
+
+104
+00:08:45,247 --> 00:08:53,032
+Vasoactive intestinal peptide and nitric oxide relax smooth muscle, and VIP also stimulates intestinal secretion.
+
+105
+00:08:53,082 --> 00:08:58,856
+Enkephalins inhibit motility and secretion, which is why opioids cause constipation.
+
+106
+00:08:58,906 --> 00:09:04,056
+Gastrin-releasing peptide, a bombesin-like peptide, drives gastrin release.
+
+107
+00:09:04,106 --> 00:09:12,029
+Finally, guanylin and uroguanylin activate guanylate cyclase C on enterocytes, raising cGMP and chloride secretion.
+
+108
+00:09:12,079 --> 00:09:14,317
+Linaclotide targets this pathway.
+
+109
+00:09:15,583 --> 00:09:16,755
+Now we integrate.
+
+110
+00:09:16,805 --> 00:09:23,435
+In the fasting state, motilin drives the migrating motor complex and ghrelin builds appetite.
+
+111
+00:09:23,485 --> 00:09:24,010
+You eat.
+
+112
+00:09:24,060 --> 00:09:27,386
+The sight and smell of food activate the vagus.
+
+113
+00:09:27,436 --> 00:09:33,924
+Peptides in the antrum release gastrin, histamine drives acid secretion, and ghrelin falls.
+
+114
+00:09:33,974 --> 00:09:36,366
+Acidic chyme reaches the duodenum.
+
+115
+00:09:36,416 --> 00:09:42,975
+Secretin releases bicarbonate, CCK delivers enzymes and bile, and GIP primes the beta cells.
+
+116
+00:09:43,025 --> 00:09:48,003
+Somatostatin and the duodenal signals brake gastric acid and emptying.
+
+117
+00:09:48,053 --> 00:09:55,834
+As nutrients reach the ileum, GLP-1 and PYY extend the brake, promote satiety, and GLP-2 supports the mucosa.
+
+118
+00:09:55,884 --> 00:09:59,497
+Later, fasting returns, and the cycle begins again.
+
+119
+00:10:00,750 --> 00:10:02,252
+Let us consolidate.
+
+120
+00:10:02,302 --> 00:10:03,886
+Gastrin raises acid.
+
+121
+00:10:03,936 --> 00:10:06,174
+Secretin raises bicarbonate.
+
+122
+00:10:06,224 --> 00:10:08,462
+CCK raises enzymes and bile.
+
+123
+00:10:08,512 --> 00:10:10,750
+GIP and GLP-1 are incretins.
+
+124
+00:10:10,800 --> 00:10:14,263
+Motilin runs the fasting housekeeping wave.
+
+125
+00:10:14,313 --> 00:10:16,060
+Ghrelin drives hunger.
+
+126
+00:10:16,110 --> 00:10:19,002
+PYY, GLP-1, and CCK promote satiety.
+
+127
+00:10:19,052 --> 00:10:22,842
+Somatostatin and histamine are local mediators.
+
+128
+00:10:22,892 --> 00:10:39,999
+Aldosterone, glucocorticoids, epinephrine, estrogen, vitamin D with parathyroid hormone, insulin, and glucagon all influence the gut, but they are systemic or pancreatic hormones, not gastrointestinal hormones.
+
+129
+00:10:40,049 --> 00:10:55,115
+Key clinical links are Zollinger-Ellison syndrome, proton pump inhibitors, H2 blockers, cystic fibrosis, DPP-4 inhibitors, GLP-1 agonists, teduglutide, and erythromycin as a prokinetic.
+
+130
+00:10:55,165 --> 00:10:56,994
+Thank you for watching.

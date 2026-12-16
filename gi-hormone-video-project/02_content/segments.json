@@ -1,0 +1,1535 @@
+[
+ {
+  "id": "s01",
+  "title": "The GI tract as a regulatory organ",
+  "tag": "I",
+  "level": "core",
+  "organ_labels": true,
+  "narration": "After a meal, your gut does far more than digest. It senses what has arrived, and it sends chemical signals that coordinate acid, enzymes, bile, motility, absorption, and even hunger. This video follows one meal from fasting to the fed state. First, a warning about vocabulary. There is no single agreed list of all gastrointestinal hormones. We will keep the groups apart. Classical endocrine hormones are gastrin, cholecystokinin, secretin, GIP, and motilin. Other gut-derived peptides include ghrelin, the proglucagon products, and peptide YY. Somatostatin, histamine, and serotonin act locally. Enteric neurocrines are released by nerves. Insulin and glucagon belong to the pancreatic islets. Bile acids and short-chain fatty acids are signals, but not hormones.",
+  "bullets": [
+   [
+    0.02,
+    "Follow one meal: fasting → fed"
+   ],
+   [
+    0.35,
+    "Classical endocrine: gastrin · CCK · secretin · GIP · motilin"
+   ],
+   [
+    0.55,
+    "Other gut peptides: ghrelin · GLP-1 · GLP-2 · PYY · oxyntomodulin"
+   ],
+   [
+    0.7,
+    "Local: somatostatin · histamine · serotonin"
+   ],
+   [
+    0.82,
+    "Neurocrines: VIP · GRP · substance P · enkephalins · ACh · NO"
+   ],
+   [
+    0.92,
+    "Insulin & glucagon = pancreatic partners"
+   ]
+  ],
+  "cam": [
+   [
+    0.5,
+    1.2,
+    17
+   ],
+   [
+    0.5,
+    1.2,
+    16
+   ]
+  ],
+  "show": [],
+  "events": [
+   {
+    "k": "pulse",
+    "t": 0.1,
+    "a": "stomach",
+    "color": [
+     0.9,
+     0.95,
+     1
+    ]
+   },
+   {
+    "k": "pulse",
+    "t": 0.2,
+    "a": "duodenum",
+    "color": [
+     0.9,
+     0.95,
+     1
+    ]
+   },
+   {
+    "k": "pulse",
+    "t": 0.3,
+    "a": "pancreas",
+    "color": [
+     0.9,
+     0.95,
+     1
+    ]
+   }
+  ],
+  "tag_text": "INTRODUCTION"
+ },
+ {
+  "id": "s02",
+  "title": "Enteroendocrine cells and signaling routes",
+  "tag": "I",
+  "level": "core",
+  "narration": "Enteroendocrine cells are scattered in the epithelium of the stomach and intestine. Their apical surface samples the lumen, detecting nutrients, acid, and other chemicals. In response they release peptides from their basolateral side. The route matters. In endocrine signaling, the peptide enters the blood and acts on distant targets. In paracrine signaling, it diffuses a short distance to neighboring cells. In neurocrine signaling, it is released by a nerve ending. Some peptides use more than one route, so the label depends on context. Throughout this video, we will name the route for each signal.",
+  "bullets": [
+   [
+    0.05,
+    "Apical side senses the lumen"
+   ],
+   [
+    0.3,
+    "ENDOCRINE → blood → distant target"
+   ],
+   [
+    0.5,
+    "PARACRINE → diffusion → neighbor cell"
+   ],
+   [
+    0.68,
+    "NEUROCRINE → nerve ending"
+   ],
+   [
+    0.85,
+    "Route is context-dependent"
+   ]
+  ],
+  "cam": [
+   [
+    -0.3,
+    -2.2,
+    9
+   ],
+   [
+    0.3,
+    -2.6,
+    6
+   ]
+  ],
+  "show": [
+   "EC",
+   "L",
+   "neuron",
+   "hypo"
+  ],
+  "events": [
+   {
+    "k": "fire",
+    "t": 0.3,
+    "frm": "L",
+    "to": "hypo",
+    "color": [
+     0.3,
+     0.9,
+     0.35
+    ],
+    "label": "endocrine (blood)",
+    "d": 0.2
+   },
+   {
+    "k": "fire",
+    "t": 0.5,
+    "frm": "EC",
+    "to": "neuron",
+    "color": [
+     0.35,
+     0.55,
+     1
+    ],
+    "label": "paracrine",
+    "d": 0.12
+   },
+   {
+    "k": "fire",
+    "t": 0.68,
+    "frm": "neuron",
+    "to": "EC",
+    "color": [
+     0.65,
+     0.45,
+     1
+    ],
+    "label": "neurocrine",
+    "d": 0.12
+   }
+  ],
+  "tag_text": "INTRODUCTION"
+ },
+ {
+  "id": "s03",
+  "title": "Gastrin and the acid-secretion pathway",
+  "tag": "E",
+  "level": "core",
+  "narration": "Gastrin comes from G cells, mostly in the gastric antrum. Peptides and amino acids in the stomach, gastric distension, and vagal stimulation through gastrin-releasing peptide all trigger its release. Gastrin travels through the blood and acts on two targets. It binds CCK-B receptors on parietal cells to stimulate acid directly. More importantly, it stimulates ECL cells to release histamine. Histamine is paracrine. It acts on H2 receptors on parietal cells, increasing hydrochloric acid secretion. Gastrin also has a trophic effect on gastric mucosa. Clinically, a gastrin-secreting tumor causes Zollinger-Ellison syndrome, with severe acid hypersecretion and ulcers.",
+  "bullets": [
+   [
+    0.03,
+    "Source: G cells, gastric antrum"
+   ],
+   [
+    0.15,
+    "Stimuli: peptides · distension · vagus (GRP)"
+   ],
+   [
+    0.4,
+    "Gastrin → CCK-B on parietal cells (direct)"
+   ],
+   [
+    0.52,
+    "Gastrin → ECL cell → histamine → H2 (paracrine)"
+   ],
+   [
+    0.75,
+    "Trophic to gastric mucosa"
+   ],
+   [
+    0.88,
+    "Clinical: Zollinger-Ellison syndrome"
+   ]
+  ],
+  "cam": [
+   [
+    -4,
+    1,
+    12
+   ],
+   [
+    -3.8,
+    0.8,
+    7
+   ]
+  ],
+  "show": [
+   "G",
+   "ECL",
+   "parietal"
+  ],
+  "events": [
+   {
+    "k": "pulse",
+    "t": 0.15,
+    "a": "G",
+    "color": [
+     1,
+     0.78,
+     0.1
+    ]
+   },
+   {
+    "k": "fire",
+    "t": 0.35,
+    "frm": "G",
+    "to": "parietal",
+    "color": [
+     1,
+     0.78,
+     0.1
+    ],
+    "label": "gastrin",
+    "d": 0.15
+   },
+   {
+    "k": "fire",
+    "t": 0.5,
+    "frm": "G",
+    "to": "ECL",
+    "color": [
+     1,
+     0.78,
+     0.1
+    ],
+    "label": "gastrin",
+    "d": 0.1
+   },
+   {
+    "k": "fire",
+    "t": 0.58,
+    "frm": "ECL",
+    "to": "parietal",
+    "color": [
+     0.35,
+     0.55,
+     1
+    ],
+    "label": "histamine",
+    "d": 0.1
+   },
+   {
+    "k": "color",
+    "t": 0.68,
+    "a": "parietal",
+    "color": [
+     1,
+     0.2,
+     0.2
+    ]
+   },
+   {
+    "k": "pulse",
+    "t": 0.7,
+    "a": "parietal",
+    "color": [
+     1,
+     0.2,
+     0.2
+    ]
+   }
+  ],
+  "tag_text": "CLASSICAL ENDOCRINE GI HORMONE"
+ },
+ {
+  "id": "s04",
+  "title": "Local brakes on acid: somatostatin and feedback",
+  "tag": "P",
+  "level": "core",
+  "narration": "Acid secretion must also be switched off. As luminal acidity rises in the antrum, D cells release somatostatin. Somatostatin is a paracrine signal. It inhibits gastrin release from G cells, inhibits histamine release from ECL cells, and acts directly on parietal cells. This is classic negative feedback, and it prevents the stomach from over-acidifying itself. Histamine and somatostatin illustrate why local mediators must not be confused with classical hormones. They act over very short distances, and they are essential to the regulation. Drugs make the same point. H2 blockers block the histamine receptor, while proton pump inhibitors block the parietal cell acid pump.",
+  "bullets": [
+   [
+    0.05,
+    "Low antral pH → D cell → somatostatin (paracrine)"
+   ],
+   [
+    0.3,
+    "↓ gastrin · ↓ histamine · ↓ parietal cell acid"
+   ],
+   [
+    0.6,
+    "Histamine & somatostatin = local mediators"
+   ],
+   [
+    0.82,
+    "H2 blockers · proton pump inhibitors"
+   ]
+  ],
+  "cam": [
+   [
+    -4,
+    1,
+    10
+   ],
+   [
+    -3.8,
+    0.8,
+    7
+   ]
+  ],
+  "show": [
+   "G",
+   "D",
+   "ECL",
+   "parietal"
+  ],
+  "events": [
+   {
+    "k": "color",
+    "t": 0.05,
+    "a": "parietal",
+    "color": [
+     1,
+     0.2,
+     0.2
+    ]
+   },
+   {
+    "k": "pulse",
+    "t": 0.12,
+    "a": "D",
+    "color": [
+     0.35,
+     0.55,
+     1
+    ]
+   },
+   {
+    "k": "fire",
+    "t": 0.25,
+    "frm": "D",
+    "to": "G",
+    "color": [
+     0.35,
+     0.55,
+     1
+    ],
+    "label": "somatostatin",
+    "d": 0.12
+   },
+   {
+    "k": "fire",
+    "t": 0.33,
+    "frm": "D",
+    "to": "ECL",
+    "color": [
+     0.35,
+     0.55,
+     1
+    ],
+    "label": "somatostatin",
+    "d": 0.1
+   },
+   {
+    "k": "fire",
+    "t": 0.42,
+    "frm": "D",
+    "to": "parietal",
+    "color": [
+     0.35,
+     0.55,
+     1
+    ],
+    "label": "somatostatin",
+    "d": 0.12
+   },
+   {
+    "k": "color",
+    "t": 0.5,
+    "a": "parietal",
+    "color": [
+     0.9,
+     0.95,
+     1
+    ]
+   }
+  ],
+  "tag_text": "PARACRINE / LOCAL MEDIATOR"
+ },
+ {
+  "id": "s05",
+  "title": "Secretin: neutralizing the acid",
+  "tag": "E",
+  "level": "core",
+  "narration": "Secretin comes from S cells of the duodenum. Its central stimulus is acid. When acidic chyme leaves the stomach and the duodenal pH falls, S cells release secretin into the blood. Secretin acts on pancreatic duct cells to produce a watery, bicarbonate-rich fluid. It also stimulates bicarbonate-rich bile from the biliary ducts. It reduces gastric acid delivery by inhibiting gastric secretion and slowing emptying. The purpose is clear. Bicarbonate neutralizes the acid, protects the mucosa, and raises the pH to a range where pancreatic enzymes work. Secretin and CCK potentiate each other. In cystic fibrosis, defective chloride channels impair this bicarbonate response.",
+  "bullets": [
+   [
+    0.03,
+    "Source: S cells, duodenum"
+   ],
+   [
+    0.12,
+    "Stimulus: acidic chyme (low duodenal pH)"
+   ],
+   [
+    0.3,
+    "Pancreatic ducts → HCO₃⁻-rich fluid"
+   ],
+   [
+    0.45,
+    "Biliary ducts → HCO₃⁻-rich bile"
+   ],
+   [
+    0.6,
+    "Slows gastric emptying · ↓ acid"
+   ],
+   [
+    0.82,
+    "Clinical: cystic fibrosis (CFTR)"
+   ]
+  ],
+  "cam": [
+   [
+    -1.2,
+    -0.8,
+    13
+   ],
+   [
+    0.2,
+    -0.8,
+    9
+   ]
+  ],
+  "show": [
+   "S",
+   "pancreas_duct",
+   "bile"
+  ],
+  "events": [
+   {
+    "k": "color",
+    "t": 0.12,
+    "a": "duodenum",
+    "color": [
+     1,
+     0.2,
+     0.2
+    ]
+   },
+   {
+    "k": "pulse",
+    "t": 0.14,
+    "a": "S",
+    "color": [
+     0.2,
+     0.85,
+     1
+    ]
+   },
+   {
+    "k": "fire",
+    "t": 0.3,
+    "frm": "S",
+    "to": "pancreas_duct",
+    "color": [
+     0.2,
+     0.85,
+     1
+    ],
+    "label": "secretin",
+    "d": 0.15
+   },
+   {
+    "k": "fire",
+    "t": 0.45,
+    "frm": "S",
+    "to": "bile",
+    "color": [
+     0.2,
+     0.85,
+     1
+    ],
+    "label": "secretin",
+    "d": 0.15
+   },
+   {
+    "k": "fire",
+    "t": 0.55,
+    "frm": "pancreas_duct",
+    "to": "duodenum",
+    "color": [
+     0.9,
+     0.95,
+     1
+    ],
+    "label": "HCO₃⁻",
+    "d": 0.12
+   },
+   {
+    "k": "color",
+    "t": 0.68,
+    "a": "duodenum",
+    "color": [
+     0.9,
+     0.95,
+     1
+    ]
+   }
+  ],
+  "tag_text": "CLASSICAL ENDOCRINE GI HORMONE"
+ },
+ {
+  "id": "s06",
+  "title": "Cholecystokinin: fat, protein, bile, enzymes",
+  "tag": "E",
+  "level": "core",
+  "narration": "Cholecystokinin, or CCK, comes from I cells of the duodenum and jejunum. Its stimuli are long-chain fatty acids and the products of protein digestion. CCK is the main hormonal stimulus for enzyme-rich pancreatic secretion from acinar cells. It contracts the gallbladder and relaxes the sphincter of Oddi, so bile flows into the duodenum. It slows gastric emptying, which gives the intestine time to process the load, and it contributes to satiation. Remember the division of labor. CCK drives enzymes, secretin drives bicarbonate, and each potentiates the other. Gallbladder imaging with a CCK analogue is used clinically to test gallbladder emptying.",
+  "bullets": [
+   [
+    0.03,
+    "Source: I cells, duodenum / jejunum"
+   ],
+   [
+    0.15,
+    "Stimuli: fatty acids · peptides · amino acids"
+   ],
+   [
+    0.33,
+    "Pancreatic acinar cells → enzymes"
+   ],
+   [
+    0.48,
+    "Gallbladder contracts · sphincter of Oddi relaxes"
+   ],
+   [
+    0.62,
+    "Slows gastric emptying · satiation"
+   ],
+   [
+    0.8,
+    "CCK = enzymes · secretin = bicarbonate"
+   ]
+  ],
+  "cam": [
+   [
+    -1,
+    -0.5,
+    13
+   ],
+   [
+    0.3,
+    -0.5,
+    9
+   ]
+  ],
+  "show": [
+   "I",
+   "acinar",
+   "gallbladder",
+   "oddi"
+  ],
+  "events": [
+   {
+    "k": "pulse",
+    "t": 0.15,
+    "a": "I",
+    "color": [
+     1,
+     0.5,
+     0.1
+    ]
+   },
+   {
+    "k": "fire",
+    "t": 0.33,
+    "frm": "I",
+    "to": "acinar",
+    "color": [
+     1,
+     0.5,
+     0.1
+    ],
+    "label": "CCK",
+    "d": 0.15
+   },
+   {
+    "k": "fire",
+    "t": 0.48,
+    "frm": "I",
+    "to": "gallbladder",
+    "color": [
+     1,
+     0.5,
+     0.1
+    ],
+    "label": "CCK",
+    "d": 0.15
+   },
+   {
+    "k": "color",
+    "t": 0.52,
+    "a": "gallbladder",
+    "color": [
+     1,
+     0.5,
+     0.1
+    ]
+   },
+   {
+    "k": "fire",
+    "t": 0.58,
+    "frm": "gallbladder",
+    "to": "oddi",
+    "color": [
+     0.4,
+     0.9,
+     0.4
+    ],
+    "label": "bile",
+    "d": 0.1
+   },
+   {
+    "k": "fire",
+    "t": 0.7,
+    "frm": "I",
+    "to": "stomach",
+    "color": [
+     1,
+     0.5,
+     0.1
+    ],
+    "label": "CCK",
+    "d": 0.18
+   }
+  ],
+  "tag_text": "CLASSICAL ENDOCRINE GI HORMONE"
+ },
+ {
+  "id": "s07",
+  "title": "GIP and the incretin effect",
+  "tag": "E",
+  "level": "core",
+  "narration": "Glucose-dependent insulinotropic polypeptide, or GIP, comes from K cells in the duodenum and proximal jejunum. Glucose, fatty acids, and amino acids stimulate its release. GIP was first named gastric inhibitory peptide, because at high doses it inhibits gastric acid. But in normal physiology its major role is as an incretin. It amplifies glucose-dependent insulin secretion from pancreatic beta cells. This explains the incretin effect. The same amount of glucose given by mouth causes a larger insulin response than when it is given intravenously. GIP and GLP-1 are the two principal incretins. Insulin itself is a pancreatic hormone, not a gut hormone.",
+  "bullets": [
+   [
+    0.03,
+    "Source: K cells, duodenum / proximal jejunum"
+   ],
+   [
+    0.15,
+    "Stimuli: glucose · fatty acids · amino acids"
+   ],
+   [
+    0.33,
+    "Incretin: ↑ glucose-dependent insulin release"
+   ],
+   [
+    0.55,
+    "Oral glucose > IV glucose: insulin response"
+   ],
+   [
+    0.75,
+    "Old name: gastric inhibitory peptide"
+   ],
+   [
+    0.88,
+    "Insulin = pancreatic hormone"
+   ]
+  ],
+  "cam": [
+   [
+    0.5,
+    -1.5,
+    13
+   ],
+   [
+    1.2,
+    -1.2,
+    8
+   ]
+  ],
+  "show": [
+   "K",
+   "beta"
+  ],
+  "events": [
+   {
+    "k": "pulse",
+    "t": 0.18,
+    "a": "K",
+    "color": [
+     0.95,
+     0.2,
+     0.75
+    ]
+   },
+   {
+    "k": "fire",
+    "t": 0.33,
+    "frm": "K",
+    "to": "beta",
+    "color": [
+     0.95,
+     0.2,
+     0.75
+    ],
+    "label": "GIP",
+    "d": 0.2
+   },
+   {
+    "k": "color",
+    "t": 0.45,
+    "a": "beta",
+    "color": [
+     0.95,
+     0.2,
+     0.75
+    ]
+   },
+   {
+    "k": "pulse",
+    "t": 0.47,
+    "a": "beta",
+    "color": [
+     0.95,
+     0.2,
+     0.75
+    ]
+   }
+  ],
+  "tag_text": "CLASSICAL ENDOCRINE GI HORMONE"
+ },
+ {
+  "id": "s08",
+  "title": "Motilin and the migrating motor complex",
+  "tag": "E",
+  "level": "core",
+  "narration": "Between meals the gut is not idle. Motilin is released from endocrine cells of the upper small intestine in a cyclic pattern during fasting. It helps coordinate the migrating motor complex, a recurring wave of strong contractions that sweeps from the stomach and upper small intestine toward the ileum. This housekeeping wave clears residual food, secretions, and bacteria. It recurs roughly every ninety to one hundred and twenty minutes, but timing varies between people. When you eat, the pattern stops and is replaced by fed-state motility. Erythromycin acts as a motilin receptor agonist, which is why it can stimulate gastric emptying.",
+  "bullets": [
+   [
+    0.05,
+    "Fasting state: gut is quiet between waves"
+   ],
+   [
+    0.2,
+    "Motilin: cyclic release from Mo cells"
+   ],
+   [
+    0.4,
+    "Migrating motor complex sweeps distally"
+   ],
+   [
+    0.62,
+    "Recurs ≈ every 90–120 min (variable)"
+   ],
+   [
+    0.78,
+    "Food → MMC stops, fed pattern"
+   ],
+   [
+    0.9,
+    "Erythromycin = motilin agonist"
+   ]
+  ],
+  "cam": [
+   [
+    0,
+    -0.8,
+    16
+   ],
+   [
+    1.5,
+    -1.5,
+    12
+   ]
+  ],
+  "show": [
+   "Mo"
+  ],
+  "events": [
+   {
+    "k": "pulse",
+    "t": 0.2,
+    "a": "Mo",
+    "color": [
+     0.3,
+     0.9,
+     0.35
+    ]
+   },
+   {
+    "k": "fire",
+    "t": 0.35,
+    "frm": "Mo",
+    "to": "stomach",
+    "color": [
+     0.3,
+     0.9,
+     0.35
+    ],
+    "label": "motilin",
+    "d": 0.15
+   },
+   {
+    "k": "fire",
+    "t": 0.42,
+    "frm": "Mo",
+    "to": "ileum",
+    "color": [
+     0.3,
+     0.9,
+     0.35
+    ],
+    "label": "MMC wave →",
+    "d": 0.3
+   },
+   {
+    "k": "color",
+    "t": 0.78,
+    "a": "Mo",
+    "color": [
+     0.9,
+     0.95,
+     1
+    ]
+   }
+  ],
+  "tag_text": "CLASSICAL ENDOCRINE GI HORMONE"
+ },
+ {
+  "id": "s09",
+  "title": "Ghrelin: the hunger signal",
+  "tag": "G",
+  "level": "core",
+  "narration": "Ghrelin is made mainly by X over A-like cells of the gastric fundus. Unlike most gut hormones, it rises during fasting and before expected meals, and falls after nutrients arrive. Acylation by an enzyme called GOAT activates ghrelin, which then acts on the growth hormone secretagogue receptor. In the hypothalamus it stimulates appetite circuits. It also stimulates growth hormone release and influences gastric motility. Note that your summary lists epsilon cells of the islets as the source. The pancreatic epsilon cell is only a minor source. The stomach is the main one. Ghrelin is a gut-derived peptide, not a classical GI hormone.",
+  "bullets": [
+   [
+    0.05,
+    "Source: X/A-like cells, gastric fundus"
+   ],
+   [
+    0.2,
+    "↑ fasting / pre-meal · ↓ after nutrients"
+   ],
+   [
+    0.4,
+    "Acylated ghrelin → GHSR1a"
+   ],
+   [
+    0.55,
+    "Hypothalamus: ↑ appetite"
+   ],
+   [
+    0.7,
+    "↑ growth hormone release"
+   ],
+   [
+    0.82,
+    "Pancreatic ε-cells: minor source only"
+   ]
+  ],
+  "cam": [
+   [
+    -2.5,
+    1.5,
+    14
+   ],
+   [
+    0,
+    1.5,
+    13
+   ]
+  ],
+  "show": [
+   "X",
+   "hypo"
+  ],
+  "events": [
+   {
+    "k": "pulse",
+    "t": 0.2,
+    "a": "X",
+    "color": [
+     1,
+     0.35,
+     0.5
+    ]
+   },
+   {
+    "k": "fire",
+    "t": 0.4,
+    "frm": "X",
+    "to": "hypo",
+    "color": [
+     1,
+     0.35,
+     0.5
+    ],
+    "label": "ghrelin",
+    "d": 0.2
+   },
+   {
+    "k": "color",
+    "t": 0.6,
+    "a": "hypo",
+    "color": [
+     1,
+     0.35,
+     0.5
+    ]
+   },
+   {
+    "k": "pulse",
+    "t": 0.62,
+    "a": "hypo",
+    "color": [
+     1,
+     0.35,
+     0.5
+    ]
+   }
+  ],
+  "tag_text": "OTHER GUT-DERIVED PEPTIDE"
+ },
+ {
+  "id": "s10",
+  "title": "GLP-1: incretin, brake, and satiety",
+  "tag": "G",
+  "level": "core",
+  "narration": "Glucagon-like peptide one, or GLP-1, comes from L cells, which are most numerous in the distal small intestine and colon. Carbohydrates and fats stimulate its release, partly through neural and proximal signals. GLP-1 enhances glucose-dependent insulin secretion, suppresses glucagon, slows gastric emptying, and promotes satiety. It is the second principal incretin. Native GLP-1 is rapidly degraded by the enzyme DPP-4, so its half-life is only minutes. That explains two drug classes: DPP-4 inhibitors, which preserve native GLP-1, and GLP-1 receptor agonists, which resist degradation. Tirzepatide acts on both the GIP and GLP-1 receptors.",
+  "bullets": [
+   [
+    0.03,
+    "Source: L cells, distal ileum / colon"
+   ],
+   [
+    0.15,
+    "Stimuli: carbohydrate · fat"
+   ],
+   [
+    0.3,
+    "↑ insulin · ↓ glucagon (glucose-dependent)"
+   ],
+   [
+    0.5,
+    "Slows gastric emptying · satiety"
+   ],
+   [
+    0.7,
+    "DPP-4 degrades it within minutes"
+   ],
+   [
+    0.85,
+    "DPP-4 inhibitors · GLP-1 agonists"
+   ]
+  ],
+  "cam": [
+   [
+    2,
+    -1.5,
+    16
+   ],
+   [
+    2.5,
+    -0.5,
+    13
+   ]
+  ],
+  "show": [
+   "L",
+   "beta",
+   "hypo"
+  ],
+  "events": [
+   {
+    "k": "pulse",
+    "t": 0.15,
+    "a": "L",
+    "color": [
+     0.7,
+     0.95,
+     0.2
+    ]
+   },
+   {
+    "k": "fire",
+    "t": 0.3,
+    "frm": "L",
+    "to": "beta",
+    "color": [
+     0.7,
+     0.95,
+     0.2
+    ],
+    "label": "GLP-1",
+    "d": 0.2
+   },
+   {
+    "k": "color",
+    "t": 0.4,
+    "a": "beta",
+    "color": [
+     0.7,
+     0.95,
+     0.2
+    ]
+   },
+   {
+    "k": "fire",
+    "t": 0.5,
+    "frm": "L",
+    "to": "stomach",
+    "color": [
+     0.7,
+     0.95,
+     0.2
+    ],
+    "label": "GLP-1",
+    "d": 0.25
+   },
+   {
+    "k": "fire",
+    "t": 0.56,
+    "frm": "L",
+    "to": "hypo",
+    "color": [
+     0.7,
+     0.95,
+     0.2
+    ],
+    "label": "GLP-1",
+    "d": 0.25
+   }
+  ],
+  "tag_text": "OTHER GUT-DERIVED PEPTIDE"
+ },
+ {
+  "id": "s11",
+  "title": "GLP-2, PYY, oxyntomodulin and friends",
+  "tag": "G",
+  "level": "supporting",
+  "narration": "Several more peptides come from L cells. GLP-2 is a trophic signal. It promotes mucosal growth, absorptive capacity, barrier function, and blood flow. Teduglutide, a GLP-2 analogue, is used in short bowel syndrome. Peptide YY rises after meals, especially fatty meals. It mediates the ileal brake, slowing gastric emptying and intestinal transit when nutrients reach the distal gut, and it promotes satiety. Oxyntomodulin and glicentin are other proglucagon products, and they are distinct from GLP-1 and GLP-2. Oxyntomodulin reduces appetite. Neurotensin, released from N cells, is a further advanced example. Pancreatic polypeptide is pancreatic in origin.",
+  "bullets": [
+   [
+    0.04,
+    "GLP-2: trophic · barrier · blood flow"
+   ],
+   [
+    0.25,
+    "PYY: ileal brake · satiety"
+   ],
+   [
+    0.55,
+    "Oxyntomodulin ≠ GLP-1 ≠ GLP-2 ≠ glicentin"
+   ],
+   [
+    0.72,
+    "Neurotensin (N cells): advanced"
+   ],
+   [
+    0.85,
+    "Pancreatic polypeptide: islet PP cells"
+   ]
+  ],
+  "cam": [
+   [
+    4,
+    -1.5,
+    12
+   ],
+   [
+    4.5,
+    -1.5,
+    9
+   ]
+  ],
+  "show": [
+   "L",
+   "hypo"
+  ],
+  "events": [
+   {
+    "k": "pulse",
+    "t": 0.1,
+    "a": "L",
+    "color": [
+     0.3,
+     0.9,
+     0.35
+    ]
+   },
+   {
+    "k": "fire",
+    "t": 0.2,
+    "frm": "L",
+    "to": "ileum",
+    "color": [
+     0.3,
+     0.9,
+     0.35
+    ],
+    "label": "GLP-2",
+    "d": 0.1
+   },
+   {
+    "k": "fire",
+    "t": 0.3,
+    "frm": "L",
+    "to": "stomach",
+    "color": [
+     0.65,
+     0.45,
+     1
+    ],
+    "label": "PYY ileal brake",
+    "d": 0.25
+   },
+   {
+    "k": "fire",
+    "t": 0.45,
+    "frm": "L",
+    "to": "hypo",
+    "color": [
+     0.65,
+     0.45,
+     1
+    ],
+    "label": "PYY",
+    "d": 0.2
+   },
+   {
+    "k": "fire",
+    "t": 0.58,
+    "frm": "L",
+    "to": "hypo",
+    "color": [
+     0.7,
+     0.95,
+     0.2
+    ],
+    "label": "oxyntomodulin",
+    "d": 0.2
+   }
+  ],
+  "tag_text": "OTHER GUT-DERIVED PEPTIDE"
+ },
+ {
+  "id": "s12",
+  "title": "Local mediators, neurocrines, guanylin",
+  "tag": "N",
+  "level": "supporting",
+  "narration": "The wider network includes serotonin, released by enterochromaffin cells. It acts as a paracrine signal on enteric and sensory nerves and drives the peristaltic reflex. Enteric neurons use several transmitters. Acetylcholine and substance P stimulate contraction and secretion. Vasoactive intestinal peptide and nitric oxide relax smooth muscle, and VIP also stimulates intestinal secretion. Enkephalins inhibit motility and secretion, which is why opioids cause constipation. Gastrin-releasing peptide, a bombesin-like peptide, drives gastrin release. Finally, guanylin and uroguanylin activate guanylate cyclase C on enterocytes, raising cGMP and chloride secretion. Linaclotide targets this pathway.",
+  "bullets": [
+   [
+    0.04,
+    "Serotonin (EC cells): peristaltic reflex"
+   ],
+   [
+    0.22,
+    "ACh · substance P: contract / secrete"
+   ],
+   [
+    0.4,
+    "VIP · NO: relax · VIP: ↑ secretion"
+   ],
+   [
+    0.57,
+    "Enkephalins: ↓ motility (opioids → constipation)"
+   ],
+   [
+    0.72,
+    "GRP → gastrin release"
+   ],
+   [
+    0.84,
+    "Guanylin / uroguanylin → GC-C → cGMP"
+   ]
+  ],
+  "cam": [
+   [
+    3,
+    -1.5,
+    10
+   ],
+   [
+    3.3,
+    -1.8,
+    7
+   ]
+  ],
+  "show": [
+   "EC",
+   "neuron"
+  ],
+  "events": [
+   {
+    "k": "pulse",
+    "t": 0.08,
+    "a": "EC",
+    "color": [
+     0.35,
+     0.55,
+     1
+    ]
+   },
+   {
+    "k": "fire",
+    "t": 0.15,
+    "frm": "EC",
+    "to": "neuron",
+    "color": [
+     0.35,
+     0.55,
+     1
+    ],
+    "label": "5-HT",
+    "d": 0.12
+   },
+   {
+    "k": "fire",
+    "t": 0.28,
+    "frm": "neuron",
+    "to": "ileum",
+    "color": [
+     0.65,
+     0.45,
+     1
+    ],
+    "label": "ACh · SP",
+    "d": 0.12
+   },
+   {
+    "k": "fire",
+    "t": 0.45,
+    "frm": "neuron",
+    "to": "ileum",
+    "color": [
+     0.9,
+     0.95,
+     1
+    ],
+    "label": "VIP · NO",
+    "d": 0.12
+   },
+   {
+    "k": "fire",
+    "t": 0.6,
+    "frm": "neuron",
+    "to": "ileum",
+    "color": [
+     1,
+     0.2,
+     0.2
+    ],
+    "label": "enkephalin",
+    "d": 0.12
+   }
+  ],
+  "tag_text": "ENTERIC NEUROCRINE"
+ },
+ {
+  "id": "s13",
+  "title": "One meal: from fasting to postprandial",
+  "tag": "S",
+  "level": "core",
+  "organ_labels": true,
+  "narration": "Now we integrate. In the fasting state, motilin drives the migrating motor complex and ghrelin builds appetite. You eat. The sight and smell of food activate the vagus. Peptides in the antrum release gastrin, histamine drives acid secretion, and ghrelin falls. Acidic chyme reaches the duodenum. Secretin releases bicarbonate, CCK delivers enzymes and bile, and GIP primes the beta cells. Somatostatin and the duodenal signals brake gastric acid and emptying. As nutrients reach the ileum, GLP-1 and PYY extend the brake, promote satiety, and GLP-2 supports the mucosa. Later, fasting returns, and the cycle begins again.",
+  "bullets": [
+   [
+    0.05,
+    "FASTING: motilin → MMC · ghrelin ↑"
+   ],
+   [
+    0.28,
+    "GASTRIC: gastrin → histamine → acid · ghrelin ↓"
+   ],
+   [
+    0.45,
+    "DUODENAL: secretin · CCK · GIP"
+   ],
+   [
+    0.68,
+    "BRAKES: somatostatin · CCK · secretin"
+   ],
+   [
+    0.8,
+    "ILEAL: GLP-1 · PYY · GLP-2 → satiety"
+   ],
+   [
+    0.93,
+    "Fasting returns → cycle repeats"
+   ]
+  ],
+  "cam": [
+   [
+    0.5,
+    1.2,
+    17
+   ],
+   [
+    0.5,
+    1.2,
+    15
+   ]
+  ],
+  "show": [
+   "Mo",
+   "X",
+   "G",
+   "ECL",
+   "parietal",
+   "S",
+   "I",
+   "K",
+   "L",
+   "beta",
+   "hypo"
+  ],
+  "events": [
+   {
+    "k": "fire",
+    "t": 0.08,
+    "frm": "Mo",
+    "to": "stomach",
+    "color": [
+     0.3,
+     0.9,
+     0.35
+    ],
+    "label": "motilin",
+    "d": 0.1
+   },
+   {
+    "k": "fire",
+    "t": 0.15,
+    "frm": "X",
+    "to": "hypo",
+    "color": [
+     1,
+     0.35,
+     0.5
+    ],
+    "label": "ghrelin",
+    "d": 0.1
+   },
+   {
+    "k": "fire",
+    "t": 0.3,
+    "frm": "G",
+    "to": "parietal",
+    "color": [
+     1,
+     0.78,
+     0.1
+    ],
+    "label": "gastrin",
+    "d": 0.08
+   },
+   {
+    "k": "color",
+    "t": 0.38,
+    "a": "parietal",
+    "color": [
+     1,
+     0.2,
+     0.2
+    ]
+   },
+   {
+    "k": "fire",
+    "t": 0.5,
+    "frm": "S",
+    "to": "pancreas_duct",
+    "color": [
+     0.2,
+     0.85,
+     1
+    ],
+    "label": "secretin",
+    "d": 0.08
+   },
+   {
+    "k": "fire",
+    "t": 0.55,
+    "frm": "I",
+    "to": "acinar",
+    "color": [
+     1,
+     0.5,
+     0.1
+    ],
+    "label": "CCK",
+    "d": 0.08
+   },
+   {
+    "k": "fire",
+    "t": 0.6,
+    "frm": "K",
+    "to": "beta",
+    "color": [
+     0.95,
+     0.2,
+     0.75
+    ],
+    "label": "GIP",
+    "d": 0.08
+   },
+   {
+    "k": "fire",
+    "t": 0.78,
+    "frm": "L",
+    "to": "hypo",
+    "color": [
+     0.7,
+     0.95,
+     0.2
+    ],
+    "label": "GLP-1 / PYY",
+    "d": 0.12
+   },
+   {
+    "k": "fire",
+    "t": 0.86,
+    "frm": "L",
+    "to": "stomach",
+    "color": [
+     0.65,
+     0.45,
+     1
+    ],
+    "label": "ileal brake",
+    "d": 0.1
+   }
+  ],
+  "tag_text": "SYNTHESIS"
+ },
+ {
+  "id": "s14",
+  "title": "Summary, clinical links, and what is NOT a GI hormone",
+  "tag": "S",
+  "level": "core",
+  "narration": "Let us consolidate. Gastrin raises acid. Secretin raises bicarbonate. CCK raises enzymes and bile. GIP and GLP-1 are incretins. Motilin runs the fasting housekeeping wave. Ghrelin drives hunger. PYY, GLP-1, and CCK promote satiety. Somatostatin and histamine are local mediators. Aldosterone, glucocorticoids, epinephrine, estrogen, vitamin D with parathyroid hormone, insulin, and glucagon all influence the gut, but they are systemic or pancreatic hormones, not gastrointestinal hormones. Key clinical links are Zollinger-Ellison syndrome, proton pump inhibitors, H2 blockers, cystic fibrosis, DPP-4 inhibitors, GLP-1 agonists, teduglutide, and erythromycin as a prokinetic. Thank you for watching.",
+  "bullets": [
+   [
+    0.03,
+    "Gastrin ↑acid · Secretin ↑HCO₃⁻ · CCK ↑enzymes/bile"
+   ],
+   [
+    0.2,
+    "GIP + GLP-1 = incretins · Motilin = MMC"
+   ],
+   [
+    0.35,
+    "Ghrelin = hunger · PYY/GLP-1/CCK = satiety"
+   ],
+   [
+    0.5,
+    "Local: somatostatin · histamine"
+   ],
+   [
+    0.6,
+    "NOT GI hormones: aldosterone · cortisol · adrenaline · estrogen · vit D/PTH · insulin · glucagon"
+   ],
+   [
+    0.82,
+    "Clinical: ZES · PPI · DPP-4i · GLP-1 RA · teduglutide"
+   ]
+  ],
+  "cam": [
+   [
+    0.5,
+    1.2,
+    17
+   ],
+   [
+    0.5,
+    1.2,
+    16
+   ]
+  ],
+  "show": [],
+  "organ_labels": true,
+  "events": [
+   {
+    "k": "pulse",
+    "t": 0.1,
+    "a": "stomach",
+    "color": [
+     1,
+     0.78,
+     0.1
+    ]
+   },
+   {
+    "k": "pulse",
+    "t": 0.2,
+    "a": "pancreas",
+    "color": [
+     0.2,
+     0.85,
+     1
+    ]
+   },
+   {
+    "k": "pulse",
+    "t": 0.3,
+    "a": "gallbladder",
+    "color": [
+     1,
+     0.5,
+     0.1
+    ]
+   }
+  ],
+  "tag_text": "SYNTHESIS"
+ }
+]
