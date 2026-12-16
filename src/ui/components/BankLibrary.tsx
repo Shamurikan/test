@@ -122,7 +122,7 @@ export function BankLibrary() {
 
       <section aria-labelledby="lib">
         <div className="row">
-          <h2 id="lib" style={{ margin: 0 }}>Library</h2>
+          <h2 id="lib" style={{ margin: 0 }}>Your question banks</h2>
           <span className="spacer" />
           <input type="search" placeholder="Search banks" aria-label="Search banks" value={query} onChange={(e) => setQuery(e.target.value)} />
           <a className={`btn accent${selected.size ? '' : ' disabled'}`} aria-disabled={!selected.size} href={selected.size ? href({ name: 'setup', bankIds: [...selected], profile: 'quiz-2min' }) : undefined}>
