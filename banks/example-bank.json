@@ -1,0 +1,219 @@
+{
+  "schema_version": "1.0.0",
+  "bank": {
+    "id": "sample-bank",
+    "title": "Example Medical Sciences Bank",
+    "version": "1.0.0",
+    "course": "Example course",
+    "subject": "Physiology",
+    "source": "Instructor-reviewed sample"
+  },
+  "questions": [
+    {
+      "id": "phys-001",
+      "type": "single_choice",
+      "content": [
+        {
+          "kind": "paragraph",
+          "text": "A patient presents with a clinical finding. Which mechanism best explains the observation?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Mechanism A",
+          "content": [
+            {
+              "kind": "paragraph",
+              "text": "Mechanism A"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Mechanism B",
+          "content": [
+            {
+              "kind": "paragraph",
+              "text": "Mechanism B"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Mechanism C",
+          "content": [
+            {
+              "kind": "paragraph",
+              "text": "Mechanism C"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Mechanism D",
+          "content": [
+            {
+              "kind": "paragraph",
+              "text": "Mechanism D"
+            }
+          ]
+        }
+      ],
+      "response": {
+        "type": "single_choice",
+        "correct_option_ids": [
+          "B"
+        ],
+        "grading_policy": "exact",
+        "ready_for_auto_grading": true
+      },
+      "explanation": {
+        "summary": "Example rationale. Replace with a verified source-derived explanation.",
+        "option_rationales": [
+          {
+            "option_id": "A",
+            "assessment": "incorrect",
+            "rationale": "Example distractor explanation."
+          },
+          {
+            "option_id": "B",
+            "assessment": "correct",
+            "rationale": "Example correct rationale."
+          },
+          {
+            "option_id": "C",
+            "assessment": "incorrect",
+            "rationale": "Example distractor explanation."
+          },
+          {
+            "option_id": "D",
+            "assessment": "incorrect",
+            "rationale": "Example distractor explanation."
+          }
+        ]
+      },
+      "topic": "Neurophysiology",
+      "tags": [
+        "sample"
+      ],
+      "source": {
+        "filename": "example-source.pdf",
+        "pdf_page": 1,
+        "question_label": "Q1"
+      },
+      "review": {
+        "status": "ready",
+        "ready_for_quiz": true,
+        "issues": []
+      },
+      "provenance": {
+        "kind": "illustrative_example"
+      }
+    },
+    {
+      "id": "phys-002",
+      "type": "multiple_select",
+      "content": [
+        {
+          "kind": "paragraph",
+          "text": "Select all statements that apply to the illustrative process."
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "Statement A",
+          "content": [
+            {
+              "kind": "paragraph",
+              "text": "Statement A"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Statement B",
+          "content": [
+            {
+              "kind": "paragraph",
+              "text": "Statement B"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Statement C",
+          "content": [
+            {
+              "kind": "paragraph",
+              "text": "Statement C"
+            }
+          ]
+        }
+      ],
+      "response": {
+        "type": "multiple_select",
+        "correct_option_ids": [
+          "A",
+          "C"
+        ],
+        "grading_policy": "exact",
+        "ready_for_auto_grading": true
+      },
+      "review": {
+        "status": "ready",
+        "ready_for_quiz": true
+      }
+    },
+    {
+      "id": "phys-003",
+      "type": "short_answer",
+      "case_id": "case-01",
+      "content": [
+        {
+          "kind": "paragraph",
+          "text": "Name two relevant structures."
+        }
+      ],
+      "response": {
+        "type": "short_answer",
+        "model_answer": "Structure one; structure two.",
+        "rubric": [
+          {
+            "criterion": "Structure one",
+            "weight": 1
+          },
+          {
+            "criterion": "Structure two",
+            "weight": 1
+          }
+        ],
+        "grading_policy": "self_assessed",
+        "ready_for_auto_grading": false
+      },
+      "review": {
+        "status": "warning",
+        "ready_for_quiz": true,
+        "issues": [
+          "Written response requires manual self-assessment."
+        ]
+      }
+    }
+  ],
+  "cases": [
+    {
+      "id": "case-01",
+      "context": [
+        {
+          "kind": "paragraph",
+          "text": "Illustrative shared clinical vignette."
+        }
+      ],
+      "question_ids": [
+        "phys-003"
+      ]
+    }
+  ],
+  "assets": []
+}

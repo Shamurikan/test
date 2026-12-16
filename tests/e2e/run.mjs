@@ -50,12 +50,15 @@ try {
   page.on('pageerror', (e) => consoleErrors.push(e.message));
   await page.goto(BASE);
 
-  await check('home renders', async () => {
-    await page.getByRole('heading', { name: 'Welcome to Luminate' }).waitFor();
+  await check('home renders with hero, tiles and the question-bank library', async () => {
+    await page.getByRole('heading', { name: 'Practice smarter with Luminate' }).waitFor();
+    await page.getByRole('heading', { name: 'Question banks', level: 2, exact: true }).waitFor(); // library lives on Home
+    await page.getByRole('button', { name: 'Load banks from GitHub' }).waitFor();
+    await page.getByRole('link', { name: /Start a quiz/ }).waitFor();
   });
 
   await check('import sample bank', async () => {
-    await page.goto(`${BASE}/#/library`);
+    await page.goto(`${BASE}/#/`);
     await page.getByRole('button', { name: 'Load sample bank' }).click();
     await page.getByText('Import finished').waitFor();
     await page.getByText('Example Medical Sciences Bank').waitFor();
@@ -228,12 +231,103 @@ try {
   });
   await ctx.close();
 
+  // ---- Quiz mode (2 min per question, instant answers)
+  await check('quiz: instant answer + explanation, per-question timer, time-up, forced order', async () => {
+    const c4 = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+    const q = await c4.newPage();
+    await q.clock.install();
+    await q.goto(`${BASE}/#/`);
+    await q.locator('input[type=file][accept*=zip]').first().setInputFiles(zipPath);
+    await q.waitForFunction(() => /1 imported/.test(document.querySelector('.banner.ok')?.textContent ?? ''));
+    await q.getByRole('link', { name: 'Quiz', exact: true }).first().click(); // bank row quiz button
+    await q.getByRole('button', { name: 'Create quiz' }).waitFor();
+    assert(await q.getByLabel(/Seconds per question/).inputValue() === '120', 'default 120 s');
+    await q.getByLabel('Prefer questions I have not seen').uncheck();
+    await q.getByLabel('Order').selectOption('source');
+    await q.getByLabel('Number of questions').fill('3');
+    await q.getByRole('button', { name: 'Create quiz' }).click();
+    await q.getByRole('button', { name: 'Start quiz' }).click();
+    await q.getByText('Item 1 / 3').waitFor();
+    assert(/^(2:00|1:59)$/.test(await q.locator('.timer').innerText()), 'timer starts at 2:00');
+    assert(await q.getByRole('button', { name: 'Next question' }).isDisabled(), 'cannot skip ahead');
+    await q.keyboard.press('ArrowRight');
+    await q.getByText('Item 1 / 3').waitFor();
+    await q.locator('.option .choose').nth(0).click(); // e1 key A -> immediate feedback
+    await q.getByText('✓ Correct').waitFor();
+    await q.getByText('Rationale 1').waitFor();
+    assert(await q.locator('.timer').count() === 0, 'countdown stops once answered');
+    await q.locator('.option .choose').nth(1).click({ force: true, timeout: 1000 }).catch(() => {});
+    assert(await q.locator('.option.selected').count() === 1, 'answer is locked after reveal');
+    await q.screenshot({ path: `${OUT}/screenshots/quiz-answer-1280.png` });
+    await q.getByRole('button', { name: 'Next question' }).click();
+    await q.getByText('Item 2 / 3').waitFor();
+    assert(/^(2:00|1:59)$/.test(await q.locator('.timer').innerText()), 'fresh 2:00 for question 2');
+    await q.clock.fastForward('02:01'); // question 2 times out
+    await q.getByText(/Time's up/).first().waitFor();
+    assert(await q.locator('.option.correct').count() === 1, 'correct answer shown on time-up');
+    await q.getByRole('button', { name: 'Next question' }).click();
+    await q.locator('.option .choose').nth(2).click(); // item 3 key C -> correct
+    await q.getByRole('button', { name: 'Finish quiz' }).click();
+    await q.getByRole('heading', { name: 'Attempt report' }).waitFor();
+    const txt = await q.locator('section[aria-label=Summary]').innerText();
+    assert(/2\s*Correct/.test(txt) && /1\s*Unanswered/.test(txt) && /1 question\(s\) ran out of time/.test(txt), JSON.stringify(txt));
+    await q.goto(`${BASE}/#/`);
+    await q.getByText('Quiz', { exact: true }).first().waitFor(); // badge in recent attempts
+    await c4.close();
+  });
+
+  // ---- Load banks uploaded manually to GitHub (network mocked)
+  await check('banks load from the GitHub banks/ folder; reload is idempotent', async () => {
+    const c5 = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+    const g = await c5.newPage();
+    const cors = { 'access-control-allow-origin': '*' };
+    const bank = JSON.stringify([{ id: 'gh1', stem: 'From GitHub', options: ['a', 'b'], answer: 'B' }]);
+    let treeCalls = 0;
+    await g.route('https://api.github.com/**', (r) => { treeCalls++; r.fulfill({ status: 200, headers: cors, contentType: 'application/json', body: JSON.stringify({ truncated: false, tree: [
+      { path: 'banks/README.md', type: 'blob', size: 10 }, { path: 'banks/Course X/GH Bank.json', type: 'blob', size: bank.length }, { path: 'src/app.json', type: 'blob', size: 5 } ] }) }); });
+    await g.route('https://raw.githubusercontent.com/**', (r) => r.fulfill({ status: 200, headers: cors, contentType: 'application/json', body: bank }));
+    await g.goto(`${BASE}/#/`);
+    await g.getByRole('button', { name: 'Load banks from GitHub' }).click();
+    await g.locator('.bank-row', { hasText: 'GH Bank' }).waitFor();
+    await g.locator('.folder summary', { hasText: 'Course X' }).waitFor();
+    assert(/1 imported/.test(await g.locator('.banner.ok').innerText()), 'first sync imports');
+    await g.getByRole('button', { name: 'Load banks from GitHub' }).click();
+    await g.waitForFunction(() => /1 duplicate/.test(document.querySelector('.banner.ok')?.textContent ?? ''));
+    assert(treeCalls === 2, 'tree requested each time');
+    // rate-limit message
+    await g.unroute('https://api.github.com/**');
+    await g.route('https://api.github.com/**', (r) => r.fulfill({ status: 403, headers: cors, body: '{}' }));
+    await g.getByRole('button', { name: 'Load banks from GitHub' }).click();
+    await g.getByText(/rate-limiting/).waitFor();
+    await c5.close();
+  });
+
+  await check('home on phone: hero, tiles and banks, no horizontal overflow (light + dark)', async () => {
+    const c6 = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 });
+    const h = await c6.newPage();
+    await h.goto(`${BASE}/#/`);
+    await h.getByRole('button', { name: 'Load sample bank' }).click();
+    await h.getByText('Import finished').waitFor();
+    for (const theme of ['light', 'dark']) {
+      await h.evaluate((t) => { document.documentElement.dataset.theme = t; }, theme);
+      await h.waitForTimeout(400); // let colour transitions finish
+      const over = await h.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+      assert(over <= 0, `overflow ${over}px (${theme})`);
+      await h.screenshot({ path: `${OUT}/screenshots/home-phone-${theme}.png`, fullPage: true });
+    }
+    await h.setViewportSize({ width: 1440, height: 900 });
+    await h.evaluate(() => { document.documentElement.dataset.theme = 'light'; });
+    await h.waitForTimeout(400);
+    await h.screenshot({ path: `${OUT}/screenshots/home-1440.png`, fullPage: true });
+    await c6.close();
+  });
+
   // Timer expiry with a controlled clock.
   await check('timed-out block seals and keeps answers', async () => {
     const c3 = await browser.newContext();
     const p3 = await c3.newPage();
     await p3.clock.install();
-    await p3.goto(`${BASE}/#/library`);
+    await p3.goto(`${BASE}/#/`);
     await p3.locator('input[type=file][accept*=zip]').first().setInputFiles(zipPath);
     await p3.waitForFunction(() => /1 imported/.test(document.querySelector('.banner.ok')?.textContent ?? ''));
     await p3.goto(`${BASE}/#/setup`);

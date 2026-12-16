@@ -4,43 +4,73 @@ import { exportBackup, restoreBackup } from '../../data/backup';
 import * as E from '../../domain/exam/engine';
 import { buildReport, fmtPct } from '../../domain/reports/analytics';
 import { href, useStore } from '../store';
+import { BankLibrary } from '../components/BankLibrary';
 
 export function HomeScreen() {
-  const { active, banks } = useStore();
+  const { active, banks, route } = useStore();
   const [recent, setRecent] = useState<E.Session[]>([]);
   useEffect(() => {
-    db.sessions.where('state').equals('complete').toArray().then((x) => setRecent(x.sort((a, b) => (b.completedAt ?? 0) - (a.completedAt ?? 0)).slice(0, 5)));
+    db.sessions.where('state').equals('complete').toArray().then((x) => setRecent(x.sort((a, b) => (b.completedAt ?? 0) - (a.completedAt ?? 0))));
   }, []);
+  useEffect(() => {
+    // "#/banks" (nav link) shows Home scrolled to the question-bank section.
+    if (window.location.hash === '#/banks') setTimeout(() => document.getElementById('banks-title')?.scrollIntoView({ block: 'start' }), 0);
+  }, [route]);
   const ready = banks.reduce((a, b) => a + b.readyCount, 0);
+  const reports = recent.map(buildReport);
+  const graded = reports.reduce((a, r) => a + r.objective.graded, 0);
+  const correct = reports.reduce((a, r) => a + r.objective.correct, 0);
   return (
-    <main className="page" id="main">
-      <h1>Welcome to Luminate</h1>
-      {active && (
-        <section className="panel">
-          <h2 style={{ marginTop: 0 }}>Continue</h2>
-          <p>{active.title} — {active.state === 'block_active' || active.state === 'block_review' ? `block ${active.currentBlock + 1} in progress` : `block ${active.currentBlock + 1} ready to start`} ({E.blockSummary(active).answered}/{E.currentBlock(active).itemIds.length} answered).</p>
-          <a className="btn primary" href="#/exam">Resume session</a>
-        </section>
-      )}
-      <div className="grid-2">
-        <section className="panel">
-          <h2 style={{ marginTop: 0 }}>Start</h2>
-          <p className="small">{banks.length} bank{banks.length === 1 ? '' : 's'} · {ready} study-ready questions</p>
-          <div className="row">
-            <a className="btn primary" href={href({ name: 'setup' })}>New session</a>
-            <a className="btn" href="#/library">Question banks</a>
+    <main id="main">
+      <section className="hero" aria-labelledby="hero-title">
+        <div className="hero-inner">
+          <p className="eyebrow">Question-bank practice</p>
+          <h1 id="hero-title">Practice smarter with Luminate</h1>
+          <p className="hero-sub">Timed exam blocks, or quick quizzes with instant answers and explanations, on your own question banks.</p>
+          <div className="row hero-actions">
+            <a className="btn hero-quiz" href={href({ name: 'setup', profile: 'quiz-2min' })}>Start a quiz <span className="muted-on-dark">· 2 min / question</span></a>
+            <a className="btn hero-exam" href={href({ name: 'setup' })}>Start an exam block</a>
+            {active && <a className="btn hero-resume" href="#/exam">Resume session ▸</a>}
           </div>
+        </div>
+      </section>
+
+      <div className="page">
+        {active && (
+          <section className="panel accent-amber" aria-label="Continue">
+            <strong>Continue where you left off</strong>
+            <p style={{ margin: '0.25rem 0 0.6rem' }}>{active.title} — {active.state === 'block_active' || active.state === 'block_review' ? `question ${active.currentItem + 1} of ${E.currentBlock(active).itemIds.length}` : `block ${active.currentBlock + 1} ready to start`} ({E.blockSummary(active).answered} answered).</p>
+            <a className="btn primary" href="#/exam">Resume session</a>
+          </section>
+        )}
+
+        <section className="tiles" aria-label="Overview">
+          <div className="tile t-blue"><b>{banks.length}</b><span>Question banks</span></div>
+          <div className="tile t-teal"><b>{ready}</b><span>Study-ready questions</span></div>
+          <div className="tile t-violet"><b>{recent.length}</b><span>Completed attempts</span></div>
+          <div className="tile t-green"><b>{fmtPct(graded ? (100 * correct) / graded : null)}</b><span>Overall raw % correct</span></div>
         </section>
-        <section className="panel">
-          <h2 style={{ marginTop: 0 }}>Recent attempts</h2>
-          {recent.length === 0 ? <p className="muted small">None yet.</p> : (
-            <ul className="small" style={{ paddingLeft: '1.1rem' }}>
-              {recent.map((s) => { const r = buildReport(s); return (
-                <li key={s.id}><a href={href({ name: 'report', sessionId: s.id })}>{new Date(s.completedAt ?? s.createdAt).toLocaleDateString()} · {s.title}</a> — {fmtPct(r.objective.percent)} ({r.objective.correct}/{r.objective.graded})</li>
+
+        {recent.length > 0 && (
+          <section className="panel" aria-labelledby="recent">
+            <h2 id="recent" style={{ marginTop: 0 }}>Recent attempts</h2>
+            <ul className="recent-list">
+              {recent.slice(0, 5).map((s, i) => { const r = reports[i]; return (
+                <li key={s.id}>
+                  <span className={`badge ${s.profile.secondsPerQuestion ? 'badge-teal' : s.profile.mode === 'strict' ? 'badge-blue' : 'badge-violet'}`}>{s.profile.secondsPerQuestion ? 'Quiz' : s.profile.mode === 'strict' ? 'Exam' : s.profile.mode === 'study' ? 'Study' : 'Practice'}</span>
+                  <a href={href({ name: 'report', sessionId: s.id })}>{new Date(s.completedAt ?? s.createdAt).toLocaleDateString()} · {s.title}</a>
+                  <span className="spacer" />
+                  <strong>{fmtPct(r.objective.percent)}</strong> <span className="muted small">({r.objective.correct}/{r.objective.graded})</span>
+                </li>
               ); })}
             </ul>
-          )}
-        </section>
+            <a href="#/reports" className="small">All reports</a>
+          </section>
+        )}
+
+        <h2 className="section-title" id="banks-title">Question banks</h2>
+        <BankLibrary />
+        <p className="disclaimer">Luminate is an independent study tool and is not affiliated with USMLE, NBME, FSMB or ECFMG. It does not produce official scores.</p>
       </div>
     </main>
   );

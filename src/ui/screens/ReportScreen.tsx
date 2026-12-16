@@ -45,6 +45,7 @@ export function ReportScreen({ sessionId }: { sessionId: string }) {
           <div className="stat"><b>{fmtDuration(rep.totalTimeMs)}</b><span>Total time · avg {rep.avgTimeMs === null ? '—' : fmtDuration(rep.avgTimeMs)}/item</span></div>
         </div>
         {rep.written.total > 0 && <p className="small">Written answers (self-assessed, reported separately): {rep.written.selfCorrect} correct, {rep.written.selfPartial} partial, {rep.written.selfIncorrect} incorrect, {rep.written.unrated} not yet rated.</p>}
+        {rep.timedOut > 0 && <p className="small">{rep.timedOut} question(s) ran out of time.</p>}
         {rep.ungraded > 0 && <p className="small">{rep.ungraded} item(s) without a verified key were not graded.</p>}
         <p className="small">Marked for review: {rep.marked.total} ({rep.marked.correct} correct, {rep.marked.incorrect} incorrect, {rep.marked.unanswered} unanswered).</p>
         <p className="small muted">Raw percentages only. Luminate does not estimate official scaled scores, percentiles or pass probability.</p>
@@ -90,7 +91,7 @@ export function ReportScreen({ sessionId }: { sessionId: string }) {
                   <tr key={i.qid}>
                     <td>{s.blocks.length > 1 ? `${i.blockIndex + 1}.` : ''}{i.number}{i.marked && <span title="Marked" style={{ color: 'var(--exam-marked)' }}> ⚑</span>}</td>
                     <td className="wrap" style={{ whiteSpace: 'normal' }}>{richToPlain(q.stem).slice(0, 110)}{richToPlain(q.stem).length > 110 ? '…' : ''}</td>
-                    <td>{i.type === 'short_answer' ? (i.selfGrade ? `self: ${i.selfGrade}` : 'written') : i.outcome}</td>
+                    <td>{i.type === 'short_answer' ? (i.selfGrade ? `self: ${i.selfGrade}` : 'written') : i.timedOut ? 'time up' : i.outcome}</td>
                     <td>{fmtDuration(i.timeMs)}</td>
                     <td><button className="btn small" aria-expanded={open === i.qid} onClick={() => { const nextOpen = open === i.qid ? null : i.qid; setOpen(nextOpen); if (nextOpen) setTimeout(() => document.getElementById('item-detail')?.scrollIntoView({ block: 'start' }), 0); }}>{open === i.qid ? 'Hide' : 'Review'}</button></td>
                   </tr>

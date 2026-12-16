@@ -31,6 +31,11 @@ npm run build && npm run test:e2e   # end-to-end in Chromium against the product
 
 The e2e run writes screenshots to `test-results/screenshots/`.
 
+## Quizzes, and adding question banks
+
+- **Quiz mode**: a quiz gives **2 minutes per question** (editable when you create it). The answer, correct option and explanation appear **immediately** when you choose an answer, or when the 2 minutes run out (the item is then locked and counted as unanswered). Multiple-answer and written questions use *Check answer*. You move on with *Next question* and can go back to earlier questions, but not skip ahead. Quizzes appear in Reports like any attempt.
+- **Question banks live on the Home page.** Add banks by uploading ZIP/JSON/folder from the device, **or** by uploading files to the repository's [`banks/`](banks/) folder on GitHub (Add file → Upload files, commit to `main`) and pressing **Load banks from GitHub** in the app. No build step is needed for that; see `banks/README.md`.
+
 ## What works in this slice
 
 - **Import**: ZIP (keeps folder structure, resolves images/audio relative to each JSON file), multiple JSON files, folder picker where supported, drag-and-drop, paste. Supported shapes: root array, `questions[]`/`items[]`/`records[]`/`data.questions[]`/`question_bank.questions[]`, the refined `original`/`modified`/`review` records, and the canonical schema in `docs/luminate-question-bank-schema/`. Options as string arrays, `{label,text}` objects or `{A: …}` maps.

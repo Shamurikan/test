@@ -34,6 +34,8 @@ export interface CanonicalQuestion {
   id: string;
   bankId: string;
   occurrenceId?: string;
+  /** Position of the record in its source file (0-based), used for "source order". */
+  seq?: number;
   type: QuestionType;
   stem: RichContent;
   sharedContext?: RichContent;
