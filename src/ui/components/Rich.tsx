@@ -55,6 +55,7 @@ export function Media({ assetKey, alt, caption }: { assetKey: string; alt?: stri
   const [invert, setInvert] = useState(false);
   if (a.missing) return <div className="banner warn" role="note">Media unavailable: {assetKey.split('::').pop()}</div>;
   if (!a.url) return <div className="muted small">Loading media…</div>;
+  if (a.mime === 'application/json') return <TableExhibit url={a.url} caption={caption ?? alt} />;
   if (a.mime?.startsWith('audio/')) {
     return (
       <figure className="media-figure">
@@ -85,6 +86,33 @@ export function Media({ assetKey, alt, caption }: { assetKey: string; alt?: stri
         </label>
         <button type="button" className="btn small" aria-pressed={invert} onClick={() => setInvert((v) => !v)}>Invert</button>
         <button type="button" className="btn small" onClick={() => { setZoom(1); setContrast(1); setInvert(false); }}>Reset</button>
+      </div>
+    </figure>
+  );
+}
+
+/** Table exhibit from a .qbank bundle: JSON {columns: string[], rows: string[][]}, rendered as plain text cells (never HTML). */
+function TableExhibit({ url, caption }: { url: string; caption?: string }) {
+  const [t, setT] = useState<{ columns: string[]; rows: string[][] } | 'bad' | null>(null);
+  useEffect(() => {
+    let off = false;
+    fetch(url).then((r) => r.json()).then((j) => {
+      if (off) return;
+      const ok = j && Array.isArray(j.columns) && Array.isArray(j.rows);
+      setT(ok ? { columns: j.columns.map(String), rows: j.rows.map((r: unknown[]) => r.map(String)) } : 'bad');
+    }).catch(() => !off && setT('bad'));
+    return () => { off = true; };
+  }, [url]);
+  if (!t) return <div className="muted small">Loading table…</div>;
+  if (t === 'bad') return <div className="banner warn" role="note">Table exhibit could not be read.</div>;
+  return (
+    <figure className="media-figure">
+      <div className="table-wrap">
+        <table className="exhibit-table">
+          {caption && <caption className="small muted">{caption}</caption>}
+          <thead><tr>{t.columns.map((c, i) => <th key={i} scope="col">{c}</th>)}</tr></thead>
+          <tbody>{t.rows.map((r, i) => <tr key={i}>{r.map((c, j) => <td key={j}>{c}</td>)}</tr>)}</tbody>
+        </table>
       </div>
     </figure>
   );

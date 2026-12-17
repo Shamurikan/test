@@ -352,3 +352,13 @@ table.data th { background: var(--exam-panel); color: var(--exam-muted); }
 .feedback h3 { color: var(--exam-accent); margin-bottom: 0.3rem; }
 .exam-footer { background: var(--exam-surface); box-shadow: 0 -2px 10px rgb(16 32 70 / 0.08); }
 .btn.hero-quiz, .btn.hero-exam { text-decoration: none; }
+
+.type-filter { border: 0; border-top: 1px solid var(--hairline); margin: 0.75rem 0 0; padding: 0.6rem 0 0; }
+.type-filter legend { padding: 0; }
+.exhibit-table { border-collapse: collapse; width: 100%; font-size: 0.95em; }
+.exhibit-table th, .exhibit-table td { border: 1px solid var(--hairline); padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
+.exhibit-table th { background: var(--lunar); font-weight: 600; }
+.exhibit-table caption { text-align: left; padding-bottom: 0.3rem; }
+.tips { display: grid; gap: 0.5rem; margin: 2.2rem 0 0; padding: 0; list-style: none; }
+.tips li { display: flex; gap: 0.75rem; align-items: baseline; color: var(--crater); font-size: 0.95em; }
+.tips .label { flex: none; min-width: 5.5rem; }

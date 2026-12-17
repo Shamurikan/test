@@ -21,3 +21,10 @@ Use this file to record durable architectural/product decisions. Each entry: dat
 ## Visual identity: Lune crescent mark (applied to Luminate)
 - Mark, palette (ink/white dominant, soft lavender/moonbeam accents under 25%), and type (Instrument Serif, Inter, DM Mono) applied; fonts self-hosted via @fontsource so the offline PWA works. App name stays Luminate.
 - Interface simplified: nav is Home / Reports / Settings; Home is a single column (start quiz/exam, banks). Correct/incorrect use muted green/red plus text labels.
+
+## .qbank bundles, session defaults, question-type filter
+- Banks are stored as bundles (`manifest.json` + `questions.json` + `assets/`) grouped by subject folder; a `.qbank` file is the same tree as a ZIP. Manifests, index files and `assets/*.json` table exhibits are never imported as banks. Asset manifest ids accept `asset_id` as well as `id`.
+- Table exhibits (`{columns, rows}`) render as plain-text cells (never HTML).
+- New sessions default to every available question, shuffled order and shuffled answer options; the count can be edited and "Use all available questions" restores the maximum. A Question types filter (multiple choice, multiple response, true/false, short answer) limits what is included.
+- Session snapshots no longer copy the raw import record (`rawRecord`); the as-printed original stays. The raw record remains in the bank store. Quiz/study blocks hold up to 10,000 items so "all questions" stays one block.
+- The previous flat `banks/GNT/*.json` files were removed and replaced by the bundles. Banks already imported on a device are not deleted automatically.

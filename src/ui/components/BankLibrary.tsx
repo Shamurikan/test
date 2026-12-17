@@ -13,7 +13,7 @@ async function readFiles(list: FileList | File[]): Promise<{ files: InputFile[];
   for (const f of Array.from(list)) {
     const data = new Uint8Array(await f.arrayBuffer());
     const rel = (f as File & { webkitRelativePath?: string }).webkitRelativePath || f.name;
-    if (/\.zip$/i.test(f.name)) {
+    if (/\.(zip|qbank)$/i.test(f.name)) {
       try {
         const z = unzipEntries(data);
         files.push(...z.files);
@@ -94,10 +94,10 @@ export function BankLibrary() {
           onDragLeave={() => setOver(false)}
           onDrop={(e) => { e.preventDefault(); setOver(false); runImport(readFiles(e.dataTransfer.files)); }}
         >
-          <p>Drop <strong>.zip</strong> or <strong>.json</strong> files here, or choose:</p>
+          <p>Drop <strong>.qbank</strong>, <strong>.zip</strong> or <strong>.json</strong> files here, or choose:</p>
           <div className="row" style={{ justifyContent: 'center' }}>
-            <label className="btn primary">Choose ZIP or JSON files
-              <input type="file" accept=".json,.zip,application/json,application/zip" multiple className="sr-only" onChange={(e) => { const fl = e.target.files; if (fl?.length) runImport(readFiles([...fl])); e.target.value = ''; }} disabled={busy} />
+            <label className="btn primary">Choose .qbank, ZIP or JSON files
+              <input type="file" accept=".json,.zip,.qbank,application/json,application/zip" multiple className="sr-only" onChange={(e) => { const fl = e.target.files; if (fl?.length) runImport(readFiles([...fl])); e.target.value = ''; }} disabled={busy} />
             </label>
             {supportsDir && (
               <label className="btn">Choose folder

@@ -422,7 +422,9 @@ export function normalizeBank(root: unknown, bankId: string): NormalizedBank {
     diagnostics.push(...d);
   });
   const bf = located.bankFields;
-  const bankObj = isObj(bf.bank) ? bf.bank : isObj(bf.dataset) ? bf.dataset : bf;
+  // Prefer whichever of bank/dataset actually carries a title (.qbank bundles hold the title in `dataset` and flags in `bank`).
+  const hasTitle = (o: unknown): o is Record<string, unknown> => isObj(o) && !!(nonEmpty(o.title) ?? nonEmpty(o.name));
+  const bankObj = hasTitle(bf.bank) ? bf.bank : hasTitle(bf.dataset) ? bf.dataset : isObj(bf.bank) ? bf.bank : isObj(bf.dataset) ? bf.dataset : bf;
   return {
     questions,
     diagnostics,

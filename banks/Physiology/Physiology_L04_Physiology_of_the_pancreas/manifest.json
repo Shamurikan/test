@@ -1,0 +1,16 @@
+{
+ "format": "qbank",
+ "format_version": "1.0",
+ "schema_version": "1.0.0",
+ "title": "Physiology Lecture 4: Physiology of the pancreas question bank",
+ "created": "2026-12-17",
+ "counts": {
+  "questions": 109,
+  "mcq": 82,
+  "saq": 27,
+  "assets": 4
+ },
+ "entry": "questions.json",
+ "assets_dir": "assets/",
+ "notes": "Assets referenced by questions via stimulus_asset_ids -> assets[].asset_id -> assets[].path (relative to bundle root). Tables are JSON {columns,rows}."
+}

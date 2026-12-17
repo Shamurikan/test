@@ -108,7 +108,10 @@ export function buildSession(pool: CanonicalQuestion[], profile: ExamProfile, op
   const responses: Record<string, ItemResponse> = {};
   const optionOrder: Record<string, string[]> = {};
   for (const q of chosen) {
-    questions[q.id] = structuredClone(q);
+    // The snapshot keeps everything displayed or graded; the raw import record stays in the bank store (keyed by id); the as-printed original is kept for review. This keeps long sessions light.
+    const snap = structuredClone(q) as unknown as Record<string, unknown>;
+    delete snap.rawRecord;
+    questions[q.id] = snap as unknown as CanonicalQuestion;
     responses[q.id] = { selected: [], marked: false, struck: [], note: '', timeMs: 0, visits: 0, revealed: false };
     const ids = q.options.map((o) => o.id);
     optionOrder[q.id] = opts.shuffleOptions && optionsShuffleSafe(q) ? shuffle(ids, rand) : ids;
