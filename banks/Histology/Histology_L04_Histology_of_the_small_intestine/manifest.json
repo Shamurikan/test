@@ -1,0 +1,16 @@
+{
+ "format": "qbank",
+ "format_version": "1.0",
+ "schema_version": "1.0.0",
+ "title": "Histology Lecture 4: Histology of the small intestine question bank",
+ "created": "2026-12-17",
+ "counts": {
+  "questions": 78,
+  "mcq": 66,
+  "saq": 12,
+  "assets": 4
+ },
+ "entry": "questions.json",
+ "assets_dir": "assets/",
+ "notes": "Assets referenced by questions via stimulus_asset_ids -> assets[].asset_id -> assets[].path (relative to bundle root). Tables are JSON {columns,rows}."
+}

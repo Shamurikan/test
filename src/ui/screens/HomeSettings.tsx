@@ -64,6 +64,11 @@ export function HomeScreen() {
 
       <h2 id="banks-title">Question banks</h2>
       <BankLibrary />
+      <ul className="tips" aria-label="Tips">
+        <li><span className="label">Keys</span><span>A–E choose an answer, ← → move between questions, M marks one for review.</span></li>
+        <li><span className="label">Exhibits</span><span>Figures and tables sit under the question; zoom, contrast and invert are one tap away.</span></li>
+        <li><span className="label">Comfort</span><span>Settings holds theme, text size and line spacing.</span></li>
+      </ul>
       <p className="disclaimer">Luminate is an independent study tool, not affiliated with USMLE, NBME, FSMB or ECFMG. It does not produce official scores.</p>
     </main>
   );

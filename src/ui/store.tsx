@@ -113,7 +113,10 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   }, [persist]);
 
   const refreshBanks = useCallback(async () => {
-    setBanks(await db.banks.orderBy('importedAt').reverse().toArray());
+    const all = await db.banks.toArray();
+    // Library order: by folder, then by file name with numbers compared as numbers (Lecture 2 before Lecture 10).
+    const nat = new Intl.Collator(undefined, { numeric: true, sensitivity: 'base' });
+    setBanks(all.sort((a, b) => nat.compare(a.folderPath, b.folderPath) || nat.compare(a.sourceFilename, b.sourceFilename) || b.importedAt - a.importedAt));
   }, []);
 
   const saveSettings = useCallback(async (patch: Partial<SettingsRow>) => {

@@ -75,11 +75,33 @@ try {
   });
   await page.screenshot({ path: `${OUT}/screenshots/library-1440.png` });
 
+  await check('setup defaults: all questions, shuffle on, question-type filter', async () => {
+    await page.goto(`${BASE}/#/setup`);
+    await page.getByLabel(/E2E Bank/).check();
+    assert(await page.getByLabel('Use all available questions').isChecked(), 'use-all default');
+    await page.waitForFunction(() => (document.querySelector('input[type=number]'))?.value === '25', null, { timeout: 5000 }).catch(() => {});
+    assert((await page.getByLabel('Number of questions').inputValue()) === '25', 'count should default to every question');
+    assert(await page.getByLabel(/Shuffle answer options/).isChecked(), 'shuffle default');
+    assert(await page.getByLabel('Order').inputValue() === 'random', 'random order default');
+    const box = page.getByLabel(/Multiple choice \(single best answer\)/);
+    assert(await box.isChecked(), 'type default');
+    await box.uncheck();
+    assert((await page.getByLabel('Number of questions').inputValue()) === '', 'no questions when every type is off');
+    assert(await page.getByRole('button', { name: 'Create session' }).isDisabled(), 'cannot start with no types');
+    await box.check();
+    await page.getByLabel('Number of questions').fill('7');
+    assert(!(await page.getByLabel('Use all available questions').isChecked()), 'editing the number turns off use-all');
+    await page.getByLabel('Use all available questions').check();
+    assert((await page.getByLabel('Number of questions').inputValue()) === '25', 'use-all restores the maximum');
+  });
+
   await check('setup a Step 1-style 20-item block', async () => {
     await page.goto(`${BASE}/#/setup`);
     await page.getByLabel(/E2E Bank/).check();
     await page.getByLabel('Prefer questions I have not seen').uncheck();
+    await page.getByLabel(/Shuffle answer options/).uncheck(); // the app default is on; these checks rely on the keyed option's position
     await page.getByLabel('Order').selectOption('source');
+    await page.getByLabel('Number of questions').fill('20');
     await page.getByRole('button', { name: 'Create session' }).click();
     await page.getByRole('button', { name: 'Start block' }).waitFor();
     assert(await page.locator('.timer').count() === 0, 'timer visible before start');
@@ -178,6 +200,7 @@ try {
     await page.getByLabel(/E2E Bank/).check();
     await page.getByLabel('Profile').selectOption('study-tutor');
     await page.getByLabel('Number of questions').fill('5');
+    await page.getByLabel(/Shuffle answer options/).uncheck();
     await page.getByRole('button', { name: 'Create session' }).click();
     await page.getByRole('button', { name: 'Start block' }).click();
     for (const vp of [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [430, 932], [390, 844]]) {
@@ -243,6 +266,7 @@ try {
     await q.getByRole('button', { name: 'Create quiz' }).waitFor();
     assert(await q.getByLabel(/Seconds per question/).inputValue() === '120', 'default 120 s');
     await q.getByLabel('Prefer questions I have not seen').uncheck();
+    await q.getByLabel(/Shuffle answer options/).uncheck(); // the app default is on; these checks rely on the keyed option's position
     await q.getByLabel('Order').selectOption('source');
     await q.getByLabel('Number of questions').fill('3');
     await q.getByRole('button', { name: 'Create quiz' }).click();
@@ -332,6 +356,7 @@ try {
     await p3.waitForFunction(() => /1 imported/.test(document.querySelector('.banner.ok')?.textContent ?? ''));
     await p3.goto(`${BASE}/#/setup`);
     await p3.getByLabel(/E2E Bank/).check();
+    await p3.getByLabel('Number of questions').fill('20');
     await p3.getByRole('button', { name: 'Create session' }).click();
     await p3.getByRole('button', { name: 'Start block' }).click();
     await p3.locator('.option .choose').nth(0).click();

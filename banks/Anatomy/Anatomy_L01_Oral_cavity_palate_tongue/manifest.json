@@ -1,0 +1,16 @@
+{
+ "format": "qbank",
+ "format_version": "1.0",
+ "schema_version": "1.0.0",
+ "title": "Anatomy Lecture 1: Oral cavity, palate & tongue question bank",
+ "created": "2026-12-17",
+ "counts": {
+  "questions": 110,
+  "mcq": 80,
+  "saq": 30,
+  "assets": 3
+ },
+ "entry": "questions.json",
+ "assets_dir": "assets/",
+ "notes": "Assets referenced by questions via stimulus_asset_ids -> assets[].asset_id -> assets[].path (relative to bundle root). Tables are JSON {columns,rows}."
+}

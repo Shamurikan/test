@@ -1,0 +1,227 @@
+[
+ {
+  "bundle": "Anatomy_L01_Oral_cavity_palate_tongue",
+  "questions": 110,
+  "mcq": 80,
+  "saq": 30,
+  "assets": 3,
+  "title": "Anatomy Lecture 1: Oral cavity, palate & tongue question bank",
+  "subject": "Anatomy"
+ },
+ {
+  "bundle": "Anatomy_L02_Oesophagus_stomach",
+  "questions": 123,
+  "mcq": 93,
+  "saq": 30,
+  "assets": 3,
+  "title": "Anatomy Lecture 2: Oesophagus & stomach question bank",
+  "subject": "Anatomy"
+ },
+ {
+  "bundle": "Anatomy_L03_Salivary_glands",
+  "questions": 115,
+  "mcq": 88,
+  "saq": 27,
+  "assets": 3,
+  "title": "Anatomy Lecture 3: Salivary glands question bank",
+  "subject": "Anatomy"
+ },
+ {
+  "bundle": "Anatomy_L04_Pancreas_biliary_system",
+  "questions": 129,
+  "mcq": 102,
+  "saq": 27,
+  "assets": 3,
+  "title": "Anatomy Lecture 4: Pancreas & biliary system question bank",
+  "subject": "Anatomy"
+ },
+ {
+  "bundle": "Anatomy_L05_Pluripotent_stem_cells",
+  "questions": 110,
+  "mcq": 83,
+  "saq": 27,
+  "assets": 5,
+  "title": "Anatomy Lecture 5: Pluripotent stem cells question bank",
+  "subject": "Anatomy"
+ },
+ {
+  "bundle": "Anatomy_L06_Small_intestine",
+  "questions": 103,
+  "mcq": 76,
+  "saq": 27,
+  "assets": 3,
+  "title": "Anatomy Lecture 6: Small intestine question bank",
+  "subject": "Anatomy"
+ },
+ {
+  "bundle": "Anatomy_L07_Large_intestine",
+  "questions": 98,
+  "mcq": 71,
+  "saq": 27,
+  "assets": 4,
+  "title": "Anatomy Lecture 7: Large intestine question bank",
+  "subject": "Anatomy"
+ },
+ {
+  "bundle": "Anatomy_L08_Omentum_peritoneum",
+  "questions": 114,
+  "mcq": 87,
+  "saq": 27,
+  "assets": 4,
+  "title": "Anatomy Lecture 8: Omentum & peritoneum question bank",
+  "subject": "Anatomy"
+ },
+ {
+  "bundle": "Anatomy_L09_Liver_spleen",
+  "questions": 122,
+  "mcq": 95,
+  "saq": 27,
+  "assets": 4,
+  "title": "Anatomy Lecture 9: Liver & spleen question bank",
+  "subject": "Anatomy"
+ },
+ {
+  "bundle": "Biochemistry_L01_Structure_and_function_of_haemoglobin",
+  "questions": 83,
+  "mcq": 71,
+  "saq": 12,
+  "assets": 4,
+  "title": "Biochemistry Lecture 1: Structure and function of haemoglobin question bank",
+  "subject": "Biochemistry"
+ },
+ {
+  "bundle": "Histology_L01_Histology_of_the_salivary_glands",
+  "questions": 73,
+  "mcq": 59,
+  "saq": 14,
+  "assets": 4,
+  "title": "Histology Lecture 1: Histology of the salivary glands question bank",
+  "subject": "Histology"
+ },
+ {
+  "bundle": "Histology_L02_Histology_of_the_oesophagus_and_stomach",
+  "questions": 94,
+  "mcq": 82,
+  "saq": 12,
+  "assets": 5,
+  "title": "Histology Lecture 2: Histology of the oesophagus and stomach question bank",
+  "subject": "Histology"
+ },
+ {
+  "bundle": "Histology_L03_Histology_of_the_pancreas_and_biliary_system",
+  "questions": 77,
+  "mcq": 65,
+  "saq": 12,
+  "assets": 4,
+  "title": "Histology Lecture 3: Histology of the pancreas and biliary system question bank",
+  "subject": "Histology"
+ },
+ {
+  "bundle": "Histology_L04_Histology_of_the_small_intestine",
+  "questions": 78,
+  "mcq": 66,
+  "saq": 12,
+  "assets": 4,
+  "title": "Histology Lecture 4: Histology of the small intestine question bank",
+  "subject": "Histology"
+ },
+ {
+  "bundle": "Histology_L05_Histology_of_the_large_intestine",
+  "questions": 55,
+  "mcq": 45,
+  "saq": 10,
+  "assets": 4,
+  "title": "Histology Lecture 5: Histology of the large intestine question bank",
+  "subject": "Histology"
+ },
+ {
+  "bundle": "Physiology_L01_General_principles_of_GIT_physiology",
+  "questions": 125,
+  "mcq": 98,
+  "saq": 27,
+  "assets": 4,
+  "title": "Physiology Lecture 1: General principles of GIT physiology question bank",
+  "subject": "Physiology"
+ },
+ {
+  "bundle": "Physiology_L02_Oesophageal_motility_reflux_disease",
+  "questions": 113,
+  "mcq": 86,
+  "saq": 27,
+  "assets": 4,
+  "title": "Physiology Lecture 2: Oesophageal motility & reflux disease question bank",
+  "subject": "Physiology"
+ },
+ {
+  "bundle": "Physiology_L03_Stomach_gastric_secretion",
+  "questions": 119,
+  "mcq": 92,
+  "saq": 27,
+  "assets": 4,
+  "title": "Physiology Lecture 3: Stomach & gastric secretion question bank",
+  "subject": "Physiology"
+ },
+ {
+  "bundle": "Physiology_L04_Physiology_of_the_pancreas",
+  "questions": 109,
+  "mcq": 82,
+  "saq": 27,
+  "assets": 4,
+  "title": "Physiology Lecture 4: Physiology of the pancreas question bank",
+  "subject": "Physiology"
+ },
+ {
+  "bundle": "Physiology_L05_Small_intestine_motility_secretion_absorption",
+  "questions": 127,
+  "mcq": 96,
+  "saq": 31,
+  "assets": 4,
+  "title": "Physiology Lecture 5: Small intestine: motility, secretion & absorption question bank",
+  "subject": "Physiology"
+ },
+ {
+  "bundle": "Physiology_L06_Bilirubin_metabolism_jaundice",
+  "questions": 121,
+  "mcq": 92,
+  "saq": 29,
+  "assets": 4,
+  "title": "Physiology Lecture 6: Bilirubin metabolism & jaundice question bank",
+  "subject": "Physiology"
+ },
+ {
+  "bundle": "Physiology_L07_Bile_salts_the_enterohepatic_circulation",
+  "questions": 131,
+  "mcq": 102,
+  "saq": 29,
+  "assets": 4,
+  "title": "Physiology Lecture 7: Bile salts & the enterohepatic circulation question bank",
+  "subject": "Physiology"
+ },
+ {
+  "bundle": "Physiology_L08_Coagulation_mechanisms",
+  "questions": 127,
+  "mcq": 100,
+  "saq": 27,
+  "assets": 4,
+  "title": "Physiology Lecture 8: Coagulation mechanisms question bank",
+  "subject": "Physiology"
+ },
+ {
+  "bundle": "Physiology_L09_Physiology_of_the_colon_motility",
+  "questions": 116,
+  "mcq": 92,
+  "saq": 24,
+  "assets": 4,
+  "title": "Physiology Lecture 9: Physiology of the colon: motility question bank",
+  "subject": "Physiology"
+ },
+ {
+  "bundle": "Physiology_L10_Platelets_structure_functions",
+  "questions": 111,
+  "mcq": 90,
+  "saq": 21,
+  "assets": 4,
+  "title": "Physiology Lecture 10: Platelets: structure & functions question bank",
+  "subject": "Physiology"
+ }
+]

@@ -46,7 +46,7 @@ export async function fetchRepoBanks(ref: RepoRef, doFetch: Fetch = fetch, onPro
     if (e.type !== 'blob' || !e.path.startsWith(BANKS_DIR)) return false;
     const rel = e.path.slice(BANKS_DIR.length);
     if (!safePath(rel) || isIgnorable(rel)) return false;
-    const ok = /\.(json|zip)$/i.test(rel) || !!mimeFor(rel);
+    const ok = /\.(json|zip|qbank)$/i.test(rel) || !!mimeFor(rel);
     if (!ok) return false; // README.md and other non-bank files are ignored silently
     if ((e.size ?? 0) > MAX_FILE_BYTES) { skipped.push(`${e.path} (larger than ${MAX_FILE_BYTES / 1048576} MB)`); return false; }
     return true;
@@ -68,7 +68,7 @@ export async function fetchRepoBanks(ref: RepoRef, doFetch: Fetch = fetch, onPro
         const r = await doFetch(`https://raw.githubusercontent.com/${ref.owner}/${ref.repo}/${encodeURIComponent(ref.branch)}/${enc(e.path)}`);
         if (!r.ok) throw new Error(`HTTP ${r.status}`);
         const data = new Uint8Array(await r.arrayBuffer());
-        if (/\.zip$/i.test(rel)) {
+        if (/\.(zip|qbank)$/i.test(rel)) {
           const z = unzipEntries(data);
           files.push(...z.files.map((f) => ({ ...f, path: [rel.split('/').slice(0, -1).join('/'), f.path].filter(Boolean).join('/') })));
           rejected.push(...z.rejected);

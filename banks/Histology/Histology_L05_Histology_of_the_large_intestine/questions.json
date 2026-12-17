@@ -1,0 +1,6802 @@
+{
+ "schema_version": "1.0.0",
+ "dataset": {
+  "title": "Histology Lecture 5: Histology of the large intestine question bank",
+  "exported_at": "2026-12-16T20:10:41.389900+00:00",
+  "status": "complete",
+  "scope_note": "45 generated single-best-answer MCQs and 10 short-answer parts (5 cases) written from the supplied lecture notes. Every lecture-specific past-exam item found in the supplied GIFTs and year banks is covered (see repeat_clusters).",
+  "selection_rationale": "Full lecture bank: one-step (A), two-step (B) and multistep (C) cases plus short-answer cases (D), mapped to the lecture objectives and the past-exam items.",
+  "status_definition": "verified_unchanged: content checked against the lecture notes; generated items have identical 'original' and 'modified' blocks. Notes inconsistencies are listed as issues and in bank.flags.",
+  "no_external_images_required": true,
+  "subject": "Histology",
+  "lecture_number": 5
+ },
+ "sources": [
+  {
+   "source_id": "notes",
+   "filename": "L5) Histology of the large intestine.pdf",
+   "sha256": "ee9c83f14f8ae7f339f72921f461d6d6ee7364a59354b75bf44699fc774c5385",
+   "pages": null,
+   "coverage": "full lecture notes",
+   "selected_occurrences": 55
+  },
+  {
+   "source_id": "midterm",
+   "filename": "GNT Midterm - All Year MCQs.pdf",
+   "sha256": "610511ca6921baf934a69a5770b4e2be2d31fced862df062158fdebaa340bcf3",
+   "pages": null,
+   "coverage": "searched for this lecture's past items; used for coverage mapping only",
+   "selected_occurrences": 0
+  },
+  {
+   "source_id": "final",
+   "filename": "All years Final MCQs.pdf",
+   "sha256": "66a9d940ecbf005f2e6f9790789556315cf4aad731540c747ee0386b2947dbd5",
+   "pages": null,
+   "coverage": "searched for this lecture's past items; used for coverage mapping only",
+   "selected_occurrences": 0
+  },
+  {
+   "source_id": "saq",
+   "filename": "All Years GNT SAQs.pdf",
+   "sha256": "5d65a3a1f755b04be1855ef77e4e96b7f51d490124ed168317b78a6aff8cd29a",
+   "pages": null,
+   "coverage": "searched for this lecture's past items; used for coverage mapping only",
+   "selected_occurrences": 0
+  }
+ ],
+ "reference_sources": {
+  "official_lecture": null,
+  "teamwork": {
+   "title": "Histology of the large intestine, Histology Team 445 notes (Lecture 5)",
+   "filename": "L5) Histology of the large intestine.pdf",
+   "pages_read": "all pages"
+  }
+ },
+ "evidence_catalog": [
+  {
+   "evidence_id": "N2",
+   "source": "Histology of the large intestine, Histology Team 445 notes (Lecture 5)",
+   "locator": "PDF page 2",
+   "filename": "L5) Histology of the large intestine.pdf",
+   "supports": "Lecture notes page 2, cited by the items that list it."
+  },
+  {
+   "evidence_id": "N3",
+   "source": "Histology of the large intestine, Histology Team 445 notes (Lecture 5)",
+   "locator": "PDF page 3",
+   "filename": "L5) Histology of the large intestine.pdf",
+   "supports": "Lecture notes page 3, cited by the items that list it."
+  },
+  {
+   "evidence_id": "N4",
+   "source": "Histology of the large intestine, Histology Team 445 notes (Lecture 5)",
+   "locator": "PDF page 4",
+   "filename": "L5) Histology of the large intestine.pdf",
+   "supports": "Lecture notes page 4, cited by the items that list it."
+  }
+ ],
+ "cases": [
+  {
+   "case_id": "hist_l5_d01",
+   "source_id": "notes",
+   "pdf_page": 2,
+   "year_as_printed": null,
+   "case_label_as_printed": "D01 Mucosa and submucosa of the colon",
+   "original_context": "Exam question: describe the mucosa and submucosa of the colon.",
+   "modified_context": "Exam question: describe the mucosa and submucosa of the colon.",
+   "selected_question_ids": [
+    "hist_l5_d01_a",
+    "hist_l5_d01_b"
+   ],
+   "coverage_note": "All 2 parts of the short-answer case."
+  },
+  {
+   "case_id": "hist_l5_d02",
+   "source_id": "notes",
+   "pdf_page": 2,
+   "year_as_printed": null,
+   "case_label_as_printed": "D02 Outer layers of the colon",
+   "original_context": "A surgeon looks at the outer surface of the colon.",
+   "modified_context": "A surgeon looks at the outer surface of the colon.",
+   "selected_question_ids": [
+    "hist_l5_d02_a",
+    "hist_l5_d02_b"
+   ],
+   "coverage_note": "All 2 parts of the short-answer case."
+  },
+  {
+   "case_id": "hist_l5_d03",
+   "source_id": "notes",
+   "pdf_page": 2,
+   "year_as_printed": null,
+   "case_label_as_printed": "D03 Crypt cells of the large intestine",
+   "original_context": "Exam question: compare the crypt cells of the large and small intestine.",
+   "modified_context": "Exam question: compare the crypt cells of the large and small intestine.",
+   "selected_question_ids": [
+    "hist_l5_d03_a",
+    "hist_l5_d03_b"
+   ],
+   "coverage_note": "All 2 parts of the short-answer case."
+  },
+  {
+   "case_id": "hist_l5_d04",
+   "source_id": "notes",
+   "pdf_page": 3,
+   "year_as_printed": null,
+   "case_label_as_printed": "D04 The vermiform appendix",
+   "original_context": "A student is shown a small section with a star-shaped lumen.",
+   "modified_context": "A student is shown a small section with a star-shaped lumen.",
+   "selected_question_ids": [
+    "hist_l5_d04_a",
+    "hist_l5_d04_b"
+   ],
+   "coverage_note": "All 2 parts of the short-answer case."
+  },
+  {
+   "case_id": "hist_l5_d05",
+   "source_id": "notes",
+   "pdf_page": 2,
+   "year_as_printed": null,
+   "case_label_as_printed": "D05 Colon or appendix?",
+   "original_context": "In a practical exam you must tell a colon section from an appendix section.",
+   "modified_context": "In a practical exam you must tell a colon section from an appendix section.",
+   "selected_question_ids": [
+    "hist_l5_d05_a",
+    "hist_l5_d05_b"
+   ],
+   "coverage_note": "All 2 parts of the short-answer case."
+  }
+ ],
+ "questions": [
+  {
+   "occurrence_id": "hist_l5_a01",
+   "display_number": 1,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A01",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "About how long is the large intestine?",
+    "options": [
+     {
+      "label": "A",
+      "text": "9 m"
+     },
+     {
+      "label": "B",
+      "text": "1.5 m"
+     },
+     {
+      "label": "C",
+      "text": "5 m"
+     },
+     {
+      "label": "D",
+      "text": "0.5 m"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "B",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "About how long is the large intestine?",
+    "options": [
+     {
+      "label": "A",
+      "text": "9 m"
+     },
+     {
+      "label": "B",
+      "text": "1.5 m"
+     },
+     {
+      "label": "C",
+      "text": "5 m"
+     },
+     {
+      "label": "D",
+      "text": "0.5 m"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "B"
+     ],
+     "text": "1.5 m",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The large intestine is approximately 1.5 m long. Other options: A is the whole alimentary canal (Lecture 2); C and D are wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO1",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": null,
+   "concept_ids": [],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Length",
+    "blueprint_topics": [
+     "Regions of the large intestine"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": []
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a02",
+   "display_number": 2,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A02",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "Which are the anatomical divisions of the large intestine?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Caecum and appendix, colon, rectum and anal canal"
+     },
+     {
+      "label": "B",
+      "text": "Duodenum, jejunum and ileum with their mesentery"
+     },
+     {
+      "label": "C",
+      "text": "Cardia, fundus, body and pylorus of the whole stomach"
+     },
+     {
+      "label": "D",
+      "text": "Colon, appendix and ileum only"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "A",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "Which are the anatomical divisions of the large intestine?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Caecum and appendix, colon, rectum and anal canal"
+     },
+     {
+      "label": "B",
+      "text": "Duodenum, jejunum and ileum with their mesentery"
+     },
+     {
+      "label": "C",
+      "text": "Cardia, fundus, body and pylorus of the whole stomach"
+     },
+     {
+      "label": "D",
+      "text": "Colon, appendix and ileum only"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "A"
+     ],
+     "text": "Caecum and appendix, colon, rectum and anal canal",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The large intestine is divided into the caecum and appendix, the colon (ascending, transverse, descending and sigmoid), the rectum and the anal canal. Other options: B is the small intestine; C is the stomach; D includes the ileum.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO1",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": null,
+   "concept_ids": [],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Regions",
+    "blueprint_topics": [
+     "Regions of the large intestine"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": []
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a03",
+   "display_number": 3,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A03",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "Which are the four parts of the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Ascending, transverse, descending and sigmoid"
+     },
+     {
+      "label": "B",
+      "text": "Caecum, appendix, rectum and anal canal"
+     },
+     {
+      "label": "C",
+      "text": "Ascending, descending, sigmoid and rectum"
+     },
+     {
+      "label": "D",
+      "text": "Transverse, sigmoid, rectum and the anal canal below"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "A",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "Which are the four parts of the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Ascending, transverse, descending and sigmoid"
+     },
+     {
+      "label": "B",
+      "text": "Caecum, appendix, rectum and anal canal"
+     },
+     {
+      "label": "C",
+      "text": "Ascending, descending, sigmoid and rectum"
+     },
+     {
+      "label": "D",
+      "text": "Transverse, sigmoid, rectum and the anal canal below"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "A"
+     ],
+     "text": "Ascending, transverse, descending and sigmoid",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The colon is ascending, transverse, descending and sigmoid. Other options: B are the other regions; C and D include the rectum or anal canal.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO1",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": null,
+   "concept_ids": [],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Colon parts",
+    "blueprint_topics": [
+     "Regions of the large intestine"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": []
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a04",
+   "display_number": 4,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A04",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "Which describes the mucosa of the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Villi and crypts"
+     },
+     {
+      "label": "B",
+      "text": "Crypts only, with no villi"
+     },
+     {
+      "label": "C",
+      "text": "Villi only, with no crypts at all"
+     },
+     {
+      "label": "D",
+      "text": "Gastric pits and glands"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "B",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "Which describes the mucosa of the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Villi and crypts"
+     },
+     {
+      "label": "B",
+      "text": "Crypts only, with no villi"
+     },
+     {
+      "label": "C",
+      "text": "Villi only, with no crypts at all"
+     },
+     {
+      "label": "D",
+      "text": "Gastric pits and glands"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "B"
+     ],
+     "text": "Crypts only, with no villi",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The colon mucosa shows only crypts and no villi. Other options: A is small intestine; C is wrong; D is stomach.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [
+     "F2 – 'Only little absorption': The doctor's note says the colon has no villi 'so only little absorption'. The bank uses this only to contrast the colon with the small intestine, not as a statement about water absorption."
+    ],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO1",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": null,
+   "concept_ids": [],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Colon mucosa",
+    "blueprint_topics": [
+     "Colon: mucosa and submucosa"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [
+     "F2"
+    ],
+    "past_exam_item_ids": []
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a05",
+   "display_number": 5,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A05",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "What lines the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Stratified squamous epithelium"
+     },
+     {
+      "label": "B",
+      "text": "Simple columnar mucus cells with no goblet cells at all"
+     },
+     {
+      "label": "C",
+      "text": "Simple columnar absorptive cells; many goblet cells"
+     },
+     {
+      "label": "D",
+      "text": "Pseudostratified ciliated columnar cells"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "C",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "What lines the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Stratified squamous epithelium"
+     },
+     {
+      "label": "B",
+      "text": "Simple columnar mucus cells with no goblet cells at all"
+     },
+     {
+      "label": "C",
+      "text": "Simple columnar absorptive cells; many goblet cells"
+     },
+     {
+      "label": "D",
+      "text": "Pseudostratified ciliated columnar cells"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "C"
+     ],
+     "text": "Simple columnar absorptive cells; many goblet cells",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The colon is lined by simple columnar absorptive epithelium with numerous goblet cells, more than in the small intestine. Other options: A is oesophagus; B is stomach; D is airway.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO1",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": null,
+   "concept_ids": [],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Colon epithelium",
+    "blueprint_topics": [
+     "Colon: mucosa and submucosa"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": []
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a06",
+   "display_number": 6,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A06",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "Which of the following cells is found in the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Paneth cells"
+     },
+     {
+      "label": "B",
+      "text": "Peptic cells"
+     },
+     {
+      "label": "C",
+      "text": "Goblet cells"
+     },
+     {
+      "label": "D",
+      "text": "Parietal cells"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "C",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "Which of the following cells is found in the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Paneth cells"
+     },
+     {
+      "label": "B",
+      "text": "Peptic cells"
+     },
+     {
+      "label": "C",
+      "text": "Goblet cells"
+     },
+     {
+      "label": "D",
+      "text": "Parietal cells"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "C"
+     ],
+     "text": "Goblet cells",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The colon has numerous goblet cells, and no Paneth cells. Other options: A are small intestine only; B and D are gastric.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO1",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p1",
+   "concept_ids": [
+    "hist_l5_p1"
+   ],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Goblet cells in colon",
+    "blueprint_topics": [
+     "Colon: mucosa and submucosa"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P1"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a07",
+   "display_number": 7,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A07",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "Which of the following cells is found in the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Oxyntic cell"
+     },
+     {
+      "label": "B",
+      "text": "Peptic cell"
+     },
+     {
+      "label": "C",
+      "text": "Goblet cell"
+     },
+     {
+      "label": "D",
+      "text": "Paneth cell"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "C",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "Which of the following cells is found in the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Oxyntic cell"
+     },
+     {
+      "label": "B",
+      "text": "Peptic cell"
+     },
+     {
+      "label": "C",
+      "text": "Goblet cell"
+     },
+     {
+      "label": "D",
+      "text": "Paneth cell"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "C"
+     ],
+     "text": "Goblet cell",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "Goblet cells are numerous in the colon. Other options: A and B are gastric; D is small intestine only.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO1",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p1",
+   "concept_ids": [
+    "hist_l5_p1"
+   ],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Goblet past 2",
+    "blueprint_topics": [
+     "Colon: mucosa and submucosa"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P1"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a08",
+   "display_number": 8,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A08",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "Which describes the lamina propria of the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Loose connective tissue with numerous crypts"
+     },
+     {
+      "label": "B",
+      "text": "Dense irregular tissue with Brunner's glands"
+     },
+     {
+      "label": "C",
+      "text": "Smooth muscle with Auerbach's plexus"
+     },
+     {
+      "label": "D",
+      "text": "Adipose tissue forming fat pouches"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "A",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "Which describes the lamina propria of the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Loose connective tissue with numerous crypts"
+     },
+     {
+      "label": "B",
+      "text": "Dense irregular tissue with Brunner's glands"
+     },
+     {
+      "label": "C",
+      "text": "Smooth muscle with Auerbach's plexus"
+     },
+     {
+      "label": "D",
+      "text": "Adipose tissue forming fat pouches"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "A"
+     ],
+     "text": "Loose connective tissue with numerous crypts",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The lamina propria is loose connective tissue containing numerous crypts, with lymphoid cells and frequent solitary lymphoid nodules. Other options: B is duodenal submucosa; C is muscularis externa; D is serosa.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO1",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": null,
+   "concept_ids": [],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Colon lamina propria",
+    "blueprint_topics": [
+     "Colon: mucosa and submucosa"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": []
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a09",
+   "display_number": 9,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 3,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A09",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "How are lymphoid nodules arranged in the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Aggregated nodules all around"
+     },
+     {
+      "label": "B",
+      "text": "No lymphoid tissue at all"
+     },
+     {
+      "label": "C",
+      "text": "Peyer's patches opposite the mesentery"
+     },
+     {
+      "label": "D",
+      "text": "Solitary nodules are frequent"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "D",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "How are lymphoid nodules arranged in the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Aggregated nodules all around"
+     },
+     {
+      "label": "B",
+      "text": "No lymphoid tissue at all"
+     },
+     {
+      "label": "C",
+      "text": "Peyer's patches opposite the mesentery"
+     },
+     {
+      "label": "D",
+      "text": "Solitary nodules are frequent"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "D"
+     ],
+     "text": "Solitary nodules are frequent",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "In the colon, lymphoid cells and solitary lymphoid nodules are frequent (GALT); in the appendix the nodules are aggregated all around. Other options: A is appendix; B is wrong; C is ileum.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2",
+     "N3"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO1",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": null,
+   "concept_ids": [],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Solitary nodules",
+    "blueprint_topics": [
+     "Colon: mucosa and submucosa"
+    ],
+    "notes_pages": "pp. 2–3",
+    "flag_ids": [],
+    "past_exam_item_ids": []
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a10",
+   "display_number": 10,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 3,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A10",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "Which describes the muscularis mucosae of the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Not continuous"
+     },
+     {
+      "label": "B",
+      "text": "A single longitudinal layer"
+     },
+     {
+      "label": "C",
+      "text": "Two layers of smooth muscle"
+     },
+     {
+      "label": "D",
+      "text": "Absent"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "C",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "Which describes the muscularis mucosae of the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Not continuous"
+     },
+     {
+      "label": "B",
+      "text": "A single longitudinal layer"
+     },
+     {
+      "label": "C",
+      "text": "Two layers of smooth muscle"
+     },
+     {
+      "label": "D",
+      "text": "Absent"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "C"
+     ],
+     "text": "Two layers of smooth muscle",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The muscularis mucosae of the colon has two layers of smooth muscle; in the appendix it is not continuous. Other options: A is appendix; B is oesophagus; D is wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2",
+     "N3"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO1",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": null,
+   "concept_ids": [],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Colon muscularis mucosae",
+    "blueprint_topics": [
+     "Colon: mucosa and submucosa"
+    ],
+    "notes_pages": "pp. 2–3",
+    "flag_ids": [],
+    "past_exam_item_ids": []
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a11",
+   "display_number": 11,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A11",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "What is found in the submucosa of the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Brunner's glands and Meissner's plexus"
+     },
+     {
+      "label": "B",
+      "text": "Auerbach's plexus and teniae coli"
+     },
+     {
+      "label": "C",
+      "text": "Meissner's plexus; no glands"
+     },
+     {
+      "label": "D",
+      "text": "Crypts with Paneth cells"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "C",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "What is found in the submucosa of the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Brunner's glands and Meissner's plexus"
+     },
+     {
+      "label": "B",
+      "text": "Auerbach's plexus and teniae coli"
+     },
+     {
+      "label": "C",
+      "text": "Meissner's plexus; no glands"
+     },
+     {
+      "label": "D",
+      "text": "Crypts with Paneth cells"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "C"
+     ],
+     "text": "Meissner's plexus; no glands",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The colon submucosa has no glands; it contains Meissner's plexus, and lymphoid nodules may extend into it. Other options: A is duodenum; B is muscularis externa; D is wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO1",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": null,
+   "concept_ids": [],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Colon submucosa",
+    "blueprint_topics": [
+     "Colon: mucosa and submucosa"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": []
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a12",
+   "display_number": 12,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A12",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "How is the muscularis externa of the colon arranged?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Inner and outer layers that are both fully continuous"
+     },
+     {
+      "label": "B",
+      "text": "Inner oblique, middle circular, outer longitudinal"
+     },
+     {
+      "label": "C",
+      "text": "Outer circular layer in three bands"
+     },
+     {
+      "label": "D",
+      "text": "Inner circular; outer longitudinal in three bands"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "D",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "How is the muscularis externa of the colon arranged?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Inner and outer layers that are both fully continuous"
+     },
+     {
+      "label": "B",
+      "text": "Inner oblique, middle circular, outer longitudinal"
+     },
+     {
+      "label": "C",
+      "text": "Outer circular layer in three bands"
+     },
+     {
+      "label": "D",
+      "text": "Inner circular; outer longitudinal in three bands"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "D"
+     ],
+     "text": "Inner circular; outer longitudinal in three bands",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The colon has inner circular and outer longitudinal smooth muscle; the longitudinal layer is not continuous but forms three ribbons or bands, the teniae coli. Auerbach's plexus lies between. Other options: A ignores the teniae; B is stomach; C is wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO2",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": null,
+   "concept_ids": [],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Colon muscularis externa",
+    "blueprint_topics": [
+     "Colon: muscularis externa and serosa"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": []
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a13",
+   "display_number": 13,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A13",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "What are the teniae coli?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Fat-filled pouches hanging from the serosa"
+     },
+     {
+      "label": "B",
+      "text": "Three bands of the outer longitudinal muscle"
+     },
+     {
+      "label": "C",
+      "text": "Permanent folds of the mucosa and submucosa"
+     },
+     {
+      "label": "D",
+      "text": "Aggregated lymphoid nodules all around the wall"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "B",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "What are the teniae coli?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Fat-filled pouches hanging from the serosa"
+     },
+     {
+      "label": "B",
+      "text": "Three bands of the outer longitudinal muscle"
+     },
+     {
+      "label": "C",
+      "text": "Permanent folds of the mucosa and submucosa"
+     },
+     {
+      "label": "D",
+      "text": "Aggregated lymphoid nodules all around the wall"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "B"
+     ],
+     "text": "Three bands of the outer longitudinal muscle",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The teniae coli are three longitudinal ribbons or bands formed by the interrupted outer longitudinal muscle. Other options: A are appendices epiploicae; C are plicae; D is appendix.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO2",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": null,
+   "concept_ids": [],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Teniae coli",
+    "blueprint_topics": [
+     "Colon: muscularis externa and serosa"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": []
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a14",
+   "display_number": 14,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A14",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "Which nerve plexus lies in the muscularis externa of the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Meissner's plexus"
+     },
+     {
+      "label": "B",
+      "text": "Auerbach's plexus"
+     },
+     {
+      "label": "C",
+      "text": "No plexus"
+     },
+     {
+      "label": "D",
+      "text": "Both plexuses"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "B",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "Which nerve plexus lies in the muscularis externa of the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Meissner's plexus"
+     },
+     {
+      "label": "B",
+      "text": "Auerbach's plexus"
+     },
+     {
+      "label": "C",
+      "text": "No plexus"
+     },
+     {
+      "label": "D",
+      "text": "Both plexuses"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "B"
+     ],
+     "text": "Auerbach's plexus",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "Auerbach's plexus lies in the muscularis externa; Meissner's lies in the submucosa. Other options: A is submucosa; C and D are wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO2",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": null,
+   "concept_ids": [],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Colon plexus",
+    "blueprint_topics": [
+     "Colon: muscularis externa and serosa"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": []
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a15",
+   "display_number": 15,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A15",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "What covers the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Adventitia: dense tissue without mesothelium"
+     },
+     {
+      "label": "B",
+      "text": "Serosa: loose tissue covered by mesothelium"
+     },
+     {
+      "label": "C",
+      "text": "Stratified squamous epithelium"
+     },
+     {
+      "label": "D",
+      "text": "Skeletal muscle in a thin sheet"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "B",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "What covers the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Adventitia: dense tissue without mesothelium"
+     },
+     {
+      "label": "B",
+      "text": "Serosa: loose tissue covered by mesothelium"
+     },
+     {
+      "label": "C",
+      "text": "Stratified squamous epithelium"
+     },
+     {
+      "label": "D",
+      "text": "Skeletal muscle in a thin sheet"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "B"
+     ],
+     "text": "Serosa: loose tissue covered by mesothelium",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The colon is covered by a serosa: loose connective tissue covered by mesothelium. Other options: A, C and D are wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [
+     "F1 – Serosa of the colon: The notes give the colon a serosa of loose C.T. with mesothelium. Anatomy items treat parts of the large intestine (such as the lower third of the rectum) as not covered by peritoneum. The bank keys a serosa only for the colon as the notes describe it."
+    ],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO2",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": null,
+   "concept_ids": [],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Colon serosa",
+    "blueprint_topics": [
+     "Colon: muscularis externa and serosa"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [
+     "F1"
+    ],
+    "past_exam_item_ids": []
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a16",
+   "display_number": 16,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 4,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A16",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "Where are appendices epiploicae located in the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Mucosa"
+     },
+     {
+      "label": "B",
+      "text": "Submucosa"
+     },
+     {
+      "label": "C",
+      "text": "Muscularis externa"
+     },
+     {
+      "label": "D",
+      "text": "Serosa"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "D",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "Where are appendices epiploicae located in the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Mucosa"
+     },
+     {
+      "label": "B",
+      "text": "Submucosa"
+     },
+     {
+      "label": "C",
+      "text": "Muscularis externa"
+     },
+     {
+      "label": "D",
+      "text": "Serosa"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "D"
+     ],
+     "text": "Serosa",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "Appendices epiploicae are fat-filled pouches (pendulous masses) of the serosa. Other options: A, B and C are wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2",
+     "N4"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO2",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p5",
+   "concept_ids": [
+    "hist_l5_p5"
+   ],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Appendices epiploicae",
+    "blueprint_topics": [
+     "Colon: muscularis externa and serosa"
+    ],
+    "notes_pages": "pp. 2, 4",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P5"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a17",
+   "display_number": 17,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A17",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "What are appendices epiploicae?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Fat-filled pouches that store fat"
+     },
+     {
+      "label": "B",
+      "text": "Lymphoid nodules hanging from the wall"
+     },
+     {
+      "label": "C",
+      "text": "Bands of longitudinal smooth muscle"
+     },
+     {
+      "label": "D",
+      "text": "Mucous glands in the submucosa"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "A",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "What are appendices epiploicae?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Fat-filled pouches that store fat"
+     },
+     {
+      "label": "B",
+      "text": "Lymphoid nodules hanging from the wall"
+     },
+     {
+      "label": "C",
+      "text": "Bands of longitudinal smooth muscle"
+     },
+     {
+      "label": "D",
+      "text": "Mucous glands in the submucosa"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "A"
+     ],
+     "text": "Fat-filled pouches that store fat",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "Appendices epiploicae are fat-filled pouches (pendulous masses) of the serosa; the doctor called them a fat storage place. Other options: B, C and D are wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO2",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": null,
+   "concept_ids": [],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Epiploicae content",
+    "blueprint_topics": [
+     "Colon: muscularis externa and serosa"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": []
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a18",
+   "display_number": 18,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 4,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A18",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "When comparing the small and large intestines, which cell is absent in the large intestine?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Stem cells"
+     },
+     {
+      "label": "B",
+      "text": "Goblet cells"
+     },
+     {
+      "label": "C",
+      "text": "Paneth cells"
+     },
+     {
+      "label": "D",
+      "text": "M-cells"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "C",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "When comparing the small and large intestines, which cell is absent in the large intestine?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Stem cells"
+     },
+     {
+      "label": "B",
+      "text": "Goblet cells"
+     },
+     {
+      "label": "C",
+      "text": "Paneth cells"
+     },
+     {
+      "label": "D",
+      "text": "M-cells"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "C"
+     ],
+     "text": "Paneth cells",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The crypt cells of the large intestine are the same as in the small intestine but with no Paneth cells. Other options: A, B and D are present.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2",
+     "N4"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO3",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p2",
+   "concept_ids": [
+    "hist_l5_p2"
+   ],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Paneth absent",
+    "blueprint_topics": [
+     "Crypt cells; small intestine compared"
+    ],
+    "notes_pages": "pp. 2, 4",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P2"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a19",
+   "display_number": 19,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A19",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "Which cells line the crypts of the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Absorptive, goblet, Paneth, stem and M cells"
+     },
+     {
+      "label": "B",
+      "text": "Absorptive, goblet, EE, stem and M cells"
+     },
+     {
+      "label": "C",
+      "text": "Parietal, chief, mucous neck and stem cells of glands"
+     },
+     {
+      "label": "D",
+      "text": "Serous, mucous and myoepithelial cells"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "B",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "Which cells line the crypts of the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Absorptive, goblet, Paneth, stem and M cells"
+     },
+     {
+      "label": "B",
+      "text": "Absorptive, goblet, EE, stem and M cells"
+     },
+     {
+      "label": "C",
+      "text": "Parietal, chief, mucous neck and stem cells of glands"
+     },
+     {
+      "label": "D",
+      "text": "Serous, mucous and myoepithelial cells"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "B"
+     ],
+     "text": "Absorptive, goblet, EE, stem and M cells",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The colon crypts have surface columnar absorptive cells, goblet cells, enteroendocrine cells, stem cells and M cells, and no Paneth cells. Other options: A includes Paneth cells; C are gastric; D are salivary.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO3",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p2",
+   "concept_ids": [
+    "hist_l5_p2"
+   ],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Colon crypt cells",
+    "blueprint_topics": [
+     "Crypt cells; small intestine compared"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P2"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a20",
+   "display_number": 20,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 3,
+    "pdf_end_page": 4,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A20",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "Which one of these structures contains numerous aggregations of lymphatic nodules?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Stomach"
+     },
+     {
+      "label": "B",
+      "text": "Oesophagus"
+     },
+     {
+      "label": "C",
+      "text": "Pancreas"
+     },
+     {
+      "label": "D",
+      "text": "Appendix"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "D",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "Which one of these structures contains numerous aggregations of lymphatic nodules?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Stomach"
+     },
+     {
+      "label": "B",
+      "text": "Oesophagus"
+     },
+     {
+      "label": "C",
+      "text": "Pancreas"
+     },
+     {
+      "label": "D",
+      "text": "Appendix"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "D"
+     ],
+     "text": "Appendix",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The appendix has more lymphoid nodules than the colon: aggregated nodules all around, in the lamina propria and extending into the submucosa. Other options: A, B and C have no such aggregates.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N3",
+     "N4"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO4",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p3",
+   "concept_ids": [
+    "hist_l5_p3"
+   ],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Lymphatic aggregation",
+    "blueprint_topics": [
+     "Vermiform appendix"
+    ],
+    "notes_pages": "pp. 3, 4",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P3"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a21",
+   "display_number": 21,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 3,
+    "pdf_end_page": 4,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A21",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "Which of the following is found in the wall of the appendix?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Enteroendocrine cells"
+     },
+     {
+      "label": "B",
+      "text": "Ciliated columnar cells"
+     },
+     {
+      "label": "C",
+      "text": "Intestinal villi"
+     },
+     {
+      "label": "D",
+      "text": "Paneth cells"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "A",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "Which of the following is found in the wall of the appendix?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Enteroendocrine cells"
+     },
+     {
+      "label": "B",
+      "text": "Ciliated columnar cells"
+     },
+     {
+      "label": "C",
+      "text": "Intestinal villi"
+     },
+     {
+      "label": "D",
+      "text": "Paneth cells"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "A"
+     ],
+     "text": "Enteroendocrine cells",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The appendix crypts contain more (numerous) enteroendocrine cells; it has no villi and no Paneth cells. Other options: B are airway cells; C are small intestine; D are absent.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N3",
+     "N4"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO4",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p4",
+   "concept_ids": [
+    "hist_l5_p4"
+   ],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Appendix wall",
+    "blueprint_topics": [
+     "Vermiform appendix"
+    ],
+    "notes_pages": "pp. 3, 4",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P4"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a22",
+   "display_number": 22,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 3,
+    "pdf_end_page": 3,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A22",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "Which of the following cells is found in the wall of the vermiform appendix?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Enteroendocrine cells"
+     },
+     {
+      "label": "B",
+      "text": "Continuous layer of muscularis mucosae"
+     },
+     {
+      "label": "C",
+      "text": "Discontinuous muscularis externa"
+     },
+     {
+      "label": "D",
+      "text": "Paneth cells"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "A",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "Which of the following cells is found in the wall of the vermiform appendix?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Enteroendocrine cells"
+     },
+     {
+      "label": "B",
+      "text": "Continuous layer of muscularis mucosae"
+     },
+     {
+      "label": "C",
+      "text": "Discontinuous muscularis externa"
+     },
+     {
+      "label": "D",
+      "text": "Paneth cells"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "A"
+     ],
+     "text": "Enteroendocrine cells",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The appendix has numerous enteroendocrine cells in its crypts; its muscularis mucosae is not continuous and it has no Paneth cells. Other options: B: it is not continuous; C is wrong; D are absent.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N3"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO4",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p4",
+   "concept_ids": [
+    "hist_l5_p4"
+   ],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Appendix wall 443",
+    "blueprint_topics": [
+     "Vermiform appendix"
+    ],
+    "notes_pages": "p. 3",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P4"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a23",
+   "display_number": 23,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 3,
+    "pdf_end_page": 3,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A23",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "How does the appendix differ from the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Larger diameter and deeper crypts"
+     },
+     {
+      "label": "B",
+      "text": "Smaller diameter and shallower crypts"
+     },
+     {
+      "label": "C",
+      "text": "Villi and Paneth cells"
+     },
+     {
+      "label": "D",
+      "text": "More goblet cells and teniae coli"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "B",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "How does the appendix differ from the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Larger diameter and deeper crypts"
+     },
+     {
+      "label": "B",
+      "text": "Smaller diameter and shallower crypts"
+     },
+     {
+      "label": "C",
+      "text": "Villi and Paneth cells"
+     },
+     {
+      "label": "D",
+      "text": "More goblet cells and teniae coli"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "B"
+     ],
+     "text": "Smaller diameter and shallower crypts",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "Compared with the colon, the appendix has a much smaller diameter, shallower crypts, more lymphoid nodules, fewer goblet cells and more enteroendocrine cells. Other options: A reverses them; C and D are wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N3"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO4",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": null,
+   "concept_ids": [],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Appendix versus colon",
+    "blueprint_topics": [
+     "Vermiform appendix"
+    ],
+    "notes_pages": "p. 3",
+    "flag_ids": [],
+    "past_exam_item_ids": []
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a24",
+   "display_number": 24,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 3,
+    "pdf_end_page": 3,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A24",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "Compared with the colon, the appendix has:",
+    "options": [
+     {
+      "label": "A",
+      "text": "More goblet cells and fewer enteroendocrine cells"
+     },
+     {
+      "label": "B",
+      "text": "No goblet cells and no enteroendocrine cells"
+     },
+     {
+      "label": "C",
+      "text": "Goblet cells only, with none of the other crypt cells"
+     },
+     {
+      "label": "D",
+      "text": "Fewer goblet cells and more enteroendocrine cells"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "D",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "Compared with the colon, the appendix has:",
+    "options": [
+     {
+      "label": "A",
+      "text": "More goblet cells and fewer enteroendocrine cells"
+     },
+     {
+      "label": "B",
+      "text": "No goblet cells and no enteroendocrine cells"
+     },
+     {
+      "label": "C",
+      "text": "Goblet cells only, with none of the other crypt cells"
+     },
+     {
+      "label": "D",
+      "text": "Fewer goblet cells and more enteroendocrine cells"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "D"
+     ],
+     "text": "Fewer goblet cells and more enteroendocrine cells",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The appendix has fewer goblet cells and more enteroendocrine (DNES) cells in its crypts. Other options: A reverses them; B and C are wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N3"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO4",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": null,
+   "concept_ids": [],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Appendix goblet cells",
+    "blueprint_topics": [
+     "Vermiform appendix"
+    ],
+    "notes_pages": "p. 3",
+    "flag_ids": [],
+    "past_exam_item_ids": []
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a25",
+   "display_number": 25,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 3,
+    "pdf_end_page": 3,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A25",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "Where are the lymphoid nodules of the appendix?",
+    "options": [
+     {
+      "label": "A",
+      "text": "On one side, opposite the mesentery"
+     },
+     {
+      "label": "B",
+      "text": "Only within the serosa, beneath the mesothelium"
+     },
+     {
+      "label": "C",
+      "text": "Only in the muscularis externa"
+     },
+     {
+      "label": "D",
+      "text": "All around, lamina propria into submucosa"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "D",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "Where are the lymphoid nodules of the appendix?",
+    "options": [
+     {
+      "label": "A",
+      "text": "On one side, opposite the mesentery"
+     },
+     {
+      "label": "B",
+      "text": "Only within the serosa, beneath the mesothelium"
+     },
+     {
+      "label": "C",
+      "text": "Only in the muscularis externa"
+     },
+     {
+      "label": "D",
+      "text": "All around, lamina propria into submucosa"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "D"
+     ],
+     "text": "All around, lamina propria into submucosa",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The appendix has aggregated lymphoid nodules all around, in the lamina propria and extending into the submucosa. Other options: A is ileum (Peyer's patches); B and C are wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N3"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO4",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p3",
+   "concept_ids": [
+    "hist_l5_p3"
+   ],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Appendix nodules",
+    "blueprint_topics": [
+     "Vermiform appendix"
+    ],
+    "notes_pages": "p. 3",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P3"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a26",
+   "display_number": 26,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 3,
+    "pdf_end_page": 3,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A26",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "Which describes the muscle of the appendix?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Muscularis mucosae two layers; three teniae coli"
+     },
+     {
+      "label": "B",
+      "text": "No muscularis mucosae at all; three teniae coli present"
+     },
+     {
+      "label": "C",
+      "text": "Muscularis mucosae not continuous; no teniae coli"
+     },
+     {
+      "label": "D",
+      "text": "Skeletal muscularis externa; no teniae"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "C",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "Which describes the muscle of the appendix?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Muscularis mucosae two layers; three teniae coli"
+     },
+     {
+      "label": "B",
+      "text": "No muscularis mucosae at all; three teniae coli present"
+     },
+     {
+      "label": "C",
+      "text": "Muscularis mucosae not continuous; no teniae coli"
+     },
+     {
+      "label": "D",
+      "text": "Skeletal muscularis externa; no teniae"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "C"
+     ],
+     "text": "Muscularis mucosae not continuous; no teniae coli",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "In the appendix the muscularis mucosae is not continuous and the muscularis externa has no teniae coli. Other options: A is colon; B and D are wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N3"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO4",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": null,
+   "concept_ids": [],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Appendix muscle",
+    "blueprint_topics": [
+     "Vermiform appendix"
+    ],
+    "notes_pages": "p. 3",
+    "flag_ids": [],
+    "past_exam_item_ids": []
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a27",
+   "display_number": 27,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 3,
+    "pdf_end_page": 3,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A27",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "What covers the appendix?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Adventitia"
+     },
+     {
+      "label": "B",
+      "text": "Stratified epithelium"
+     },
+     {
+      "label": "C",
+      "text": "Fat pouches only"
+     },
+     {
+      "label": "D",
+      "text": "Serosa"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "D",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "What covers the appendix?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Adventitia"
+     },
+     {
+      "label": "B",
+      "text": "Stratified epithelium"
+     },
+     {
+      "label": "C",
+      "text": "Fat pouches only"
+     },
+     {
+      "label": "D",
+      "text": "Serosa"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "D"
+     ],
+     "text": "Serosa",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The appendix is invested by a serosa. Other options: A, B and C are wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N3"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO4",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": null,
+   "concept_ids": [],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Appendix covering",
+    "blueprint_topics": [
+     "Vermiform appendix"
+    ],
+    "notes_pages": "p. 3",
+    "flag_ids": [],
+    "past_exam_item_ids": []
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_a28",
+   "display_number": 28,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 3,
+    "pdf_end_page": 3,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "A28",
+    "section_as_printed": "Essential mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "Which cell is NOT found lining the crypts of the appendix?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Paneth cells"
+     },
+     {
+      "label": "B",
+      "text": "Stem cells"
+     },
+     {
+      "label": "C",
+      "text": "M cells"
+     },
+     {
+      "label": "D",
+      "text": "Goblet cells"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "A",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "Which cell is NOT found lining the crypts of the appendix?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Paneth cells"
+     },
+     {
+      "label": "B",
+      "text": "Stem cells"
+     },
+     {
+      "label": "C",
+      "text": "M cells"
+     },
+     {
+      "label": "D",
+      "text": "Goblet cells"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "A"
+     ],
+     "text": "Paneth cells",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The appendix crypts have the same cells as the colon: absorptive, goblet, enteroendocrine (numerous), stem and M cells, with no Paneth cells. Other options: B, C and D are present.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N3"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO4",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p2",
+   "concept_ids": [
+    "hist_l5_p2"
+   ],
+   "bank": {
+    "section": "A",
+    "section_title": "Essential mastery",
+    "difficulty": 1,
+    "topic": "Appendix crypt cells",
+    "blueprint_topics": [
+     "Vermiform appendix"
+    ],
+    "notes_pages": "p. 3",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P2"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_b01",
+   "display_number": 29,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "B01",
+    "section_as_printed": "Conceptual mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "Why does the colon lack Paneth cells, according to the doctor?",
+    "options": [
+     {
+      "label": "A",
+      "text": "The colon has no crypts to hold them"
+     },
+     {
+      "label": "B",
+      "text": "Goblet cells secrete lysozyme instead"
+     },
+     {
+      "label": "C",
+      "text": "Bacteria are needed in the colon"
+     },
+     {
+      "label": "D",
+      "text": "The colon has no stem cells"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "C",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "Why does the colon lack Paneth cells, according to the doctor?",
+    "options": [
+     {
+      "label": "A",
+      "text": "The colon has no crypts to hold them"
+     },
+     {
+      "label": "B",
+      "text": "Goblet cells secrete lysozyme instead"
+     },
+     {
+      "label": "C",
+      "text": "Bacteria are needed in the colon"
+     },
+     {
+      "label": "D",
+      "text": "The colon has no stem cells"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "C"
+     ],
+     "text": "Bacteria are needed in the colon",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The colon has no Paneth cells; the doctor's note says 'we need bacteria here'. Paneth cells secrete antibacterial lysozyme in the small intestine. Other options: A, B and D are wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO3",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p2",
+   "concept_ids": [
+    "hist_l5_p2"
+   ],
+   "bank": {
+    "section": "B",
+    "section_title": "Conceptual mastery",
+    "difficulty": 2,
+    "topic": "Why no Paneth",
+    "blueprint_topics": [
+     "Crypt cells; small intestine compared"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P2"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_b02",
+   "display_number": 30,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "B02",
+    "section_as_printed": "Conceptual mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "The colon has more goblet cells than the small intestine and no villi. What does this suggest?",
+    "options": [
+     {
+      "label": "A",
+      "text": "It is built mainly for absorbing most of the digested food we eat"
+     },
+     {
+      "label": "B",
+      "text": "Built more for mucus secretion than for nutrient absorption"
+     },
+     {
+      "label": "C",
+      "text": "It secretes enzymes from its goblet cells"
+     },
+     {
+      "label": "D",
+      "text": "It moves its contents along by means of its villi"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "B",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "The colon has more goblet cells than the small intestine and no villi. What does this suggest?",
+    "options": [
+     {
+      "label": "A",
+      "text": "It is built mainly for absorbing most of the digested food we eat"
+     },
+     {
+      "label": "B",
+      "text": "Built more for mucus secretion than for nutrient absorption"
+     },
+     {
+      "label": "C",
+      "text": "It secretes enzymes from its goblet cells"
+     },
+     {
+      "label": "D",
+      "text": "It moves its contents along by means of its villi"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "B"
+     ],
+     "text": "Built more for mucus secretion than for nutrient absorption",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The colon has numerous goblet cells and no villi; the doctor's note says there is 'only little absorption' compared with the small intestine. Other options: A, C and D are wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [
+     "F2 – 'Only little absorption': The doctor's note says the colon has no villi 'so only little absorption'. The bank uses this only to contrast the colon with the small intestine, not as a statement about water absorption."
+    ],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO1",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p1",
+   "concept_ids": [
+    "hist_l5_p1"
+   ],
+   "bank": {
+    "section": "B",
+    "section_title": "Conceptual mastery",
+    "difficulty": 2,
+    "topic": "Why more goblet cells",
+    "blueprint_topics": [
+     "Colon: mucosa and submucosa"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [
+     "F2"
+    ],
+    "past_exam_item_ids": [
+     "P1"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_b03",
+   "display_number": 31,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "B03",
+    "section_as_printed": "Conceptual mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "Why is the outer longitudinal muscle of the colon described as 'interrupted'?",
+    "options": [
+     {
+      "label": "A",
+      "text": "It is replaced by fat-filled pouches of the serosa"
+     },
+     {
+      "label": "B",
+      "text": "It is missing in the sigmoid colon only"
+     },
+     {
+      "label": "C",
+      "text": "It forms three bands, the teniae coli"
+     },
+     {
+      "label": "D",
+      "text": "It is cut through by the solitary lymphoid nodules"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "C",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "Why is the outer longitudinal muscle of the colon described as 'interrupted'?",
+    "options": [
+     {
+      "label": "A",
+      "text": "It is replaced by fat-filled pouches of the serosa"
+     },
+     {
+      "label": "B",
+      "text": "It is missing in the sigmoid colon only"
+     },
+     {
+      "label": "C",
+      "text": "It forms three bands, the teniae coli"
+     },
+     {
+      "label": "D",
+      "text": "It is cut through by the solitary lymphoid nodules"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "C"
+     ],
+     "text": "It forms three bands, the teniae coli",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The outer longitudinal layer is not continuous but forms three longitudinal ribbons or bands, the teniae coli. Other options: A, B and D are wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO2",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": null,
+   "concept_ids": [],
+   "bank": {
+    "section": "B",
+    "section_title": "Conceptual mastery",
+    "difficulty": 2,
+    "topic": "Teniae shape",
+    "blueprint_topics": [
+     "Colon: muscularis externa and serosa"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": []
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_b04",
+   "display_number": 32,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "B04",
+    "section_as_printed": "Conceptual mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "A surgeon sees small fat tags hanging from the surface of the colon. What are they and what do they do?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Teniae coli; they move the colon"
+     },
+     {
+      "label": "B",
+      "text": "Lymphoid nodules; they fight bacteria"
+     },
+     {
+      "label": "C",
+      "text": "Appendices epiploicae; they store fat"
+     },
+     {
+      "label": "D",
+      "text": "Mesentery; it carries vessels"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "C",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "A surgeon sees small fat tags hanging from the surface of the colon. What are they and what do they do?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Teniae coli; they move the colon"
+     },
+     {
+      "label": "B",
+      "text": "Lymphoid nodules; they fight bacteria"
+     },
+     {
+      "label": "C",
+      "text": "Appendices epiploicae; they store fat"
+     },
+     {
+      "label": "D",
+      "text": "Mesentery; it carries vessels"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "C"
+     ],
+     "text": "Appendices epiploicae; they store fat",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "Fat-filled pouches (pendulous masses) of the serosa are appendices epiploicae, a fat storage place. Other options: A are muscle bands; B lie in the mucosa; D is not described.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO2",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p5",
+   "concept_ids": [
+    "hist_l5_p5"
+   ],
+   "bank": {
+    "section": "B",
+    "section_title": "Conceptual mastery",
+    "difficulty": 2,
+    "topic": "Fat on the colon",
+    "blueprint_topics": [
+     "Colon: muscularis externa and serosa"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P5"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_b05",
+   "display_number": 33,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 3,
+    "pdf_end_page": 3,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "B05",
+    "section_as_printed": "Conceptual mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "What feature makes the appendix a lymphoid organ of the gut wall?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Solitary nodules only in the lamina propria"
+     },
+     {
+      "label": "B",
+      "text": "Aggregated nodules all around the wall"
+     },
+     {
+      "label": "C",
+      "text": "Peyer's patches lying opposite the mesentery"
+     },
+     {
+      "label": "D",
+      "text": "Lymphocytes found only in its outer serosa"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "B",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "What feature makes the appendix a lymphoid organ of the gut wall?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Solitary nodules only in the lamina propria"
+     },
+     {
+      "label": "B",
+      "text": "Aggregated nodules all around the wall"
+     },
+     {
+      "label": "C",
+      "text": "Peyer's patches lying opposite the mesentery"
+     },
+     {
+      "label": "D",
+      "text": "Lymphocytes found only in its outer serosa"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "B"
+     ],
+     "text": "Aggregated nodules all around the wall",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The appendix has more lymphoid nodules than the colon: aggregated nodules all around, in the lamina propria and extending into the submucosa. Other options: A is colon; C is ileum; D is wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N3"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO4",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p3",
+   "concept_ids": [
+    "hist_l5_p3"
+   ],
+   "bank": {
+    "section": "B",
+    "section_title": "Conceptual mastery",
+    "difficulty": 2,
+    "topic": "Lymphoid appendix",
+    "blueprint_topics": [
+     "Vermiform appendix"
+    ],
+    "notes_pages": "p. 3",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P3"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_b06",
+   "display_number": 34,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 3,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "B06",
+    "section_as_printed": "Conceptual mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "How do the crypt cells of the appendix compare with those of the colon and the small intestine?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Same as the small intestine, including Paneth cells"
+     },
+     {
+      "label": "B",
+      "text": "As in the colon: small-intestine cells minus Paneth cells"
+     },
+     {
+      "label": "C",
+      "text": "Completely different from those of both the colon and ileum"
+     },
+     {
+      "label": "D",
+      "text": "The same as the cells of the gastric glands of the stomach"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "B",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "How do the crypt cells of the appendix compare with those of the colon and the small intestine?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Same as the small intestine, including Paneth cells"
+     },
+     {
+      "label": "B",
+      "text": "As in the colon: small-intestine cells minus Paneth cells"
+     },
+     {
+      "label": "C",
+      "text": "Completely different from those of both the colon and ileum"
+     },
+     {
+      "label": "D",
+      "text": "The same as the cells of the gastric glands of the stomach"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "B"
+     ],
+     "text": "As in the colon: small-intestine cells minus Paneth cells",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The appendix crypt cells are the same as in the colon (with numerous enteroendocrine cells), and those are the small intestine's crypt cells without Paneth cells. Other options: A, C and D are wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2",
+     "N3"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO3–4",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p2",
+   "concept_ids": [
+    "hist_l5_p2",
+    "hist_l5_p4"
+   ],
+   "bank": {
+    "section": "B",
+    "section_title": "Conceptual mastery",
+    "difficulty": 3,
+    "topic": "Same crypt cells",
+    "blueprint_topics": [
+     "Crypt cells; small intestine compared",
+     "Vermiform appendix"
+    ],
+    "notes_pages": "pp. 2–3",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P2",
+     "P4"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_b07",
+   "display_number": 35,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 3,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "B07",
+    "section_as_printed": "Conceptual mastery"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "How does the outer longitudinal muscle of the appendix differ from that of the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "The appendix has four teniae coli"
+     },
+     {
+      "label": "B",
+      "text": "The appendix has skeletal teniae"
+     },
+     {
+      "label": "C",
+      "text": "The appendix lacks circular muscle"
+     },
+     {
+      "label": "D",
+      "text": "The appendix has no teniae coli"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "D",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "How does the outer longitudinal muscle of the appendix differ from that of the colon?",
+    "options": [
+     {
+      "label": "A",
+      "text": "The appendix has four teniae coli"
+     },
+     {
+      "label": "B",
+      "text": "The appendix has skeletal teniae"
+     },
+     {
+      "label": "C",
+      "text": "The appendix lacks circular muscle"
+     },
+     {
+      "label": "D",
+      "text": "The appendix has no teniae coli"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "D"
+     ],
+     "text": "The appendix has no teniae coli",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The appendix muscularis externa has no teniae coli; in the colon the outer longitudinal muscle forms three teniae. Other options: A, B and C are wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2",
+     "N3"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO2, LO4",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": null,
+   "concept_ids": [],
+   "bank": {
+    "section": "B",
+    "section_title": "Conceptual mastery",
+    "difficulty": 3,
+    "topic": "No teniae in appendix",
+    "blueprint_topics": [
+     "Colon: muscularis externa and serosa",
+     "Vermiform appendix"
+    ],
+    "notes_pages": "pp. 2–3",
+    "flag_ids": [],
+    "past_exam_item_ids": []
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_c01",
+   "display_number": 36,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "C01",
+    "section_as_printed": "Application and integration"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "The drawing shows a wedge of the colon wall. Name structure 1 with its many pale cells, and nodule 2.",
+    "options": [
+     {
+      "label": "A",
+      "text": "1: crypt with goblet cells; 2: solitary nodule"
+     },
+     {
+      "label": "B",
+      "text": "1: villus with enterocytes; 2: Peyer's patch"
+     },
+     {
+      "label": "C",
+      "text": "1: gastric pit with mucous cells; 2: lymph node"
+     },
+     {
+      "label": "D",
+      "text": "1: crypt with Paneth cells; 2: aggregated nodules"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "A",
+    "stimulus_asset_ids": [
+     "hist_l5_fig_colon"
+    ],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "The drawing shows a wedge of the colon wall. Name structure 1 with its many pale cells, and nodule 2.",
+    "options": [
+     {
+      "label": "A",
+      "text": "1: crypt with goblet cells; 2: solitary nodule"
+     },
+     {
+      "label": "B",
+      "text": "1: villus with enterocytes; 2: Peyer's patch"
+     },
+     {
+      "label": "C",
+      "text": "1: gastric pit with mucous cells; 2: lymph node"
+     },
+     {
+      "label": "D",
+      "text": "1: crypt with Paneth cells; 2: aggregated nodules"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "A"
+     ],
+     "text": "1: crypt with goblet cells; 2: solitary nodule",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The colon has crypts and no villi; the pale cells are numerous goblet cells. The single nodule is a solitary lymphoid nodule, frequent in the colon. Other options: B, C and D are wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [
+     "hist_l5_fig_colon"
+    ],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO1, LO3",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p1",
+   "concept_ids": [
+    "hist_l5_p1"
+   ],
+   "bank": {
+    "section": "C",
+    "section_title": "Application and integration",
+    "difficulty": 3,
+    "topic": "Structures 1 and 2",
+    "blueprint_topics": [
+     "Colon: mucosa and submucosa",
+     "Crypt cells; small intestine compared"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P1"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_c02",
+   "display_number": 37,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "C02",
+    "section_as_printed": "Application and integration"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "Using the same drawing (C01): name layer 3, which has no glands, and the thick band 4 in the outer muscle.",
+    "options": [
+     {
+      "label": "A",
+      "text": "3: lamina propria; 4: inner circular muscle"
+     },
+     {
+      "label": "B",
+      "text": "3: submucosa with Brunner's glands; 4: inner oblique layer"
+     },
+     {
+      "label": "C",
+      "text": "3: submucosa; 4: tenia coli of outer longitudinal muscle"
+     },
+     {
+      "label": "D",
+      "text": "3: muscularis mucosae; 4: serosa"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "C",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "Using the same drawing (C01): name layer 3, which has no glands, and the thick band 4 in the outer muscle.",
+    "options": [
+     {
+      "label": "A",
+      "text": "3: lamina propria; 4: inner circular muscle"
+     },
+     {
+      "label": "B",
+      "text": "3: submucosa with Brunner's glands; 4: inner oblique layer"
+     },
+     {
+      "label": "C",
+      "text": "3: submucosa; 4: tenia coli of outer longitudinal muscle"
+     },
+     {
+      "label": "D",
+      "text": "3: muscularis mucosae; 4: serosa"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "C"
+     ],
+     "text": "3: submucosa; 4: tenia coli of outer longitudinal muscle",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "Layer 3 is the submucosa (no glands, Meissner's plexus). Band 4 is a tenia coli, one of three bands of the interrupted outer longitudinal muscle. Other options: A, B and D are wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO1–2",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": null,
+   "concept_ids": [],
+   "bank": {
+    "section": "C",
+    "section_title": "Application and integration",
+    "difficulty": 3,
+    "topic": "Layers 3 and 4",
+    "blueprint_topics": [
+     "Colon: mucosa and submucosa",
+     "Colon: muscularis externa and serosa"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": []
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_c03",
+   "display_number": 38,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "C03",
+    "section_as_printed": "Application and integration"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "Using the same drawing (C01): name pouch 5 and its layer.",
+    "options": [
+     {
+      "label": "A",
+      "text": "Appendix epiploica, a fat pouch of the serosa"
+     },
+     {
+      "label": "B",
+      "text": "A lymphoid nodule extending into the submucosa"
+     },
+     {
+      "label": "C",
+      "text": "Tenia coli of the muscularis externa"
+     },
+     {
+      "label": "D",
+      "text": "A mucous gland lying within the submucosa"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "A",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "Using the same drawing (C01): name pouch 5 and its layer.",
+    "options": [
+     {
+      "label": "A",
+      "text": "Appendix epiploica, a fat pouch of the serosa"
+     },
+     {
+      "label": "B",
+      "text": "A lymphoid nodule extending into the submucosa"
+     },
+     {
+      "label": "C",
+      "text": "Tenia coli of the muscularis externa"
+     },
+     {
+      "label": "D",
+      "text": "A mucous gland lying within the submucosa"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "A"
+     ],
+     "text": "Appendix epiploica, a fat pouch of the serosa",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "Pouch 5 is an appendix epiploica: a fat-filled pouch (pendulous mass) of the serosa. Other options: B, C and D are wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO2",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p5",
+   "concept_ids": [
+    "hist_l5_p5"
+   ],
+   "bank": {
+    "section": "C",
+    "section_title": "Application and integration",
+    "difficulty": 3,
+    "topic": "Pouch 5",
+    "blueprint_topics": [
+     "Colon: muscularis externa and serosa"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P5"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_c04",
+   "display_number": 39,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 3,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "C04",
+    "section_as_printed": "Application and integration"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "The drawing shows two cross-sections at the same scale. Which is the colon and which the appendix?",
+    "options": [
+     {
+      "label": "A",
+      "text": "X: appendix; Y: colon"
+     },
+     {
+      "label": "B",
+      "text": "X: ileum; Y: appendix"
+     },
+     {
+      "label": "C",
+      "text": "X: colon; Y: appendix"
+     },
+     {
+      "label": "D",
+      "text": "Both are the colon"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "C",
+    "stimulus_asset_ids": [
+     "hist_l5_fig_sections"
+    ],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "The drawing shows two cross-sections at the same scale. Which is the colon and which the appendix?",
+    "options": [
+     {
+      "label": "A",
+      "text": "X: appendix; Y: colon"
+     },
+     {
+      "label": "B",
+      "text": "X: ileum; Y: appendix"
+     },
+     {
+      "label": "C",
+      "text": "X: colon; Y: appendix"
+     },
+     {
+      "label": "D",
+      "text": "Both are the colon"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "C"
+     ],
+     "text": "X: colon; Y: appendix",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "X is large, with three teniae coli and fat pouches: colon. Y is much smaller, with lymphoid nodules all around and no teniae: appendix. Other options: A reverses them; B and D are wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [
+     "hist_l5_fig_sections"
+    ],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2",
+     "N3"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO4",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p3",
+   "concept_ids": [
+    "hist_l5_p3"
+   ],
+   "bank": {
+    "section": "C",
+    "section_title": "Application and integration",
+    "difficulty": 3,
+    "topic": "Sections X and Y",
+    "blueprint_topics": [
+     "Vermiform appendix"
+    ],
+    "notes_pages": "pp. 2–3",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P3"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_c05",
+   "display_number": 40,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 3,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "C05",
+    "section_as_printed": "Application and integration"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "Using the same drawing (C04): name the dark masses 1 around Y and the thickenings 2 in X.",
+    "options": [
+     {
+      "label": "A",
+      "text": "1: teniae coli; 2: lymphoid nodules"
+     },
+     {
+      "label": "B",
+      "text": "1: appendices epiploicae; 2: Peyer's patches of the ileum"
+     },
+     {
+      "label": "C",
+      "text": "1: Brunner's glands; 2: solitary nodules"
+     },
+     {
+      "label": "D",
+      "text": "1: aggregated lymphoid nodules; 2: teniae coli"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "D",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "Using the same drawing (C04): name the dark masses 1 around Y and the thickenings 2 in X.",
+    "options": [
+     {
+      "label": "A",
+      "text": "1: teniae coli; 2: lymphoid nodules"
+     },
+     {
+      "label": "B",
+      "text": "1: appendices epiploicae; 2: Peyer's patches of the ileum"
+     },
+     {
+      "label": "C",
+      "text": "1: Brunner's glands; 2: solitary nodules"
+     },
+     {
+      "label": "D",
+      "text": "1: aggregated lymphoid nodules; 2: teniae coli"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "D"
+     ],
+     "text": "1: aggregated lymphoid nodules; 2: teniae coli",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "Y's dark masses all around are aggregated lymphoid nodules in the lamina propria and submucosa. X's three thickenings are teniae coli. Other options: A reverses them; B and C are wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2",
+     "N3"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO2, LO4",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p3",
+   "concept_ids": [
+    "hist_l5_p3"
+   ],
+   "bank": {
+    "section": "C",
+    "section_title": "Application and integration",
+    "difficulty": 3,
+    "topic": "Features 1 and 2",
+    "blueprint_topics": [
+     "Colon: muscularis externa and serosa",
+     "Vermiform appendix"
+    ],
+    "notes_pages": "pp. 2–3",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P3"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_c06",
+   "display_number": 41,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 3,
+    "pdf_end_page": 3,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "C06",
+    "section_as_printed": "Application and integration"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "Using the same drawing (C04): which feature would the crypts of Y show compared with X?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Deeper crypts with granular Paneth cells at their base"
+     },
+     {
+      "label": "B",
+      "text": "Villi covered by enterocytes and goblet cells"
+     },
+     {
+      "label": "C",
+      "text": "More goblet cells and fewer enteroendocrine cells"
+     },
+     {
+      "label": "D",
+      "text": "Shallower crypts, fewer goblet cells, more EE cells"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "D",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "Using the same drawing (C04): which feature would the crypts of Y show compared with X?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Deeper crypts with granular Paneth cells at their base"
+     },
+     {
+      "label": "B",
+      "text": "Villi covered by enterocytes and goblet cells"
+     },
+     {
+      "label": "C",
+      "text": "More goblet cells and fewer enteroendocrine cells"
+     },
+     {
+      "label": "D",
+      "text": "Shallower crypts, fewer goblet cells, more EE cells"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "D"
+     ],
+     "text": "Shallower crypts, fewer goblet cells, more EE cells",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "The appendix has shallower crypts, fewer goblet cells and more enteroendocrine cells, with no Paneth cells. Other options: A, B and C are wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N3"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO3–4",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p4",
+   "concept_ids": [
+    "hist_l5_p4"
+   ],
+   "bank": {
+    "section": "C",
+    "section_title": "Application and integration",
+    "difficulty": 3,
+    "topic": "Y crypt cells",
+    "blueprint_topics": [
+     "Crypt cells; small intestine compared",
+     "Vermiform appendix"
+    ],
+    "notes_pages": "p. 3",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P4"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_c07",
+   "display_number": 42,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 3,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "C07",
+    "section_as_printed": "Application and integration"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "The table describes three sites of the intestine. Which is each?",
+    "options": [
+     {
+      "label": "A",
+      "text": "X: colon; Y: appendix; Z: small intestine"
+     },
+     {
+      "label": "B",
+      "text": "X: appendix; Y: colon; Z: small intestine"
+     },
+     {
+      "label": "C",
+      "text": "X: small intestine; Y: appendix; Z: colon"
+     },
+     {
+      "label": "D",
+      "text": "X: colon; Y: small intestine; Z: appendix"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "A",
+    "stimulus_asset_ids": [
+     "hist_l5_c07_table"
+    ],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "The table describes three sites of the intestine. Which is each?",
+    "options": [
+     {
+      "label": "A",
+      "text": "X: colon; Y: appendix; Z: small intestine"
+     },
+     {
+      "label": "B",
+      "text": "X: appendix; Y: colon; Z: small intestine"
+     },
+     {
+      "label": "C",
+      "text": "X: small intestine; Y: appendix; Z: colon"
+     },
+     {
+      "label": "D",
+      "text": "X: colon; Y: small intestine; Z: appendix"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "A"
+     ],
+     "text": "X: colon; Y: appendix; Z: small intestine",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "Crypts only, many goblet cells, solitary nodules and teniae: colon (X). Small, shallow crypts, nodules all around, no teniae: appendix (Y). Villi and Paneth cells: small intestine (Z). Other options: B, C and D mismatch at least one.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [
+     "hist_l5_c07_table"
+    ],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2",
+     "N3"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO1, LO4",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p1",
+   "concept_ids": [
+    "hist_l5_p1",
+    "hist_l5_p2",
+    "hist_l5_p3"
+   ],
+   "bank": {
+    "section": "C",
+    "section_title": "Application and integration",
+    "difficulty": 3,
+    "topic": "Three sites table",
+    "blueprint_topics": [
+     "Colon: mucosa and submucosa",
+     "Vermiform appendix"
+    ],
+    "notes_pages": "pp. 2–3",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P1",
+     "P2",
+     "P3"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_c08",
+   "display_number": 43,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 3,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "C08",
+    "section_as_printed": "Application and integration"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "The table describes the muscle of two sites. Which site is each?",
+    "options": [
+     {
+      "label": "A",
+      "text": "X: appendix; Y: colon"
+     },
+     {
+      "label": "B",
+      "text": "X: colon; Y: appendix"
+     },
+     {
+      "label": "C",
+      "text": "X: stomach; Y: colon"
+     },
+     {
+      "label": "D",
+      "text": "X: colon; Y: oesophagus"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "B",
+    "stimulus_asset_ids": [
+     "hist_l5_c08_table"
+    ],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "The table describes the muscle of two sites. Which site is each?",
+    "options": [
+     {
+      "label": "A",
+      "text": "X: appendix; Y: colon"
+     },
+     {
+      "label": "B",
+      "text": "X: colon; Y: appendix"
+     },
+     {
+      "label": "C",
+      "text": "X: stomach; Y: colon"
+     },
+     {
+      "label": "D",
+      "text": "X: colon; Y: oesophagus"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "B"
+     ],
+     "text": "X: colon; Y: appendix",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "A two-layer muscularis mucosae with longitudinal muscle in three bands is the colon (X). A discontinuous muscularis mucosae with no teniae is the appendix (Y). Other options: A reverses them; C and D are wrong.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [
+     "hist_l5_c08_table"
+    ],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2",
+     "N3"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO1, LO4",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": null,
+   "concept_ids": [],
+   "bank": {
+    "section": "C",
+    "section_title": "Application and integration",
+    "difficulty": 3,
+    "topic": "Muscle table",
+    "blueprint_topics": [
+     "Colon: muscularis externa and serosa",
+     "Vermiform appendix"
+    ],
+    "notes_pages": "pp. 2–3",
+    "flag_ids": [],
+    "past_exam_item_ids": []
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_c09",
+   "display_number": 44,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "C09",
+    "section_as_printed": "Application and integration"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "A colonoscopy biopsy shows a flat mucosa with straight crypts packed with goblet cells, no villi, no Paneth cells and a solitary lymphoid nodule. Where is it from?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Colon"
+     },
+     {
+      "label": "B",
+      "text": "Ileum"
+     },
+     {
+      "label": "C",
+      "text": "Duodenum"
+     },
+     {
+      "label": "D",
+      "text": "Stomach"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "A",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "A colonoscopy biopsy shows a flat mucosa with straight crypts packed with goblet cells, no villi, no Paneth cells and a solitary lymphoid nodule. Where is it from?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Colon"
+     },
+     {
+      "label": "B",
+      "text": "Ileum"
+     },
+     {
+      "label": "C",
+      "text": "Duodenum"
+     },
+     {
+      "label": "D",
+      "text": "Stomach"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "A"
+     ],
+     "text": "Colon",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "Crypts only, numerous goblet cells, no Paneth cells and solitary nodules are the colon. Other options: B and C have villi and Paneth cells; D has pits and gastric glands.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO1, LO3",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p1",
+   "concept_ids": [
+    "hist_l5_p1",
+    "hist_l5_p2"
+   ],
+   "bank": {
+    "section": "C",
+    "section_title": "Application and integration",
+    "difficulty": 3,
+    "topic": "Colonoscopy biopsy",
+    "blueprint_topics": [
+     "Colon: mucosa and submucosa",
+     "Crypt cells; small intestine compared"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P1",
+     "P2"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_c10",
+   "display_number": 45,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "mcq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 3,
+    "pdf_end_page": 3,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "C10",
+    "section_as_printed": "Application and integration"
+   },
+   "case_id": null,
+   "subpart_id": null,
+   "original": {
+    "case_context": null,
+    "stem": "An unlabelled small section has a star-shaped lumen, shallow crypts without villi, lymphoid nodules all around in the lamina propria and submucosa, and no teniae coli. What is it?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Sigmoid colon"
+     },
+     {
+      "label": "B",
+      "text": "Terminal ileum"
+     },
+     {
+      "label": "C",
+      "text": "Lower oesophagus"
+     },
+     {
+      "label": "D",
+      "text": "Vermiform appendix"
+     }
+    ],
+    "source_transcription": null,
+    "answer_as_printed": "D",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": null,
+    "stem": "An unlabelled small section has a star-shaped lumen, shallow crypts without villi, lymphoid nodules all around in the lamina propria and submucosa, and no teniae coli. What is it?",
+    "options": [
+     {
+      "label": "A",
+      "text": "Sigmoid colon"
+     },
+     {
+      "label": "B",
+      "text": "Terminal ileum"
+     },
+     {
+      "label": "C",
+      "text": "Lower oesophagus"
+     },
+     {
+      "label": "D",
+      "text": "Vermiform appendix"
+     }
+    ],
+    "answer": {
+     "option_labels": [
+      "D"
+     ],
+     "text": "Vermiform appendix",
+     "confidence": "verified"
+    },
+    "answer_components": [],
+    "rationale": "A small diameter, shallow crypts, aggregated nodules all around and no teniae coli mean the appendix. Other options: A has teniae and solitary nodules; B has villi; C has squamous epithelium.",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [],
+    "marks": null,
+    "rubric_status": null
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Key and option order match the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N3"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO4",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p3",
+   "concept_ids": [
+    "hist_l5_p3"
+   ],
+   "bank": {
+    "section": "C",
+    "section_title": "Application and integration",
+    "difficulty": 3,
+    "topic": "Star-shaped lumen",
+    "blueprint_topics": [
+     "Vermiform appendix"
+    ],
+    "notes_pages": "p. 3",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P3"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_d01_a",
+   "display_number": 46,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "saq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "D01a",
+    "section_as_printed": "Short-answer cases"
+   },
+   "case_id": "hist_l5_d01",
+   "subpart_id": "a",
+   "original": {
+    "case_context": "Exam question: describe the mucosa and submucosa of the colon.",
+    "stem": "Describe the mucosa.",
+    "options": [],
+    "source_transcription": null,
+    "answer_as_printed": "Only crypts, no villi. Simple columnar absorptive epithelium with numerous goblet cells (more than the small intestine). Lamina propria: loose connective tissue with numerous crypts, lymphoid cells and frequent solitary lymphoid nodules (GALT). Muscularis mucosae: two layers of smooth muscle.",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": "Exam question: describe the mucosa and submucosa of the colon.",
+    "stem": "Describe the mucosa.",
+    "options": [],
+    "answer": {
+     "text": "Only crypts, no villi. Simple columnar absorptive epithelium with numerous goblet cells (more than the small intestine). Lamina propria: loose connective tissue with numerous crypts, lymphoid cells and frequent solitary lymphoid nodules (GALT). Muscularis mucosae: two layers of smooth muscle.",
+     "option_labels": [],
+     "confidence": "verified"
+    },
+    "answer_components": [
+     "Only crypts, no villi.",
+     "Simple columnar absorptive epithelium with numerous goblet cells (more than the small intestine).",
+     "Lamina propria: loose connective tissue with numerous crypts, lymphoid cells and frequent solitary lymphoid nodules (GALT).",
+     "Muscularis mucosae: two layers of smooth muscle."
+    ],
+    "rationale": "Model answer written from the lecture notes (p. 2).",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [
+     "Only crypts, no villi.",
+     "Simple columnar absorptive epithelium with numerous goblet cells (more than the small intestine).",
+     "Lamina propria: loose connective tissue with numerous crypts, lymphoid cells and frequent solitary lymphoid nodules (GALT).",
+     "Muscularis mucosae: two layers of smooth muscle."
+    ],
+    "marks": null,
+    "rubric_status": "inferred_practice_checklist"
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Model answer matches the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO1",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p1",
+   "concept_ids": [
+    "hist_l5_p1"
+   ],
+   "bank": {
+    "section": "D",
+    "section_title": "Short-answer cases",
+    "difficulty": null,
+    "topic": "Mucosa and submucosa of the colon",
+    "blueprint_topics": [
+     "Colon: mucosa and submucosa"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P1"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_d01_b",
+   "display_number": 47,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "saq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "D01b",
+    "section_as_printed": "Short-answer cases"
+   },
+   "case_id": "hist_l5_d01",
+   "subpart_id": "b",
+   "original": {
+    "case_context": "Exam question: describe the mucosa and submucosa of the colon.",
+    "stem": "Describe the submucosa.",
+    "options": [],
+    "source_transcription": null,
+    "answer_as_printed": "No glands; Meissner's nerve plexus; lymphoid nodules may extend into it.",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": "Exam question: describe the mucosa and submucosa of the colon.",
+    "stem": "Describe the submucosa.",
+    "options": [],
+    "answer": {
+     "text": "No glands; Meissner's nerve plexus; lymphoid nodules may extend into it.",
+     "option_labels": [],
+     "confidence": "verified"
+    },
+    "answer_components": [
+     "No glands;",
+     "Meissner's nerve plexus; lymphoid nodules may extend into it."
+    ],
+    "rationale": "Model answer written from the lecture notes (p. 2).",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [
+     "No glands;",
+     "Meissner's nerve plexus; lymphoid nodules may extend into it."
+    ],
+    "marks": null,
+    "rubric_status": "inferred_practice_checklist"
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Model answer matches the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO1",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p1",
+   "concept_ids": [
+    "hist_l5_p1"
+   ],
+   "bank": {
+    "section": "D",
+    "section_title": "Short-answer cases",
+    "difficulty": null,
+    "topic": "Mucosa and submucosa of the colon",
+    "blueprint_topics": [
+     "Colon: mucosa and submucosa"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P1"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_d02_a",
+   "display_number": 48,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "saq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "D02a",
+    "section_as_printed": "Short-answer cases"
+   },
+   "case_id": "hist_l5_d02",
+   "subpart_id": "a",
+   "original": {
+    "case_context": "A surgeon looks at the outer surface of the colon.",
+    "stem": "Describe the muscularis externa.",
+    "options": [],
+    "source_transcription": null,
+    "answer_as_printed": "Inner circular and outer longitudinal smooth muscle; the longitudinal layer is not continuous but forms three ribbons or bands, the teniae coli. Auerbach's plexus lies between them.",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": "A surgeon looks at the outer surface of the colon.",
+    "stem": "Describe the muscularis externa.",
+    "options": [],
+    "answer": {
+     "text": "Inner circular and outer longitudinal smooth muscle; the longitudinal layer is not continuous but forms three ribbons or bands, the teniae coli. Auerbach's plexus lies between them.",
+     "option_labels": [],
+     "confidence": "verified"
+    },
+    "answer_components": [
+     "Inner circular and outer longitudinal smooth muscle; the longitudinal layer is not continuous but forms three ribbons or bands, the teniae coli.",
+     "Auerbach's plexus lies between them."
+    ],
+    "rationale": "Model answer written from the lecture notes (p. 2).",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [
+     "Inner circular and outer longitudinal smooth muscle; the longitudinal layer is not continuous but forms three ribbons or bands, the teniae coli.",
+     "Auerbach's plexus lies between them."
+    ],
+    "marks": null,
+    "rubric_status": "inferred_practice_checklist"
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Model answer matches the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO2",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p5",
+   "concept_ids": [
+    "hist_l5_p5"
+   ],
+   "bank": {
+    "section": "D",
+    "section_title": "Short-answer cases",
+    "difficulty": null,
+    "topic": "Outer layers of the colon",
+    "blueprint_topics": [
+     "Colon: muscularis externa and serosa"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P5"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_d02_b",
+   "display_number": 49,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "saq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "D02b",
+    "section_as_printed": "Short-answer cases"
+   },
+   "case_id": "hist_l5_d02",
+   "subpart_id": "b",
+   "original": {
+    "case_context": "A surgeon looks at the outer surface of the colon.",
+    "stem": "Describe the serosa.",
+    "options": [],
+    "source_transcription": null,
+    "answer_as_printed": "Loose connective tissue covered by mesothelium, with fat-filled pouches (pendulous masses) called appendices epiploicae, a fat storage place.",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": "A surgeon looks at the outer surface of the colon.",
+    "stem": "Describe the serosa.",
+    "options": [],
+    "answer": {
+     "text": "Loose connective tissue covered by mesothelium, with fat-filled pouches (pendulous masses) called appendices epiploicae, a fat storage place.",
+     "option_labels": [],
+     "confidence": "verified"
+    },
+    "answer_components": [
+     "Loose connective tissue covered by mesothelium, with fat-filled pouches (pendulous masses) called appendices epiploicae, a fat storage place."
+    ],
+    "rationale": "Model answer written from the lecture notes (p. 2).",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [
+     "Loose connective tissue covered by mesothelium, with fat-filled pouches (pendulous masses) called appendices epiploicae, a fat storage place."
+    ],
+    "marks": null,
+    "rubric_status": "inferred_practice_checklist"
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Model answer matches the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO2",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p5",
+   "concept_ids": [
+    "hist_l5_p5"
+   ],
+   "bank": {
+    "section": "D",
+    "section_title": "Short-answer cases",
+    "difficulty": null,
+    "topic": "Outer layers of the colon",
+    "blueprint_topics": [
+     "Colon: muscularis externa and serosa"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P5"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_d03_a",
+   "display_number": 50,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "saq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "D03a",
+    "section_as_printed": "Short-answer cases"
+   },
+   "case_id": "hist_l5_d03",
+   "subpart_id": "a",
+   "original": {
+    "case_context": "Exam question: compare the crypt cells of the large and small intestine.",
+    "stem": "Name the crypt cells of the colon.",
+    "options": [],
+    "source_transcription": null,
+    "answer_as_printed": "Surface columnar absorptive cells, goblet cells, enteroendocrine cells, stem cells and M cells.",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": "Exam question: compare the crypt cells of the large and small intestine.",
+    "stem": "Name the crypt cells of the colon.",
+    "options": [],
+    "answer": {
+     "text": "Surface columnar absorptive cells, goblet cells, enteroendocrine cells, stem cells and M cells.",
+     "option_labels": [],
+     "confidence": "verified"
+    },
+    "answer_components": [
+     "Surface columnar absorptive cells, goblet cells, enteroendocrine cells, stem cells and M cells."
+    ],
+    "rationale": "Model answer written from the lecture notes (p. 2).",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [
+     "Surface columnar absorptive cells, goblet cells, enteroendocrine cells, stem cells and M cells."
+    ],
+    "marks": null,
+    "rubric_status": "inferred_practice_checklist"
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Model answer matches the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO3",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p1",
+   "concept_ids": [
+    "hist_l5_p1",
+    "hist_l5_p2"
+   ],
+   "bank": {
+    "section": "D",
+    "section_title": "Short-answer cases",
+    "difficulty": null,
+    "topic": "Crypt cells of the large intestine",
+    "blueprint_topics": [
+     "Crypt cells; small intestine compared"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P1",
+     "P2"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_d03_b",
+   "display_number": 51,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "saq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 2,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "D03b",
+    "section_as_printed": "Short-answer cases"
+   },
+   "case_id": "hist_l5_d03",
+   "subpart_id": "b",
+   "original": {
+    "case_context": "Exam question: compare the crypt cells of the large and small intestine.",
+    "stem": "How do they differ from the small intestine?",
+    "options": [],
+    "source_transcription": null,
+    "answer_as_printed": "They are the same cells but with no Paneth cells (the doctor: 'we need bacteria here'); the colon also has more goblet cells.",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": "Exam question: compare the crypt cells of the large and small intestine.",
+    "stem": "How do they differ from the small intestine?",
+    "options": [],
+    "answer": {
+     "text": "They are the same cells but with no Paneth cells (the doctor: 'we need bacteria here'); the colon also has more goblet cells.",
+     "option_labels": [],
+     "confidence": "verified"
+    },
+    "answer_components": [
+     "They are the same cells but with no Paneth cells (the doctor: 'we need bacteria here'); the colon also has more goblet cells."
+    ],
+    "rationale": "Model answer written from the lecture notes (p. 2).",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [
+     "They are the same cells but with no Paneth cells (the doctor: 'we need bacteria here'); the colon also has more goblet cells."
+    ],
+    "marks": null,
+    "rubric_status": "inferred_practice_checklist"
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Model answer matches the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO3",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p1",
+   "concept_ids": [
+    "hist_l5_p1",
+    "hist_l5_p2"
+   ],
+   "bank": {
+    "section": "D",
+    "section_title": "Short-answer cases",
+    "difficulty": null,
+    "topic": "Crypt cells of the large intestine",
+    "blueprint_topics": [
+     "Crypt cells; small intestine compared"
+    ],
+    "notes_pages": "p. 2",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P1",
+     "P2"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_d04_a",
+   "display_number": 52,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "saq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 3,
+    "pdf_end_page": 3,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "D04a",
+    "section_as_printed": "Short-answer cases"
+   },
+   "case_id": "hist_l5_d04",
+   "subpart_id": "a",
+   "original": {
+    "case_context": "A student is shown a small section with a star-shaped lumen.",
+    "stem": "How does the appendix differ from the colon?",
+    "options": [],
+    "source_transcription": null,
+    "answer_as_printed": "Much smaller diameter; shallower crypts; more lymphoid nodules (aggregated, all around, in the lamina propria and into the submucosa); fewer goblet cells; more enteroendocrine cells. Muscularis mucosae not continuous; no teniae coli. Invested by a serosa.",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": "A student is shown a small section with a star-shaped lumen.",
+    "stem": "How does the appendix differ from the colon?",
+    "options": [],
+    "answer": {
+     "text": "Much smaller diameter; shallower crypts; more lymphoid nodules (aggregated, all around, in the lamina propria and into the submucosa); fewer goblet cells; more enteroendocrine cells. Muscularis mucosae not continuous; no teniae coli. Invested by a serosa.",
+     "option_labels": [],
+     "confidence": "verified"
+    },
+    "answer_components": [
+     "Much smaller diameter; shallower crypts; more lymphoid nodules (aggregated, all around, in the lamina propria and into the submucosa); fewer goblet cells; more enteroendocrine cells.",
+     "Muscularis mucosae not continuous; no teniae coli.",
+     "Invested by a serosa."
+    ],
+    "rationale": "Model answer written from the lecture notes (p. 3).",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [
+     "Much smaller diameter; shallower crypts; more lymphoid nodules (aggregated, all around, in the lamina propria and into the submucosa); fewer goblet cells; more enteroendocrine cells.",
+     "Muscularis mucosae not continuous; no teniae coli.",
+     "Invested by a serosa."
+    ],
+    "marks": null,
+    "rubric_status": "inferred_practice_checklist"
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Model answer matches the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N3"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO4",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p3",
+   "concept_ids": [
+    "hist_l5_p3",
+    "hist_l5_p4"
+   ],
+   "bank": {
+    "section": "D",
+    "section_title": "Short-answer cases",
+    "difficulty": null,
+    "topic": "The vermiform appendix",
+    "blueprint_topics": [
+     "Vermiform appendix"
+    ],
+    "notes_pages": "p. 3",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P3",
+     "P4"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_d04_b",
+   "display_number": 53,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "saq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 3,
+    "pdf_end_page": 3,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "D04b",
+    "section_as_printed": "Short-answer cases"
+   },
+   "case_id": "hist_l5_d04",
+   "subpart_id": "b",
+   "original": {
+    "case_context": "A student is shown a small section with a star-shaped lumen.",
+    "stem": "Which cells line its crypts?",
+    "options": [],
+    "source_transcription": null,
+    "answer_as_printed": "The same as the colon: surface columnar absorptive cells, goblet cells, numerous enteroendocrine cells, stem cells and M cells; no Paneth cells.",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": "A student is shown a small section with a star-shaped lumen.",
+    "stem": "Which cells line its crypts?",
+    "options": [],
+    "answer": {
+     "text": "The same as the colon: surface columnar absorptive cells, goblet cells, numerous enteroendocrine cells, stem cells and M cells; no Paneth cells.",
+     "option_labels": [],
+     "confidence": "verified"
+    },
+    "answer_components": [
+     "The same as the colon: surface columnar absorptive cells, goblet cells, numerous enteroendocrine cells, stem cells and M cells; no Paneth cells."
+    ],
+    "rationale": "Model answer written from the lecture notes (p. 3).",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [
+     "The same as the colon: surface columnar absorptive cells, goblet cells, numerous enteroendocrine cells, stem cells and M cells; no Paneth cells."
+    ],
+    "marks": null,
+    "rubric_status": "inferred_practice_checklist"
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Model answer matches the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N3"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO4",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p3",
+   "concept_ids": [
+    "hist_l5_p3",
+    "hist_l5_p4"
+   ],
+   "bank": {
+    "section": "D",
+    "section_title": "Short-answer cases",
+    "difficulty": null,
+    "topic": "The vermiform appendix",
+    "blueprint_topics": [
+     "Vermiform appendix"
+    ],
+    "notes_pages": "p. 3",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P3",
+     "P4"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_d05_a",
+   "display_number": 54,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "saq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 3,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "D05a",
+    "section_as_printed": "Short-answer cases"
+   },
+   "case_id": "hist_l5_d05",
+   "subpart_id": "a",
+   "original": {
+    "case_context": "In a practical exam you must tell a colon section from an appendix section.",
+    "stem": "Which features point to the colon?",
+    "options": [],
+    "source_transcription": null,
+    "answer_as_printed": "Larger diameter; deeper crypts with numerous goblet cells; solitary lymphoid nodules; two-layer muscularis mucosae; three teniae coli; appendices epiploicae in the serosa.",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": "In a practical exam you must tell a colon section from an appendix section.",
+    "stem": "Which features point to the colon?",
+    "options": [],
+    "answer": {
+     "text": "Larger diameter; deeper crypts with numerous goblet cells; solitary lymphoid nodules; two-layer muscularis mucosae; three teniae coli; appendices epiploicae in the serosa.",
+     "option_labels": [],
+     "confidence": "verified"
+    },
+    "answer_components": [
+     "Larger diameter; deeper crypts with numerous goblet cells; solitary lymphoid nodules; two-layer muscularis mucosae; three teniae coli; appendices epiploicae in the serosa."
+    ],
+    "rationale": "Model answer written from the lecture notes (pp. 2–3).",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [
+     "Larger diameter; deeper crypts with numerous goblet cells; solitary lymphoid nodules; two-layer muscularis mucosae; three teniae coli; appendices epiploicae in the serosa."
+    ],
+    "marks": null,
+    "rubric_status": "inferred_practice_checklist"
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Model answer matches the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2",
+     "N3"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO4",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p3",
+   "concept_ids": [
+    "hist_l5_p3"
+   ],
+   "bank": {
+    "section": "D",
+    "section_title": "Short-answer cases",
+    "difficulty": null,
+    "topic": "Colon or appendix?",
+    "blueprint_topics": [
+     "Vermiform appendix"
+    ],
+    "notes_pages": "pp. 2–3",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P3"
+    ]
+   }
+  },
+  {
+   "occurrence_id": "hist_l5_d05_b",
+   "display_number": 55,
+   "provenance": "generated_from_lecture_notes",
+   "historical_exam_status": "not_historical_generated_practice",
+   "kind": "saq",
+   "location": {
+    "source_id": "notes",
+    "pdf_page": 2,
+    "pdf_end_page": 3,
+    "printed_page": null,
+    "year_as_printed": null,
+    "question_label_as_printed": "D05b",
+    "section_as_printed": "Short-answer cases"
+   },
+   "case_id": "hist_l5_d05",
+   "subpart_id": "b",
+   "original": {
+    "case_context": "In a practical exam you must tell a colon section from an appendix section.",
+    "stem": "Which features point to the appendix?",
+    "options": [],
+    "source_transcription": null,
+    "answer_as_printed": "Small diameter; shallow crypts; aggregated lymphoid nodules all around; fewer goblet cells and more enteroendocrine cells; discontinuous muscularis mucosae; no teniae coli.",
+    "stimulus_asset_ids": [],
+    "visual_flags": [],
+    "completeness_notes": [
+     "Generated practice item; 'original' and 'modified' are identical."
+    ]
+   },
+   "modified": {
+    "case_context": "In a practical exam you must tell a colon section from an appendix section.",
+    "stem": "Which features point to the appendix?",
+    "options": [],
+    "answer": {
+     "text": "Small diameter; shallow crypts; aggregated lymphoid nodules all around; fewer goblet cells and more enteroendocrine cells; discontinuous muscularis mucosae; no teniae coli.",
+     "option_labels": [],
+     "confidence": "verified"
+    },
+    "answer_components": [
+     "Small diameter; shallow crypts; aggregated lymphoid nodules all around; fewer goblet cells and more enteroendocrine cells; discontinuous muscularis mucosae; no teniae coli."
+    ],
+    "rationale": "Model answer written from the lecture notes (pp. 2–3).",
+    "acceptable_alternatives": [],
+    "stimulus_asset_ids": [],
+    "attribution_note": null,
+    "practice_checklist": [
+     "Small diameter; shallow crypts; aggregated lymphoid nodules all around; fewer goblet cells and more enteroendocrine cells; discontinuous muscularis mucosae; no teniae coli."
+    ],
+    "marks": null,
+    "rubric_status": "inferred_practice_checklist"
+   },
+   "review": {
+    "status": "verified_unchanged",
+    "ready_for_study": true,
+    "visual_check": "Model answer matches the published PDF and web bank.",
+    "issues": [],
+    "evidence_ids": [
+     "N2",
+     "N3"
+    ],
+    "changes": []
+   },
+   "mapping": {
+    "primary_unit": "Histology of the large intestine",
+    "secondary_units": [],
+    "objective_id": "LO4",
+    "confidence": "confirmed_against_supplied_lecture",
+    "current_exam_scope": "unknown"
+   },
+   "repeat_cluster_id": "hist_l5_p3",
+   "concept_ids": [
+    "hist_l5_p3"
+   ],
+   "bank": {
+    "section": "D",
+    "section_title": "Short-answer cases",
+    "difficulty": null,
+    "topic": "Colon or appendix?",
+    "blueprint_topics": [
+     "Vermiform appendix"
+    ],
+    "notes_pages": "pp. 2–3",
+    "flag_ids": [],
+    "past_exam_item_ids": [
+     "P3"
+    ]
+   }
+  }
+ ],
+ "repeat_clusters": [
+  {
+   "cluster_id": "hist_l5_p1",
+   "kind": "past_exam_topic",
+   "concept_id": "hist_l5_p1",
+   "past_exam_item_id": "P1",
+   "title": "Colon: goblet cells",
+   "past_exam_sources_as_listed": "GIFT; Midterm 436 Q53, 435 Q57",
+   "member_occurrence_ids": [
+    "hist_l5_a06",
+    "hist_l5_a07",
+    "hist_l5_b02",
+    "hist_l5_c01",
+    "hist_l5_c07",
+    "hist_l5_c09",
+    "hist_l5_d01_a",
+    "hist_l5_d01_b",
+    "hist_l5_d03_a",
+    "hist_l5_d03_b"
+   ],
+   "occurrences_in_pilot": 10,
+   "distinct_years_in_pilot": [
+    "435",
+    "436"
+   ],
+   "extra_marked_occurrences": 0,
+   "denominator_note": "Generated practice items written to cover this past-exam topic; years are those listed for the original past-exam items."
+  },
+  {
+   "cluster_id": "hist_l5_p2",
+   "kind": "past_exam_topic",
+   "concept_id": "hist_l5_p2",
+   "past_exam_item_id": "P2",
+   "title": "No Paneth cells in the large intestine",
+   "past_exam_sources_as_listed": "Team MCQ 2",
+   "member_occurrence_ids": [
+    "hist_l5_a18",
+    "hist_l5_a19",
+    "hist_l5_a28",
+    "hist_l5_b01",
+    "hist_l5_b06",
+    "hist_l5_c07",
+    "hist_l5_c09",
+    "hist_l5_d03_a",
+    "hist_l5_d03_b"
+   ],
+   "occurrences_in_pilot": 9,
+   "distinct_years_in_pilot": [],
+   "extra_marked_occurrences": 0,
+   "denominator_note": "Generated practice items written to cover this past-exam topic; years are those listed for the original past-exam items."
+  },
+  {
+   "cluster_id": "hist_l5_p3",
+   "kind": "past_exam_topic",
+   "concept_id": "hist_l5_p3",
+   "past_exam_item_id": "P3",
+   "title": "Appendix: aggregated lymphoid nodules",
+   "past_exam_sources_as_listed": "GIFT; Team MCQ 3; Midterm 432 Q56",
+   "member_occurrence_ids": [
+    "hist_l5_a20",
+    "hist_l5_a25",
+    "hist_l5_b05",
+    "hist_l5_c04",
+    "hist_l5_c05",
+    "hist_l5_c07",
+    "hist_l5_c10",
+    "hist_l5_d04_a",
+    "hist_l5_d04_b",
+    "hist_l5_d05_a",
+    "hist_l5_d05_b"
+   ],
+   "occurrences_in_pilot": 11,
+   "distinct_years_in_pilot": [
+    "432"
+   ],
+   "extra_marked_occurrences": 0,
+   "denominator_note": "Generated practice items written to cover this past-exam topic; years are those listed for the original past-exam items."
+  },
+  {
+   "cluster_id": "hist_l5_p4",
+   "kind": "past_exam_topic",
+   "concept_id": "hist_l5_p4",
+   "past_exam_item_id": "P4",
+   "title": "Appendix wall: enteroendocrine cells",
+   "past_exam_sources_as_listed": "GIFT; Team MCQ 4; Final 443 Q14, 430 Q95",
+   "member_occurrence_ids": [
+    "hist_l5_a21",
+    "hist_l5_a22",
+    "hist_l5_b06",
+    "hist_l5_c06",
+    "hist_l5_d04_a",
+    "hist_l5_d04_b"
+   ],
+   "occurrences_in_pilot": 6,
+   "distinct_years_in_pilot": [
+    "430",
+    "443"
+   ],
+   "extra_marked_occurrences": 0,
+   "denominator_note": "Generated practice items written to cover this past-exam topic; years are those listed for the original past-exam items."
+  },
+  {
+   "cluster_id": "hist_l5_p5",
+   "kind": "past_exam_topic",
+   "concept_id": "hist_l5_p5",
+   "past_exam_item_id": "P5",
+   "title": "Appendices epiploicae: in the serosa",
+   "past_exam_sources_as_listed": "Team MCQ 1",
+   "member_occurrence_ids": [
+    "hist_l5_a16",
+    "hist_l5_b04",
+    "hist_l5_c03",
+    "hist_l5_d02_a",
+    "hist_l5_d02_b"
+   ],
+   "occurrences_in_pilot": 5,
+   "distinct_years_in_pilot": [],
+   "extra_marked_occurrences": 0,
+   "denominator_note": "Generated practice items written to cover this past-exam topic; years are those listed for the original past-exam items."
+  }
+ ],
+ "assets": [
+  {
+   "asset_id": "hist_l5_fig_colon",
+   "type": "svg",
+   "media_type": "image/svg+xml",
+   "caption": "A wedge of the colon wall from the lumen (top) to the outer surface: straight tubes full of pale cells (1), a dark nodule (2), a layer without glands (3), a thick band in the outer muscle (4) and a fat-filled pouch (5) (used in C01–C03). Schematic.",
+   "alt_text": "Wedge of the colon wall with five numbered parts",
+   "license_note": "Original schematic drawn for this bank.",
+   "path": "assets/hist_l5_fig_colon.svg",
+   "sha256": "13ad2120b4b03321d2b4c7847aaf297c00171702bb93d7e8f90a97899c080d9e",
+   "bytes": 29263
+  },
+  {
+   "asset_id": "hist_l5_fig_sections",
+   "type": "svg",
+   "media_type": "image/svg+xml",
+   "caption": "Two cross-sections drawn at the same scale: section X with three outer thickenings (2) and small fat pouches, and section Y with dark masses all around its star-shaped lumen (1) (used in C04–C06). Schematic.",
+   "alt_text": "Two cross-sections X and Y with numbered features",
+   "license_note": "Original schematic drawn for this bank.",
+   "path": "assets/hist_l5_fig_sections.svg",
+   "sha256": "79e53267dba427d68173da8a2d903a679ed0c391f61168b86dd503d7925b68a9",
+   "bytes": 6866
+  },
+  {
+   "asset_id": "hist_l5_c07_table",
+   "type": "table",
+   "caption": null,
+   "media_type": "application/json",
+   "path": "assets/hist_l5_c07_table.json",
+   "sha256": "a41bd5c2c686136b0326733fe8827b06e118cb60451ba96228c3b1384d5b69d3",
+   "bytes": 252
+  },
+  {
+   "asset_id": "hist_l5_c08_table",
+   "type": "table",
+   "caption": null,
+   "media_type": "application/json",
+   "path": "assets/hist_l5_c08_table.json",
+   "sha256": "86649ff1269b45a6084f60b14c2a6d464ba0a23bef877e0353ed0a63ecba3062",
+   "bytes": 183
+  }
+ ],
+ "reconciliation": [
+  {
+   "scope": "lecture_bank",
+   "selected_before_refinement": 55,
+   "exported_after_refinement": 55,
+   "mcq": 45,
+   "saq": 10,
+   "ready_for_study": 55,
+   "unresolved": 0,
+   "gray_marked_extra": 0,
+   "exact_duplicate_occurrences_removed": 0,
+   "note": "Every item of the published bank is exported, in the same order and with the same answer letters."
+  }
+ ],
+ "unresolved_occurrence_ids": [],
+ "generated_practice": [],
+ "quality_assurance": {
+  "source_occurrences_visually_checked": 0,
+  "answer_keys_visually_checked": 45,
+  "structured_field_validation": "passed",
+  "full_bank_inventory_complete": true,
+  "complete_lecture_search_claimed": true,
+  "independent_human_review": false
+ },
+ "bank": {
+  "objectives": [
+   {
+    "objective_id": "LO1",
+    "text": "Know the regions of the large intestine and describe the mucosa and submucosa of the colon."
+   },
+   {
+    "objective_id": "LO2",
+    "text": "Describe the muscularis externa (teniae coli) and serosa (appendices epiploicae) of the colon."
+   },
+   {
+    "objective_id": "LO3",
+    "text": "Name the cells lining the crypts of the large intestine and compare them with the small intestine."
+   },
+   {
+    "objective_id": "LO4",
+    "text": "Describe the vermiform appendix and how it differs from the colon."
+   }
+  ],
+  "sections": [
+   {
+    "section": "A",
+    "title": "Essential mastery",
+    "description": "One-step cases: the description or finding points to one region, layer, cell or feature."
+   },
+   {
+    "section": "B",
+    "title": "Conceptual mastery",
+    "description": "Two-step cases: link a structure to the function it explains."
+   },
+   {
+    "section": "C",
+    "title": "Application and integration",
+    "description": "Multistep cases, a drawing of the colon wall, two cross-sections and two tables, linking the colon, the appendix and the small intestine."
+   },
+   {
+    "section": "D",
+    "title": "Short-answer cases",
+    "description": "Exam-style cases with short written answers. Write yours before reading the model answer."
+   }
+  ],
+  "blueprint": [
+   {
+    "topic": "Regions of the large intestine",
+    "objective_id": "LO1",
+    "weight": "Medium",
+    "item_ids": [
+     "A01",
+     "A02",
+     "A03"
+    ]
+   },
+   {
+    "topic": "Colon: mucosa and submucosa",
+    "objective_id": "LO1",
+    "weight": "High",
+    "item_ids": [
+     "A04",
+     "A05",
+     "A06",
+     "A07",
+     "A08",
+     "A09",
+     "A10",
+     "A11",
+     "B02",
+     "C01",
+     "C02",
+     "C07",
+     "C09",
+     "D01"
+    ]
+   },
+   {
+    "topic": "Colon: muscularis externa and serosa",
+    "objective_id": "LO2",
+    "weight": "High",
+    "item_ids": [
+     "A12",
+     "A13",
+     "A14",
+     "A15",
+     "A16",
+     "A17",
+     "B03",
+     "B04",
+     "B07",
+     "C02",
+     "C03",
+     "C05",
+     "C08",
+     "D02"
+    ]
+   },
+   {
+    "topic": "Crypt cells; small intestine compared",
+    "objective_id": "LO3",
+    "weight": "High",
+    "item_ids": [
+     "A18",
+     "A19",
+     "B01",
+     "B06",
+     "C01",
+     "C06",
+     "C09",
+     "D03"
+    ]
+   },
+   {
+    "topic": "Vermiform appendix",
+    "objective_id": "LO4",
+    "weight": "High",
+    "item_ids": [
+     "A20",
+     "A21",
+     "A22",
+     "A23",
+     "A24",
+     "A25",
+     "A26",
+     "A27",
+     "A28",
+     "B05",
+     "B06",
+     "B07",
+     "C04",
+     "C05",
+     "C06",
+     "C07",
+     "C08",
+     "C10",
+     "D04",
+     "D05"
+    ]
+   }
+  ],
+  "past_exam_items": [
+   {
+    "item_id": "P1",
+    "title": "Colon: goblet cells",
+    "sources_as_listed": "GIFT; Midterm 436 Q53, 435 Q57",
+    "covered_by": [
+     "hist_l5_a06",
+     "hist_l5_a07",
+     "hist_l5_b02",
+     "hist_l5_c01",
+     "hist_l5_c07",
+     "hist_l5_c09",
+     "hist_l5_d01",
+     "hist_l5_d03"
+    ]
+   },
+   {
+    "item_id": "P2",
+    "title": "No Paneth cells in the large intestine",
+    "sources_as_listed": "Team MCQ 2",
+    "covered_by": [
+     "hist_l5_a18",
+     "hist_l5_a19",
+     "hist_l5_a28",
+     "hist_l5_b01",
+     "hist_l5_b06",
+     "hist_l5_c07",
+     "hist_l5_c09",
+     "hist_l5_d03"
+    ]
+   },
+   {
+    "item_id": "P3",
+    "title": "Appendix: aggregated lymphoid nodules",
+    "sources_as_listed": "GIFT; Team MCQ 3; Midterm 432 Q56",
+    "covered_by": [
+     "hist_l5_a20",
+     "hist_l5_a25",
+     "hist_l5_b05",
+     "hist_l5_c04",
+     "hist_l5_c05",
+     "hist_l5_c07",
+     "hist_l5_c10",
+     "hist_l5_d04",
+     "hist_l5_d05"
+    ]
+   },
+   {
+    "item_id": "P4",
+    "title": "Appendix wall: enteroendocrine cells",
+    "sources_as_listed": "GIFT; Team MCQ 4; Final 443 Q14, 430 Q95",
+    "covered_by": [
+     "hist_l5_a21",
+     "hist_l5_a22",
+     "hist_l5_b06",
+     "hist_l5_c06",
+     "hist_l5_d04"
+    ]
+   },
+   {
+    "item_id": "P5",
+    "title": "Appendices epiploicae: in the serosa",
+    "sources_as_listed": "Team MCQ 1",
+    "covered_by": [
+     "hist_l5_a16",
+     "hist_l5_b04",
+     "hist_l5_c03",
+     "hist_l5_d02"
+    ]
+   }
+  ],
+  "flags": [
+   {
+    "flag_id": "F1",
+    "title": "Serosa of the colon",
+    "text": "The notes give the colon a serosa of loose C.T. with mesothelium. Anatomy items treat parts of the large intestine (such as the lower third of the rectum) as not covered by peritoneum. The bank keys a serosa only for the colon as the notes describe it.",
+    "item_ids": [
+     "hist_l5_a15"
+    ]
+   },
+   {
+    "flag_id": "F2",
+    "title": "'Only little absorption'",
+    "text": "The doctor's note says the colon has no villi 'so only little absorption'. The bank uses this only to contrast the colon with the small intestine, not as a statement about water absorption.",
+    "item_ids": [
+     "hist_l5_a04",
+     "hist_l5_b02"
+    ]
+   }
+  ],
+  "covered": [
+   "Regions and mucosa (LO1) length and regions, crypts without villi, simple columnar epithelium with many goblet cells, lamina propria, solitary lymphoid nodules, two-layer muscularis mucosae, submucosa without glands.",
+   "Outer layers (LO2) inner circular muscle, outer longitudinal muscle in three teniae coli, Auerbach's plexus, serosa and appendices epiploicae.",
+   "Crypt cells (LO3) absorptive, goblet, enteroendocrine, stem and M cells; no Paneth cells.",
+   "Appendix (LO4) smaller diameter, shallower crypts, aggregated nodules all around, fewer goblet cells, more enteroendocrine cells, discontinuous muscularis mucosae, no teniae, serosa.",
+   "Past exams all 5 lecture items (table below)."
+  ],
+  "case_types": [
+   "Slides and biopsies: a colonoscopy biopsy, an unlabelled small section with a star-shaped lumen, a colon and an appendix side by side.",
+   "Function: fat tags on the colon, bacteria in the colon, lymphoid defence in the appendix."
+  ],
+  "not_assessed": [
+   "Colitis, polyps, carcinoma, appendicitis and parasites of the colon: pathology and microbiology.",
+   "Peritoneal covering, position and relations of the caecum, appendix, colon and rectum (Midterm 438 Q49, 437 Q37, Q43; Final 442 Q82): anatomy.",
+   "Rectum and anal canal: named as regions only; their histology is not in the notes."
+  ]
+ }
+}

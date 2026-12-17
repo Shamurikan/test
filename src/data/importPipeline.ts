@@ -31,6 +31,7 @@ export const LIMITS = { maxEntries: 5000, maxTotalBytes: 500 * 1024 * 1024, maxJ
 const MIME: Record<string, string> = {
   png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', gif: 'image/gif', webp: 'image/webp', svg: 'image/svg+xml',
   mp3: 'audio/mpeg', m4a: 'audio/mp4', wav: 'audio/wav', ogg: 'audio/ogg', mp4: 'video/mp4', webm: 'video/webm',
+  json: 'application/json', // table exhibits in .qbank bundles: {columns, rows}
 };
 export const mimeFor = (p: string) => MIME[p.split('.').pop()?.toLowerCase() ?? ''];
 
@@ -99,14 +100,28 @@ function assetManifest(bankFields: Record<string, unknown>): Map<string, string>
   const a = bankFields.assets;
   if (Array.isArray(a)) {
     for (const x of a) {
-      if (x && typeof x === 'object' && 'id' in x) {
+      if (x && typeof x === 'object' && ('id' in x || 'asset_id' in x)) {
         const r = x as Record<string, unknown>;
         const p = r.path ?? r.src ?? r.file;
-        if (typeof p === 'string') m.set(String(r.id), p);
+        if (typeof p === 'string') m.set(String(r.asset_id ?? r.id), p);
       }
     }
   }
   return m;
+}
+
+/** True for JSON that is bundle plumbing, not a question bank: .qbank manifest/index files and table exhibits under assets/. */
+function isBundleAuxiliary(path: string, data: Uint8Array): boolean {
+  if (/(^|\/)assets\//i.test(path)) return true;
+  const name = path.split('/').pop()!.toLowerCase();
+  if (name !== 'manifest.json' && name !== 'index.json') return false;
+  try {
+    const j = JSON.parse(new TextDecoder('utf-8').decode(data));
+    if (Array.isArray(j)) return j.length > 0 && j.every((x) => x && typeof x === 'object' && 'bundle' in x);
+    return !!j && typeof j === 'object' && (j as Record<string, unknown>).format === 'qbank';
+  } catch {
+    return false;
+  }
 }
 
 export async function planImport(files: InputFile[], existing: ExistingBankIndex, now: number, rootFolder = ''): Promise<ImportPlan> {
@@ -116,6 +131,7 @@ export async function planImport(files: InputFile[], existing: ExistingBankIndex
 
   for (const f of files) {
     if (!f.path.toLowerCase().endsWith('.json')) continue;
+    if (isBundleAuxiliary(f.path, f.data)) continue;
     const report: FileReport = { path: f.path, status: 'imported', diagnostics: [] };
     plan.files.push(report);
     if (f.data.length > LIMITS.maxJsonBytes) {
@@ -148,8 +164,12 @@ export async function planImport(files: InputFile[], existing: ExistingBankIndex
     }
     const filename = f.path.split('/').pop()!;
     const dir = dirname(f.path);
-    const folderPath = [rootFolder, dir].filter(Boolean).join('/');
-    const pathKey = `${folderPath}/${filename}`;
+    // .qbank bundle (questions.json next to manifest.json): group by the parent folder (the subject), name the source by the bundle folder.
+    const isBundle = filename.toLowerCase() === 'questions.json' && byPath.has(joinPath(dir, 'manifest.json') ?? '');
+    const bundleName = dir.split('/').pop() ?? '';
+    const folderPath = [rootFolder, isBundle ? dirname(dir) : dir].filter(Boolean).join('/');
+    const sourceName = isBundle && bundleName ? `${bundleName}/${filename}` : filename;
+    const pathKey = `${folderPath}/${sourceName}`;
     if (existing.byPath.has(pathKey)) {
       report.status = 'new_version';
       report.diagnostics.unshift({ level: 'info', message: 'A different version of this file exists; imported as a new version. Earlier version and attempts are kept.' });
@@ -202,7 +222,7 @@ export async function planImport(files: InputFile[], existing: ExistingBankIndex
       id: bankId,
       title: norm.title ?? filename.replace(/\.json$/i, ''),
       folderPath,
-      sourceFilename: filename,
+      sourceFilename: sourceName,
       contentHash: hash,
       version: norm.version,
       importedAt: now,
