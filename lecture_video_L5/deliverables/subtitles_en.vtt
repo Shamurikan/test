@@ -1,0 +1,838 @@
+WEBVTT
+
+00:00:01.600 --> 00:00:04.947
+Hello, and welcome. Today we explore one of the most
+
+00:00:04.947 --> 00:00:08.229
+exciting ideas in medicine: pluripotent stem cells.
+
+00:00:08.755 --> 00:00:11.687
+If this is your first encounter with the topic, don't worry.
+
+00:00:11.962 --> 00:00:15.099
+We will start from the very beginning, and build, one step at
+
+00:00:15.099 --> 00:00:18.133
+a time, until you can explain this lecture to someone else.
+
+00:00:19.117 --> 00:00:20.561
+Think of it as a ward round.
+
+00:00:20.830 --> 00:00:24.618
+At every idea, I will stop and tell you why it matters for a patient.
+
+00:00:26.131 --> 00:00:27.259
+Here is our road map.
+
+00:00:27.549 --> 00:00:31.020
+First, what a stem cell is, and what it does in the body.
+
+00:00:31.288 --> 00:00:33.499
+Second, where we find stem cells.
+
+00:00:34.050 --> 00:00:38.605
+Third, how we classify them: by potency, and by source.
+
+00:00:38.872 --> 00:00:42.120
+Embryonic, adult, and induced pluripotent.
+
+00:00:42.661 --> 00:00:47.216
+Fourth, how pluripotent stem cells are isolated, including cloning.
+
+00:00:47.485 --> 00:00:51.679
+And finally, the promise of this technology, and the obstacles in its way.
+
+00:00:52.536 --> 00:00:55.026
+Keep one question in mind: how can we help the
+
+00:00:55.026 --> 00:00:57.407
+body repair what it cannot repair by itself?
+
+00:00:58.879 --> 00:01:00.369
+Let's start with the definition.
+
+00:01:00.692 --> 00:01:03.980
+A stem cell can do two things, and it must do both.
+
+00:01:04.844 --> 00:01:07.595
+First, it divides again and again to produce a
+
+00:01:07.595 --> 00:01:10.347
+new copy of itself. We call this self-renewal.
+
+00:01:10.860 --> 00:01:13.880
+Second, it can differentiate. It can turn into
+
+00:01:13.880 --> 00:01:16.768
+specialised cells, each with a specific job.
+
+00:01:17.747 --> 00:01:22.302
+For example, a hepatocyte, a liver cell, comes from the endoderm.
+
+00:01:22.635 --> 00:01:25.160
+A cardiac muscle cell comes from the mesoderm.
+
+00:01:25.466 --> 00:01:27.542
+And a neuron comes from the ectoderm.
+
+00:01:28.078 --> 00:01:32.543
+Endoderm, mesoderm, ectoderm: the three germ layers of the embryo.
+
+00:01:32.877 --> 00:01:36.847
+Every tissue in your body descends from one of them. Remember this trio.
+
+00:01:37.693 --> 00:01:39.630
+Why does the body keep such cells?
+
+00:01:39.956 --> 00:01:44.239
+For the continuous repair of defective cells, and the regeneration of tissues.
+
+00:01:44.524 --> 00:01:49.080
+The lining of your gut is replaced every few days, and your blood is renewed constantly.
+
+00:01:49.355 --> 00:01:51.689
+Behind that renewal, there are stem cells.
+
+00:01:53.051 --> 00:01:58.414
+What tells a stem cell to renew, or to differentiate? Two kinds of signals.
+
+00:01:58.939 --> 00:02:02.863
+Internal signals: specific genes switched on inside the cell.
+
+00:02:03.186 --> 00:02:06.894
+And external signals: growth factors and cytokines
+
+00:02:06.894 --> 00:02:10.306
+from the surroundings, such as TGF-β, and FGF.
+
+00:02:11.183 --> 00:02:13.168
+Now the clinical heart of this section.
+
+00:02:13.474 --> 00:02:15.684
+These two forces must stay in balance.
+
+00:02:15.994 --> 00:02:18.520
+We call that balance tissue homeostasis.
+
+00:02:19.053 --> 00:02:22.496
+Picture a seesaw. If self-renewal is too strong, cells
+
+00:02:22.496 --> 00:02:26.131
+pile up and keep dividing, and that is how tumours begin.
+
+00:02:26.434 --> 00:02:29.389
+If differentiation is too strong, the stem cell pool
+
+00:02:29.389 --> 00:02:32.117
+is used up, and the tissue ages and degenerates.
+
+00:02:32.968 --> 00:02:35.852
+Cancer on one side. Degeneration on the other.
+
+00:02:36.121 --> 00:02:37.428
+Health lives in the middle.
+
+00:02:38.822 --> 00:02:40.627
+So where do we find stem cells?
+
+00:02:40.940 --> 00:02:43.103
+Wherever there is development, or repair.
+
+00:02:44.037 --> 00:02:47.687
+In the early embryo, in a structure called the inner cell mass.
+
+00:02:47.973 --> 00:02:51.529
+In specific mature tissues, such as the bone marrow, where we
+
+00:02:51.529 --> 00:02:55.144
+find adult stem cells, also called tissue-specific stem cells.
+
+00:02:55.450 --> 00:02:58.292
+And in the umbilical cord and placenta, after birth.
+
+00:02:59.232 --> 00:03:01.127
+Bone marrow is the classic example.
+
+00:03:01.413 --> 00:03:06.006
+It holds haematopoietic stem cells, which keep making every blood cell for your
+
+00:03:06.006 --> 00:03:10.657
+whole life, and mesenchymal stem cells, which can form bone, cartilage, and fat.
+
+00:03:11.246 --> 00:03:12.913
+And this is not just theory.
+
+00:03:13.227 --> 00:03:16.102
+Bone marrow transplantation is the stem cell therapy
+
+00:03:16.102 --> 00:03:18.590
+firmly established in routine practice today.
+
+00:03:19.998 --> 00:03:22.745
+Now the central idea of the lecture: potency.
+
+00:03:23.051 --> 00:03:26.975
+Potency means: how many different cell types can this cell become?
+
+00:03:27.931 --> 00:03:32.617
+Let's watch real development. It begins with a fertilised egg, the zygote.
+
+00:03:33.217 --> 00:03:36.855
+In the first days, it divides into two cells, then four,
+
+00:03:36.855 --> 00:03:40.298
+eight, and sixteen, forming a solid ball: the morula.
+
+00:03:40.614 --> 00:03:44.607
+These cells are totipotent. They can form everything: the embryo, plus
+
+00:03:44.607 --> 00:03:48.371
+the extra-embryonic tissues, like the placenta and umbilical cord.
+
+00:03:49.272 --> 00:03:52.920
+Around day five, the ball hollows out and becomes a blastocyst.
+
+00:03:53.255 --> 00:03:56.683
+The outer layer is the trophoblast, which forms the placenta.
+
+00:03:56.956 --> 00:03:58.986
+The cavity is the blastocoel.
+
+00:03:59.280 --> 00:04:01.986
+And this clump of cells is the inner cell mass.
+
+00:04:02.995 --> 00:04:05.097
+The inner cell mass is pluripotent.
+
+00:04:05.372 --> 00:04:10.333
+These cells descend from totipotent cells, and can become all three germ layers.
+
+00:04:10.632 --> 00:04:12.663
+But they can no longer form the placenta.
+
+00:04:12.930 --> 00:04:16.803
+Your doctor's note gives this window as day five to day fourteen.
+
+00:04:17.791 --> 00:04:21.310
+So the exam rule: totipotent, embryo plus placenta.
+
+00:04:21.629 --> 00:04:25.416
+Pluripotent, all three germ layers, but not the placenta.
+
+00:04:26.942 --> 00:04:30.504
+As development continues, potency narrows, like a tree.
+
+00:04:30.831 --> 00:04:34.844
+The trunk is the stem cell, and the branches are the cell types it can reach.
+
+00:04:35.752 --> 00:04:39.221
+Multipotent cells produce a closely related family of cells.
+
+00:04:39.535 --> 00:04:44.271
+The classic example is the haematopoietic stem cell, which gives every blood cell type.
+
+00:04:44.833 --> 00:04:47.665
+Oligopotent cells give only a few cell types,
+
+00:04:47.665 --> 00:04:50.559
+such as the lymphoid or the myeloid stem cell.
+
+00:04:51.119 --> 00:04:53.692
+And unipotent cells make just one cell type.
+
+00:04:53.989 --> 00:04:56.421
+Your lecture's example is the muscle stem cell.
+
+00:04:57.448 --> 00:04:59.161
+Say it from broad to narrow.
+
+00:04:59.493 --> 00:05:03.598
+Totipotent: everything. Pluripotent: three germ layers.
+
+00:05:03.896 --> 00:05:09.530
+Multipotent: a family. Oligopotent: a few. Unipotent: one.
+
+00:05:11.089 --> 00:05:13.298
+Potency tells us what a cell can become.
+
+00:05:13.566 --> 00:05:15.462
+Source tells us where it came from.
+
+00:05:15.776 --> 00:05:21.592
+By source there are three families: embryonic, adult, and induced pluripotent stem cells.
+
+00:05:22.575 --> 00:05:26.453
+Adult stem cells, the tissue-specific ones, are multipotent.
+
+00:05:26.789 --> 00:05:29.443
+They are few in number, and harder to isolate.
+
+00:05:29.766 --> 00:05:32.226
+But there is no immune rejection, when the cells
+
+00:05:32.226 --> 00:05:34.635
+come from the patient, and no ethical concerns.
+
+00:05:34.920 --> 00:05:40.590
+Their sources: bone marrow, placenta and umbilical cord, and mesenchymal stem cells.
+
+00:05:41.514 --> 00:05:45.846
+Embryonic stem cells are pluripotent, and a large number can be harvested.
+
+00:05:46.158 --> 00:05:49.178
+But they may cause immune rejection, because they carry
+
+00:05:49.178 --> 00:05:52.199
+someone else's genome, and they raise ethical concerns.
+
+00:05:52.465 --> 00:05:57.470
+Their sources: IVF embryos, aborted embryos, and cloned embryos.
+
+00:05:58.411 --> 00:06:03.615
+The third family, iPS cells, is the clever one: take an ordinary adult cell, and
+
+00:06:03.615 --> 00:06:08.689
+reprogram it back to an embryonic-like state. Pluripotency, without an embryo.
+
+00:06:10.069 --> 00:06:12.456
+How do we make an embryonic stem cell line?
+
+00:06:12.728 --> 00:06:14.622
+Let me walk you through the laboratory.
+
+00:06:15.471 --> 00:06:19.530
+Step one. Start with a blastocyst, four to five days old.
+
+00:06:19.849 --> 00:06:23.909
+Human embryonic stem cells were first isolated by Doctor James Thomson.
+
+00:06:24.182 --> 00:06:30.181
+A note on dates: your slides say 1995 in one place, and 1998 in another.
+
+00:06:30.463 --> 00:06:33.167
+The human work was published in 1998.
+
+00:06:33.459 --> 00:06:36.301
+The 1995 work was in rhesus monkeys.
+
+00:06:37.336 --> 00:06:42.248
+Step two. Isolate the inner cell mass, and transfer it to
+
+00:06:42.248 --> 00:06:46.987
+a culture dish, in culture medium, at 37 °C and 5% CO₂.
+
+00:06:47.841 --> 00:06:50.804
+Step three. The dish is coated with inactivated
+
+00:06:50.804 --> 00:06:53.704
+mouse embryonic fibroblasts: the feeder layer.
+
+00:06:54.000 --> 00:06:57.872
+It provides a sticky surface for attachment, and it releases nutrients.
+
+00:06:58.833 --> 00:07:02.487
+Step four. The cells divide and spread across the dish.
+
+00:07:02.815 --> 00:07:07.640
+Step five. They are removed gently, and plated into several new dishes.
+
+00:07:07.963 --> 00:07:11.703
+Repeat this, and one line can supply laboratories for years.
+
+00:07:13.334 --> 00:07:15.815
+How do we know the cells are truly pluripotent?
+
+00:07:16.099 --> 00:07:17.183
+We have to prove it.
+
+00:07:18.114 --> 00:07:23.111
+First, staining for pluripotency markers: SSEA-4, a surface
+
+00:07:23.111 --> 00:07:28.531
+marker, and Oct4 and Sox2, transcription factors in the nucleus.
+
+00:07:29.448 --> 00:07:32.606
+Second, we show they form all three germ layers.
+
+00:07:32.934 --> 00:07:36.991
+Sox17 marks endoderm. Sox9 marks mesoderm.
+
+00:07:37.324 --> 00:07:39.894
+And β-III tubulin marks ectoderm.
+
+00:07:40.764 --> 00:07:45.047
+The third proof is dramatic, and a word you must know: teratoma.
+
+00:07:45.324 --> 00:07:50.789
+Pluripotent cells injected into an immunodeficient mouse form a tumour with a jumble of
+
+00:07:50.789 --> 00:07:56.192
+tissues: skin with keratin, brain tissue, striated and smooth muscle, lymphoid tissue.
+
+00:07:56.472 --> 00:08:01.069
+On this slide, the teratoma is twice the size of the kidney, and compresses it.
+
+00:08:01.958 --> 00:08:06.601
+A note beyond your slides: in patients, teratomas are germ cell tumours,
+
+00:08:06.601 --> 00:08:11.244
+such as ovarian dermoid cysts, and sacrococcygeal teratomas in newborns.
+
+00:08:12.190 --> 00:08:15.229
+So a teratoma is both the best proof of pluripotency, and
+
+00:08:15.229 --> 00:08:18.054
+the biggest danger of using these cells in a patient.
+
+00:08:19.586 --> 00:08:24.005
+The challenges of embryonic stem cells. Examiners love this list.
+
+00:08:24.901 --> 00:08:28.011
+One. Abnormalities in chromosome number and structure
+
+00:08:28.011 --> 00:08:31.298
+have been found in some human embryonic stem cell lines.
+
+00:08:31.783 --> 00:08:37.421
+Two. The cells must be differentiated into the appropriate cell type before clinical use.
+
+00:08:37.960 --> 00:08:40.718
+Three. Their growth must be controlled once in
+
+00:08:40.718 --> 00:08:43.417
+the patient, because of the risk of teratoma.
+
+00:08:44.337 --> 00:08:49.420
+Four. Mouse feeder cells raise a xenotransplantation problem, the transfer of cells
+
+00:08:49.420 --> 00:08:54.258
+between species, and later, they are very hard to separate from the stem cells.
+
+00:08:54.816 --> 00:09:00.138
+Five. The risk of rejection is very high, because the recipient sees foreign tissue.
+
+00:09:01.192 --> 00:09:04.798
+Teratoma and immune rejection: the classic short-answer pair.
+
+00:09:06.367 --> 00:09:07.854
+How could we avoid rejection?
+
+00:09:08.155 --> 00:09:11.809
+By making embryonic stem cells that are genetically matched to the patient.
+
+00:09:12.117 --> 00:09:13.742
+That is where cloning comes in.
+
+00:09:14.732 --> 00:09:19.333
+Cloning creates an exact genetic replica of a cell, tissue, or organism.
+
+00:09:19.600 --> 00:09:22.488
+The copy is a clone. There are three kinds.
+
+00:09:23.529 --> 00:09:26.820
+Reproductive cloning makes two identical individuals.
+
+00:09:27.140 --> 00:09:29.800
+It is very difficult, and illegal in humans.
+
+00:09:30.400 --> 00:09:33.193
+Molecular cloning is routine in biology labs.
+
+00:09:33.514 --> 00:09:38.066
+It studies what a gene does: you cut a gene out, and paste it somewhere else.
+
+00:09:38.602 --> 00:09:41.091
+Therapeutic cloning uses the same technique as
+
+00:09:41.091 --> 00:09:43.743
+reproductive cloning, but does not make a person.
+
+00:09:44.036 --> 00:09:47.239
+It aims to obtain embryonic stem cells that match a patient.
+
+00:09:48.099 --> 00:09:50.890
+Both depend on somatic cell nuclear transfer.
+
+00:09:51.200 --> 00:09:54.629
+Let's see it in the most famous experiment ever: Dolly the sheep.
+
+00:09:55.971 --> 00:10:01.473
+Step one. Take a somatic cell from sheep A: here, a mammary gland cell.
+
+00:10:01.742 --> 00:10:05.213
+A somatic cell is any body cell not involved in reproduction,
+
+00:10:05.213 --> 00:10:07.830
+and it carries the full number of chromosomes.
+
+00:10:08.342 --> 00:10:14.475
+Step two. Take an egg from sheep B, and remove its nucleus. This is enucleation.
+
+00:10:14.980 --> 00:10:18.542
+Step three. Bring the donor nucleus into the empty egg,
+
+00:10:18.542 --> 00:10:22.104
+and activate it, with an electrical pulse or chemicals.
+
+00:10:22.393 --> 00:10:23.972
+The egg begins to divide.
+
+00:10:24.820 --> 00:10:28.969
+Step four. The blastocyst is implanted into a surrogate, sheep
+
+00:10:28.969 --> 00:10:33.118
+C, who carries the pregnancy and provides no genetic material.
+
+00:10:33.602 --> 00:10:36.172
+Step five. Dolly is born.
+
+00:10:36.447 --> 00:10:40.462
+She is genetically identical to sheep A, the nucleus donor.
+
+00:10:40.733 --> 00:10:44.474
+A subtle point beyond your slide: that is her nuclear DNA.
+
+00:10:44.764 --> 00:10:47.742
+Her small mitochondrial genome came from the egg donor.
+
+00:10:48.584 --> 00:10:53.228
+Therapeutic cloning begins the same way, but the blastocyst is never implanted.
+
+00:10:53.555 --> 00:10:56.335
+We harvest its inner cell mass, and grow embryonic
+
+00:10:56.335 --> 00:10:59.282
+stem cells carrying the patient's own nuclear genome.
+
+00:10:59.590 --> 00:11:02.971
+Coaxed into neurons, heart cells, or islet cells, they can
+
+00:11:02.971 --> 00:11:06.353
+be transplanted back, with a much lower risk of rejection.
+
+00:11:07.223 --> 00:11:11.778
+But see the trade-off. The step that gives us the stem cells destroys the embryo.
+
+00:11:12.060 --> 00:11:14.609
+So the important limitation of cloned embryonic
+
+00:11:14.609 --> 00:11:17.157
+stem cells is the destruction of human embryos.
+
+00:11:18.602 --> 00:11:20.044
+Which brings us to the breakthrough.
+
+00:11:20.334 --> 00:11:22.405
+What if we could skip the embryo entirely?
+
+00:11:23.269 --> 00:11:29.005
+In 2006, Shinya Yamanaka and Kazutoshi Takahashi, at Kyoto University, took
+
+00:11:29.005 --> 00:11:34.359
+ordinary skin cells from mice, fibroblasts, and introduced four genes.
+
+00:11:34.684 --> 00:11:38.245
+That was enough to push them back to an embryonic-like
+
+00:11:38.245 --> 00:11:41.674
+state: induced pluripotent stem cells, or iPS cells.
+
+00:11:42.737 --> 00:11:50.088
+The four are Oct4, Sox2, Klf4, and c-Myc: the Yamanaka factors.
+
+00:11:50.385 --> 00:11:55.076
+They are transcription factors, proteins that switch whole gene programs on and off.
+
+00:11:55.375 --> 00:12:00.021
+Together they erase the fibroblast program, and switch on the pluripotency program.
+
+00:12:00.877 --> 00:12:07.052
+A second recipe, from Thomson's group, uses Oct4, Sox2, Nanog, and LIN28.
+
+00:12:07.323 --> 00:12:10.481
+Nanog and LIN28 increase reprogramming efficiency.
+
+00:12:11.395 --> 00:12:15.397
+Delivery improved quickly. Retroviruses in 2006,
+
+00:12:15.397 --> 00:12:20.233
+adenoviruses in 2008, and no viral factors at all in 2009.
+
+00:12:20.516 --> 00:12:24.120
+This matters, because retroviruses insert into the genome
+
+00:12:24.120 --> 00:12:27.281
+and can cause mutations, and c-Myc is an oncogene.
+
+00:12:28.306 --> 00:12:33.935
+In 2012, Yamanaka shared the Nobel Prize in Physiology or Medicine with Sir John Gurdon,
+
+00:12:33.935 --> 00:12:39.309
+who had shown, in frogs, that the nucleus of a specialised cell can be reprogrammed.
+
+00:12:40.687 --> 00:12:42.129
+Does it work as a therapy?
+
+00:12:42.394 --> 00:12:46.499
+Here is the experiment from your lecture, in a mouse model of sickle cell anaemia.
+
+00:12:47.552 --> 00:12:51.461
+One. Skin cells were taken from the tail tip of the sick mouse.
+
+00:12:51.763 --> 00:12:56.761
+Two. They were reprogrammed into iPS cells, the mutation was corrected, as the
+
+00:12:56.761 --> 00:13:01.502
+figure shows, and the cells were differentiated into haematopoietic cells.
+
+00:13:01.777 --> 00:13:05.476
+Three. They were transfused back, and the mouse recovered.
+
+00:13:06.436 --> 00:13:09.663
+The key point: rejection has a very low chance, because
+
+00:13:09.663 --> 00:13:12.479
+the genetic material came from the mouse itself.
+
+00:13:12.745 --> 00:13:16.670
+That is autologous therapy, the dream of patient-specific treatment.
+
+00:13:17.626 --> 00:13:19.386
+Another gift is disease modelling.
+
+00:13:19.720 --> 00:13:23.147
+Take skin cells from a patient with a genetic disease, make
+
+00:13:23.147 --> 00:13:26.574
+iPS cells, and differentiate them into the affected tissue.
+
+00:13:26.900 --> 00:13:31.317
+You now have the patient's disease in a dish, to study, and to test drugs on.
+
+00:13:32.311 --> 00:13:34.564
+But your lecture is honest about the pitfalls.
+
+00:13:34.847 --> 00:13:39.582
+Several difficulties must be overcome before iPS cells become a patient-specific therapy.
+
+00:13:39.872 --> 00:13:42.868
+Like embryonic cells, they can form teratomas, and
+
+00:13:42.868 --> 00:13:46.044
+reprogramming can leave genetic abnormalities behind.
+
+00:13:47.424 --> 00:13:49.358
+Let's place the story on a timeline.
+
+00:13:50.370 --> 00:13:57.134
+1981: Martin Evans, in Cambridge, first identifies embryonic stem cells, in mice.
+
+00:13:57.436 --> 00:14:00.875
+1997: Ian Wilmut and colleagues announce Dolly,
+
+00:14:00.875 --> 00:14:04.021
+the first mammal cloned from an adult cell.
+
+00:14:04.341 --> 00:14:10.023
+1998: James Thomson and John Gearhart isolate human embryonic stem cells.
+
+00:14:10.935 --> 00:14:15.986
+2001: the Bush controversy, when United States federal funding was restricted.
+
+00:14:16.266 --> 00:14:20.593
+A reminder that this science is as much about ethics and policy as about biology.
+
+00:14:20.916 --> 00:14:24.389
+2006: Yamanaka's induced stem cells.
+
+00:14:24.724 --> 00:14:28.601
+2009: restrictions eased under President Obama.
+
+00:14:29.631 --> 00:14:34.592
+2010: treatment of spinal cord injury with human embryonic stem cells.
+
+00:14:34.914 --> 00:14:37.935
+2012: treatment of blindness.
+
+00:14:38.258 --> 00:14:42.407
+2014: the first human trials with iPS cells.
+
+00:14:43.412 --> 00:14:44.898
+A note beyond your slides.
+
+00:14:45.178 --> 00:14:50.741
+In early 2026, Japan granted the world's first conditional, time-limited approvals of
+
+00:14:50.741 --> 00:14:56.043
+iPS cell products, one for Parkinson's disease, and one for severe heart failure.
+
+00:14:56.345 --> 00:14:59.863
+Your lecture asks: when does research become technology?
+
+00:15:00.152 --> 00:15:02.769
+Slowly, and with confirmatory evidence.
+
+00:15:04.099 --> 00:15:05.228
+So what is the goal?
+
+00:15:05.494 --> 00:15:09.821
+To promote cell replacement in organs that are damaged, and cannot repair themselves.
+
+00:15:10.720 --> 00:15:15.758
+The promise is wide: replacement of tissues and organs, repair of defective cells,
+
+00:15:15.758 --> 00:15:20.734
+studying differentiation, toxicity testing, understanding birth defects, studying
+
+00:15:20.734 --> 00:15:25.465
+development and gene control, and testing the therapeutic potential of drugs.
+
+00:15:25.748 --> 00:15:28.760
+Most of these are research tools, not transplants.
+
+00:15:29.754 --> 00:15:33.227
+And the obstacles. How do we find the right type of stem cell?
+
+00:15:33.560 --> 00:15:36.714
+How do we completely differentiate it into the desired cell type?
+
+00:15:37.010 --> 00:15:38.770
+How do we put it in the right place?
+
+00:15:39.101 --> 00:15:40.949
+Will it perform the desired function?
+
+00:15:41.284 --> 00:15:45.744
+And for many cell types, differentiation protocols have not even been developed.
+
+00:15:47.408 --> 00:15:50.701
+Time to test yourself. Pause the video whenever you like.
+
+00:15:51.233 --> 00:15:55.334
+Question one. Which of the following are pluripotent stem cells?
+
+00:15:55.614 --> 00:16:00.710
+A: cells that can become any adult cell type, forming an entire organism.
+
+00:16:00.990 --> 00:16:05.907
+B: cells with limited potential, forming only multiple adult cell types.
+
+00:16:06.185 --> 00:16:09.072
+C: cells without the ability for self-renewal.
+
+00:16:09.351 --> 00:16:14.262
+D: cells that can form all differentiated cell types except placenta.
+
+00:16:18.862 --> 00:16:22.550
+The answer is D. A describes a totipotent cell, B a
+
+00:16:22.550 --> 00:16:26.165
+multipotent cell, and C is not a stem cell at all.
+
+00:16:27.144 --> 00:16:32.641
+Question two. An important limitation of using cloned embryonic stem cells clinically?
+
+00:16:32.970 --> 00:16:38.152
+A: immune rejection. B: they produce a limited number of cell types.
+
+00:16:38.477 --> 00:16:41.049
+C: destruction of human embryos.
+
+00:16:41.347 --> 00:16:44.052
+D: difficult to grow in the laboratory.
+
+00:16:48.652 --> 00:16:53.974
+The answer is C. Cloned cells match the patient, so rejection is not the main problem.
+
+00:16:54.285 --> 00:16:56.180
+The destruction of the embryo is.
+
+00:16:57.198 --> 00:17:00.311
+Question three. What are the Yamanaka factors?
+
+00:17:00.581 --> 00:17:06.173
+A: Oct3/4, Sox2, Klf4, and c-Myc.
+
+00:17:06.484 --> 00:17:10.499
+B: growth factors. C: cytokines.
+
+00:17:10.828 --> 00:17:14.659
+D: Oct3/4, Sox2, and Nanog.
+
+00:17:19.259 --> 00:17:23.996
+The answer is A. D is the Thomson combination, and it is missing LIN28.
+
+00:17:25.010 --> 00:17:31.639
+Question four. Mesenchymal stem cells are examples of: A: pluripotent stem cells.
+
+00:17:31.957 --> 00:17:36.822
+B: multipotent stem cells. C: totipotent stem cells.
+
+00:17:37.120 --> 00:17:40.053
+D: induced pluripotent stem cells.
+
+00:17:44.653 --> 00:17:47.044
+The answer is B. Multipotent.
+
+00:17:48.428 --> 00:17:52.533
+Now three short answers. The sources of adult stem cells: bone
+
+00:17:52.533 --> 00:17:56.770
+marrow, placenta and umbilical cord, and mesenchymal stem cells.
+
+00:17:57.091 --> 00:18:03.713
+The sources of embryonic stem cells: IVF embryos, aborted embryos, and cloned embryos.
+
+00:18:04.241 --> 00:18:09.383
+Two challenges of embryonic stem cells: the risk of teratoma, and immune rejection.
+
+00:18:09.704 --> 00:18:13.628
+You can add chromosomal abnormalities, xenotransplantation risk from
+
+00:18:13.628 --> 00:18:17.322
+mouse feeder cells, and the need for controlled differentiation.
+
+00:18:18.380 --> 00:18:21.042
+Let me close with the whole lecture in a few sentences.
+
+00:18:21.969 --> 00:18:24.960
+A stem cell renews itself and differentiates, and
+
+00:18:24.960 --> 00:18:28.013
+the balance between the two is tissue homeostasis.
+
+00:18:28.305 --> 00:18:31.707
+Potency narrows from totipotent, to pluripotent,
+
+00:18:31.707 --> 00:18:34.755
+to multipotent, oligopotent, and unipotent.
+
+00:18:35.364 --> 00:18:38.695
+Embryonic stem cells are plentiful and pluripotent, but
+
+00:18:38.695 --> 00:18:41.904
+carry rejection, ethical concerns, and teratoma risk.
+
+00:18:42.220 --> 00:18:45.270
+Adult stem cells avoid rejection and ethical problems,
+
+00:18:45.270 --> 00:18:48.038
+but are few, and limited in what they can become.
+
+00:18:48.545 --> 00:18:53.236
+Nuclear transfer can make patient-matched embryonic cells, but destroys an embryo.
+
+00:18:53.509 --> 00:18:58.365
+iPS cells are made by reprogramming with Oct4, Sox2,
+
+00:18:58.365 --> 00:19:02.755
+Klf4, and c-Myc: pluripotency, without embryos.
+
+00:19:03.626 --> 00:19:07.144
+And the goal of it all: to replace what the body cannot repair.
+
+00:19:08.186 --> 00:19:09.630
+Thank you for studying with me.
+
+00:19:09.952 --> 00:19:14.283
+Go back to your slides now, and you will see every page in a new light. Good luck.

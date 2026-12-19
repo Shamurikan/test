@@ -1,0 +1,176 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Luminate Cell Atlas — Lecture 5</title>
+<style>
+@font-face{font-family:'Newsreader';font-weight:400;font-style:normal;src:url(fonts/newsreader-latin-400-normal.woff2)}
+@font-face{font-family:'Newsreader';font-weight:500;font-style:normal;src:url(fonts/newsreader-latin-500-normal.woff2)}
+@font-face{font-family:'Newsreader';font-weight:400;font-style:italic;src:url(fonts/newsreader-latin-400-italic.woff2)}
+@font-face{font-family:'Source Sans 3';font-weight:400;src:url(fonts/source-sans-3-latin-400-normal.woff2)}
+@font-face{font-family:'Source Sans 3';font-weight:600;src:url(fonts/source-sans-3-latin-600-normal.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#0a0407;color:#F4ECE6;font-family:'Source Sans 3',sans-serif}
+#stage{position:relative;width:1920px;height:1080px;overflow:hidden;background:#0a0407}
+#gl{position:absolute;left:0;top:0;width:1920px;height:1080px}
+#dip{position:absolute;inset:0;background:#0a0407;opacity:1;pointer-events:none}
+.scrimL{position:absolute;left:0;top:0;width:620px;height:1080px;background:linear-gradient(90deg,rgba(10,4,7,.78),rgba(10,4,7,.42) 55%,rgba(10,4,7,0))}
+.scrimR{position:absolute;right:0;top:0;width:760px;height:1080px;background:linear-gradient(270deg,rgba(10,4,7,.8),rgba(10,4,7,.46) 58%,rgba(10,4,7,0))}
+.scrimB{position:absolute;left:0;bottom:0;width:1920px;height:260px;background:linear-gradient(0deg,rgba(10,4,7,.7),rgba(10,4,7,0))}
+.scrimT{position:absolute;left:0;top:0;width:1920px;height:170px;background:linear-gradient(180deg,rgba(10,4,7,.7),rgba(10,4,7,0))}
+#top{position:absolute;left:48px;top:30px;right:48px;height:60px;display:flex;align-items:center}
+#brand{display:flex;align-items:center;gap:16px;font-family:'Newsreader',serif;font-size:36px;font-weight:500;letter-spacing:-.005em}
+#brand svg{width:44px;height:44px}
+#brand small{font-family:'Source Sans 3';font-size:15px;letter-spacing:.2em;text-transform:uppercase;color:#C9B2A6;margin-left:4px;margin-top:6px;font-weight:600}
+#sep{width:1px;height:36px;background:rgba(244,236,230,.25);margin:0 30px}
+#tabs{display:flex;gap:30px;font-size:21px;font-weight:600;color:#9d8a83}
+#tabs span{position:relative;padding:8px 0}
+#tabs span.on{color:#F4ECE6}
+#tabs span.on:after{content:'';position:absolute;left:0;right:0;bottom:-6px;height:2px;background:#F2B69A}
+#left{position:absolute;left:62px;top:250px;width:330px}
+#left .back{font-size:19px;color:#E8DDD6;display:flex;gap:16px;align-items:center;margin-bottom:46px;font-weight:600}
+#left .back i{font-style:normal;opacity:.8}
+#left .grp{margin-bottom:36px}
+#left .gh{font-size:14px;letter-spacing:.17em;text-transform:uppercase;color:#C9A998;font-weight:600;margin-bottom:14px;display:flex;justify-content:space-between;width:300px}
+#left .it{font-family:'Newsreader',serif;font-size:27px;line-height:1.15;color:#E9DDD5;margin-bottom:15px;width:290px;transition:none}
+#left .it.on{color:#F2B69A}
+#right{position:absolute;left:1496px;top:0;width:376px;height:1080px}
+#rp{position:absolute;left:0;top:285px;width:376px}
+#rp .eye{font-size:15px;letter-spacing:.17em;text-transform:uppercase;color:#D2AF9E;font-weight:600;margin-bottom:12px}
+#rp h1{font-family:'Newsreader',serif;font-weight:400;font-size:62px;line-height:1.02;letter-spacing:-.018em;margin-bottom:22px}
+#rp .body{font-size:23px;line-height:1.52;color:#EBDFD7}
+#rp .body b{color:#F2B69A;font-weight:600}
+#rp .body ul{list-style:none;margin-top:6px}
+#rp .body li{position:relative;padding-left:20px;margin-bottom:7px}
+#rp .body li:before{content:'';position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:#F2B69A}
+#rp .lnk{margin-top:26px;font-size:21px;color:#F2B69A;font-weight:600;display:flex;gap:12px;align-items:center}
+#rp .opt{display:flex;gap:14px;margin-bottom:10px;font-size:22px;line-height:1.35;padding:9px 14px;border-radius:12px;border:1px solid rgba(244,236,230,.14);background:rgba(244,236,230,.04)}
+#rp .opt b{font-family:'Newsreader',serif;font-size:26px;color:#F2B69A;width:22px;flex:none}
+#rp .opt.ok{border-color:#8ACB9A;background:rgba(138,203,154,.16)}
+#rp .opt.dim{opacity:.38}
+#scale{position:absolute;right:74px;bottom:140px;width:150px;text-align:right}
+#scale .t{font-size:15px;font-weight:600;letter-spacing:.04em;color:#F4ECE6;display:flex;justify-content:space-between;margin-bottom:8px}
+#scale .t i{font-style:normal;color:#C9B2A6}
+#scale .b{height:9px;border:2px solid #F4ECE6;border-top:none;margin-left:auto;transition:none}
+#zoom{position:absolute;right:48px;bottom:44px;display:flex;gap:2px;background:rgba(244,236,230,.09);border-radius:30px;padding:6px 8px;align-items:center}
+#zoom span{width:46px;height:46px;display:flex;align-items:center;justify-content:center;font-size:30px;color:#F4ECE6}
+#lab{position:absolute;inset:0;pointer-events:none}
+#lab svg{position:absolute;inset:0;width:1920px;height:1080px}
+.l3{position:absolute;font-family:'Newsreader',serif;font-size:27px;line-height:1.08;color:#fff;white-space:nowrap;text-shadow:0 2px 14px rgba(0,0,0,.75)}
+.l3 small{display:block;font-family:'Source Sans 3';font-size:16px;letter-spacing:.07em;color:#E4CFC3;margin-top:5px;text-transform:uppercase;font-weight:600}
+#cc{position:absolute;left:430px;width:1020px;bottom:46px;text-align:center;pointer-events:none}
+#cc span{font-family:'Newsreader',serif;font-style:italic;font-size:33px;line-height:1.25;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.9),0 0 3px rgba(0,0,0,.8)}
+#prog{position:absolute;left:0;bottom:0;height:3px;background:#F2B69A;opacity:.8}
+#flash{position:absolute;inset:0;pointer-events:none;background:#fff;opacity:0}
+</style></head><body>
+<div id="stage"><canvas id="gl" width="1920" height="1080"></canvas>
+<div class="scrimL"></div><div class="scrimR"></div><div class="scrimB"></div><div class="scrimT"></div>
+<div id="lab"><svg id="labsvg" viewBox="0 0 1920 1080"></svg></div>
+<div id="top"><div id="brand"><svg viewBox="0 0 44 44" fill="none" stroke="#F2B69A" stroke-width="2"><circle cx="22" cy="22" r="19"/><path d="M8 30C14 12 30 8 38 14M6 22C12 8 34 8 38 22M10 36C16 24 32 22 36 28" stroke-linecap="round"/></svg><span>Luminate</span><small>Cell Atlas</small></div><div id="sep"></div><div id="tabs"></div></div>
+<aside id="left"></aside>
+<aside id="right"><div id="rp"></div></aside>
+<div id="scale"><div class="t"><span id="sc1"></span><i id="sc2"></i></div><div class="b" id="scb" style="width:60px"></div></div>
+<div id="zoom"><span>−</span><span>+</span><span style="font-size:24px">⟲</span></div>
+<div id="cc"><span id="cap" style="opacity:0"></span></div><div id="prog"></div><div id="dip"></div><div id="flash"></div></div>
+<script type="importmap">{"imports":{"three":"./three.module.js"}}</script>
+<script type="module">
+import {THREE,initTex,clamp,prog,sm,V,loadImgs} from './kit.js';
+import {EffectComposer} from './addons/EffectComposer.js';
+import {RenderPass} from './addons/RenderPass.js';
+import {UnrealBloomPass} from './addons/UnrealBloomPass.js';
+import {OutputPass} from './addons/OutputPass.js';
+import {ShaderPass} from './addons/ShaderPass.js';
+import {RoomEnvironment} from './addons/RoomEnvironment.js';
+import {SCENES,TABS,PRELOAD} from './scenes2.js';
+const W=1920,H=1080;const S=parseFloat(new URLSearchParams(location.search).get('s')||'1');
+const TL=await (await fetch('timeline.json')).json();
+await document.fonts.load('62px Newsreader');await document.fonts.load('italic 33px Newsreader');await document.fonts.load('600 20px "Source Sans 3"');await document.fonts.load('400 20px "Source Sans 3"');
+initTex();await loadImgs(PRELOAD);
+const canvas=document.getElementById('gl');
+const r=new THREE.WebGLRenderer({canvas,antialias:false,alpha:false,preserveDrawingBuffer:true,powerPreference:'high-performance'});
+r.setSize(W*S,H*S,false);r.setPixelRatio(1);r.toneMapping=THREE.ACESFilmicToneMapping;r.toneMappingExposure=1.05;r.localClippingEnabled=true;
+const scene=new THREE.Scene();
+const pm=new THREE.PMREMGenerator(r);scene.environment=pm.fromScene(new RoomEnvironment(),.04).texture;scene.environmentIntensity=.55;
+const cam=new THREE.PerspectiveCamera(32,W/H,.05,300);cam.position.set(0,0,12);
+// lights: warm key, teal rim, soft fill
+const key=new THREE.DirectionalLight('#ffd3b0',2.2);key.position.set(4,6,8);scene.add(key);
+const rim=new THREE.DirectionalLight('#56c8d8',1.6);rim.position.set(-7,2,-5);scene.add(rim);
+const rim2=new THREE.DirectionalLight('#ff7a8a',.9);rim2.position.set(6,-4,-4);scene.add(rim2);
+scene.add(new THREE.HemisphereLight('#a77a8a','#1a0810',.5));
+// post
+const rt=new THREE.WebGLRenderTarget(W*S,H*S,{type:THREE.HalfFloatType,samples:4});
+const comp=new EffectComposer(r,rt);comp.setPixelRatio(1);comp.setSize(W*S,H*S);
+comp.addPass(new RenderPass(scene,cam));
+const bloom=new UnrealBloomPass(new THREE.Vector2(W*S,H*S),.5,.7,.86);comp.addPass(bloom);
+comp.addPass(new OutputPass());
+const grade=new ShaderPass({uniforms:{tDiffuse:{value:null},time:{value:0},vig:{value:.38}},vertexShader:`varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
+ fragmentShader:`uniform sampler2D tDiffuse;uniform float time;uniform float vig;varying vec2 vUv;
+ float h(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453);}
+ void main(){vec2 c=vUv-.5;float d=dot(c,c);vec2 o=c*d*.0035;
+  vec3 col=vec3(texture2D(tDiffuse,vUv+o).r,texture2D(tDiffuse,vUv).g,texture2D(tDiffuse,vUv-o).b);
+  col*=1.-vig*smoothstep(.12,.62,d*2.1);
+  col+= (h(vUv*vec2(1920.,1080.)+time)-.5)*.022;
+  col=mix(col,col*vec3(1.04,.97,.96),.5);
+  gl_FragColor=vec4(col,1.);}`});comp.addPass(grade);
+// scene backdrop (per scene gradient)
+const root=new THREE.Group();scene.add(root);
+const ctx={THREE,cam,scene,r,key,rim};
+const built={};
+function ensure(i){if(built[i])return built[i];const d=SCENES[i];const g=new THREE.Group();g.visible=false;root.add(g);const o=d.build({...ctx,g,tl:TL.scenes[i]});built[i]={d,g,o,bg:null};return built[i];}
+// UI
+const $=id=>document.getElementById(id);
+const tabsEl=$('tabs');TABS.forEach(t=>{const s=document.createElement('span');s.textContent=t;tabsEl.appendChild(s);});
+const left=$('left'),rp=$('rp'),svg=$('labsvg'),labDiv=$('lab');
+const pool=[];function lab(i){if(pool[i])return pool[i];const el=document.createElement('div');el.className='l3';labDiv.appendChild(el);const ln=document.createElementNS('http://www.w3.org/2000/svg','line');ln.setAttribute('stroke','#F4ECE6');ln.setAttribute('stroke-width','1.5');svg.appendChild(ln);const dot=document.createElementNS('http://www.w3.org/2000/svg','circle');dot.setAttribute('r','4');dot.setAttribute('fill','#F4ECE6');svg.appendChild(dot);return pool[i]={el,ln,dot,txt:''};}
+const arrow='<svg width="22" height="14" viewBox="0 0 22 14" fill="none" stroke="#F2B69A" stroke-width="2"><path d="M1 7h19M14 1l6 6-6 6"/></svg>';
+let uiKey='';
+function setUI(b,tabIdx){
+ const k=b.key;if(k===uiKey)return;uiKey=k;
+ left.innerHTML=`<div class="back"><i>‹</i> Atlas <span style="opacity:.55;font-weight:400">${b.crumb||''}</span></div>`+(b.groups||[]).map(g=>`<div class="grp"><div class="gh"><span>${g.h}</span><span>⌃</span></div>${g.items.map(x=>`<div class="it${x===b.act?' on':''}">${x}</div>`).join('')}</div>`).join('');
+ rp.innerHTML=`<div class="eye">${b.eye||''}</div><h1${b.small?' style="font-size:40px;line-height:1.08;margin-bottom:18px"':''}>${b.title||''}</h1><div class="body">${b.body||''}</div>${b.link?`<div class="lnk"><span>${b.link}</span>${arrow}</div>`:''}`;
+ [...tabsEl.children].forEach((s,i)=>s.className=i===tabIdx?'on':'');
+ $('sc1').textContent=b.sc?b.sc[0]:'';$('sc2').textContent=b.sc?b.sc[1]:'';$('scb').style.width=(b.sc?b.sc[2]:60)+'px';
+}
+const _v=new THREE.Vector3();
+function proj(p){_v.copy(p).project(cam);return [(_v.x*.5+.5)*W,(-_v.y*.5+.5)*H,_v.z];}
+// captions
+const pages=[];
+for(const c of TL.chunks){const L=c.cap.length,n=Math.max(1,Math.ceil(L/90)),words=c.cap.split(' ');let parts=[];
+ if(n===1)parts=[c.cap];else{let cur='',used=0;for(const w of words){const nx=(cur+' '+w).trim();const tgt=L*(parts.length+1)/n;
+  if(parts.length<n-1&&used+nx.length>tgt&&cur){if(Math.abs(used+cur.length-tgt)<Math.abs(used+nx.length-tgt)){parts.push(cur);used+=cur.length+1;cur=w;}else{parts.push(nx);used+=nx.length+1;cur='';}}else cur=nx;}if(cur)parts.push(cur);}
+ const tot=parts.reduce((a,p)=>a+p.length,0);let t=c.t0;for(const p of parts){const d=(c.t1-c.t0)*p.length/tot;pages.push({t0:t,t1:t+d,text:p});t+=d;}}
+const cap=$('cap');
+let cur=-1;
+window.renderAt=function(T){
+ const idx=Math.max(0,TL.scenes.findIndex(s=>T>=s.t0&&T<s.t1));
+ const B=ensure(idx);const tl=TL.scenes[idx];const t=T-tl.t0,dur=tl.t1-tl.t0;
+ if(cur!==idx){if(cur>=0)built[cur].g.visible=false;B.g.visible=true;cur=idx;}
+ const L=tl.lines.map(x=>x[0]),E=tl.lines.map(x=>x[1]);const c={L,E,dur,T,t,fr:(i,f)=>L[i]+(E[i]-L[i])*f};
+ // backdrop + fog
+ const bg=B.d.bg||['#1b0a12','#2b0f1a','#12060b'];
+ if(!B.bgtex){B.bgtex=bgTex(bg);}
+ scene.background=B.bgtex;scene.fog=new THREE.FogExp2(new THREE.Color(B.d.fog||bg[2]),B.d.fogD??.045);
+ B.o.update(t,c);
+ comp.render();
+ grade.uniforms.time.value=(T*37)%100;
+ // beats
+ const bs=B.o.beats(c);let bi=0;for(let i=0;i<bs.length;i++){if(t>=bs[i].t)bi=i;}
+ const b=bs[bi];b.key=idx+'_'+bi;setUI(b,B.d.tab);
+ const be=bi+1<bs.length?bs[bi+1].t:dur;
+ const o=Math.min(clamp((t-b.t)/.55),clamp((be-t)/.3));
+ rp.style.opacity=o.toFixed(3);rp.style.transform=`translateY(${((1-clamp((t-b.t)/.55))*14).toFixed(1)}px)`;
+ left.style.opacity=Math.min(clamp((t-.3)/.6),clamp((dur-t)/.4)).toFixed(3);
+ // 3D labels
+ const ls=B.o.labels?B.o.labels(c):[];let used=0;
+ for(const l of ls){if(l.a<=.01)continue;const e=lab(used++);const [x,y,z]=proj(l.pos);const tx=x+(l.dx??60),ty=y+(l.dy??-50);
+  if(e.txt!==l.text){e.el.innerHTML=l.text;e.txt=l.text;}
+  e.el.style.display='block';e.el.style.opacity=l.a.toFixed(3);e.el.style.left=(l.dx<0?tx-e.el.offsetWidth-8:tx+8)+'px';e.el.style.top=(ty-14)+'px';
+  e.ln.setAttribute('x1',x);e.ln.setAttribute('y1',y);e.ln.setAttribute('x2',tx);e.ln.setAttribute('y2',ty);e.ln.style.opacity=(l.a*.8).toFixed(3);e.ln.style.display='block';
+  e.dot.setAttribute('cx',x);e.dot.setAttribute('cy',y);e.dot.style.opacity=l.a.toFixed(3);e.dot.style.display='block';}
+ for(let i=used;i<pool.length;i++){pool[i].el.style.display='none';pool[i].ln.style.display='none';pool[i].dot.style.display='none';}
+ // dip
+ const f=Math.min(clamp(t/(idx===0?1.6:.7)),clamp((dur-t)/.7));$('dip').style.opacity=(1-f*f*(3-2*f)).toFixed(3);
+ const pg=pages.find(p=>T>=p.t0&&T<p.t1+.05);
+ if(pg){cap.textContent=pg.text;cap.style.opacity=Math.min(clamp((T-pg.t0)/.12),clamp((pg.t1+.05-T)/.12)).toFixed(2);}else cap.style.opacity=0;
+ $('prog').style.width=(T/TL.total*1920)+'px';
+};
+function bgTex(bg){const t=new THREE.CanvasTexture((()=>{const c=document.createElement('canvas');c.width=64;c.height=256;const g=c.getContext('2d');
+ const gr=g.createRadialGradient(32,110,4,32,128,200);gr.addColorStop(0,bg[1]);gr.addColorStop(.55,bg[0]);gr.addColorStop(1,bg[2]);g.fillStyle=gr;g.fillRect(0,0,64,256);return c;})());t.colorSpace=THREE.SRGBColorSpace;return t;}
+window.TL=TL;window.cam=cam;window.__scene=scene;window.__r=r;window.ready=true;
+</script></body></html>

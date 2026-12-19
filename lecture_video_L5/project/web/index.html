@@ -1,0 +1,90 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Lecture 5 — Pluripotent Stem Cells</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#101A28;font-family:'Inter','Inter Display',sans-serif;color:#F3F6FA}
+#stage{position:relative;width:1920px;height:1080px;background:radial-gradient(ellipse at 30% 20%,#1d3249 0%,#101A28 58%,#0b121c 100%);overflow:hidden}
+#gl{position:absolute;left:0;top:0;width:1920px;height:1080px}
+.scene{position:absolute;left:0;top:0;width:1920px;height:1080px}
+.scene svg.ov{position:absolute;left:0;top:0;width:1920px;height:1080px;pointer-events:none}
+.abs{position:absolute}
+.kicker{font-size:26px;letter-spacing:.18em;text-transform:uppercase;color:#57C7D9;font-weight:600}
+.h1{font-family:'Inter Display','Inter';font-weight:700;font-size:92px;line-height:1.04;letter-spacing:-.02em}
+.h2{font-family:'Inter Display','Inter';font-weight:700;font-size:56px;line-height:1.08;letter-spacing:-.015em}
+.h3{font-weight:650;font-size:38px;line-height:1.15}
+.p{font-size:32px;line-height:1.35;color:#D7E0EA}
+.mute{color:#A9B7C7}
+.card{position:absolute;background:rgba(25,40,58,.82);border:1.5px solid rgba(87,199,217,.28);border-radius:20px;padding:22px 28px;box-shadow:0 10px 40px rgba(0,0,0,.35)}
+.chip{position:absolute;display:inline-block;padding:10px 22px;border-radius:999px;background:rgba(87,199,217,.14);border:1.5px solid rgba(87,199,217,.55);font-size:28px;font-weight:600;white-space:nowrap}
+.lbl{position:absolute;padding:8px 16px;border-radius:12px;background:rgba(16,26,40,.88);border:1.5px solid var(--c,#57C7D9);font-size:27px;font-weight:600;white-space:nowrap;line-height:1.2}
+.lbl small{display:block;font-weight:400;font-size:22px;color:#A9B7C7}
+.cc{position:absolute;left:0;width:1920px;bottom:46px;display:flex;justify-content:center;pointer-events:none}
+.cc span{background:rgba(8,13,20,.78);padding:10px 26px;border-radius:12px;font-size:34px;line-height:1.28;max-width:1500px;text-align:center;font-weight:500;color:#fff}
+.tag{position:absolute;left:56px;top:38px;font-size:22px;letter-spacing:.14em;text-transform:uppercase;color:#A9B7C7;font-weight:600}
+.tag b{color:#57C7D9;font-weight:700}
+.bar{position:absolute;left:0;bottom:0;height:5px;background:#57C7D9;opacity:.85}
+.good{color:#83C79A}.bad{color:#F08A78}.gold{color:#E8C477}.vio{color:#A99BEA}.cy{color:#57C7D9}
+.endo{color:#E8C477}.meso{color:#F08A78}.ecto{color:#A99BEA}
+.num{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:#57C7D9;color:#0b121c;font-weight:800;font-size:30px;margin-right:18px;flex:none}
+img.fig{position:absolute;object-fit:cover;border-radius:14px;border:2px solid rgba(255,255,255,.18)}
+</style></head><body>
+<div id="stage"><canvas id="gl" width="1920" height="1080"></canvas><div id="scenes"></div>
+<div class="tag" id="tag"></div><div class="cc"><span id="cap" style="opacity:0"></span></div><div class="bar" id="bar"></div></div>
+<script type="module">
+import {THREE,GL,initGL,h,vis,clamp,setFade,makeCell,TK,W,H} from './lib.js';
+import {SCENES} from './scenes.js';
+const TL=await (await fetch('timeline.json')).json();
+initGL(document.getElementById('gl'));
+const {scene,cam,r}=GL;
+scene.add(new THREE.AmbientLight(0xffffff,1));
+// ambient floating cells (shared background)
+const amb=new THREE.Group();scene.add(amb);
+let s=11;const rnd=()=>{s=(s*9301+49297)%233280;return s/233280;};
+const ambCells=[];
+for(let i=0;i<46;i++){const c=makeCell({r:.35+rnd()*.7,color:[TK.cyan,TK.violet,'#7FB8D8'][i%3],nucCol:TK.gold,nuc:.38,org:3,seed:i+1,op:.28});
+  c.position.set((rnd()-.5)*26,(rnd()-.5)*15,-6-rnd()*14);c.userData.ph=[rnd()*6.28,rnd()*6.28,.1+rnd()*.25];amb.add(c);ambCells.push(c);}
+GL.amb=amb;window.__cam=cam;
+const root=document.getElementById('scenes');
+const objs=SCENES.map((d,i)=>{
+  const el=h(root,'div','scene');el.style.display='none';
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('class','ov');svg.setAttribute('viewBox','0 0 1920 1080');el.appendChild(svg);
+  const g=new THREE.Group();scene.add(g);g.visible=false;
+  const tl=TL.scenes[i];
+  const upd=d.build({el,svg,g,GL,tl});
+  return {d,el,g,upd,tl};
+});
+// caption pages
+const pages=[];
+for(const c of TL.chunks){
+  const words=c.cap.split(' ');const L=c.cap.length;const n=Math.max(1,Math.ceil(L/90));const parts=[];
+  if(n===1)parts.push(c.cap);else{let cur='',used=0;
+    for(const w of words){const nx=(cur+' '+w).trim();const tgt=L*(parts.length+1)/n;
+      if(parts.length<n-1 && used+nx.length>tgt && cur){
+        if(Math.abs(used+cur.length-tgt)<Math.abs(used+nx.length-tgt)){parts.push(cur);used+=cur.length+1;cur=w;}else{parts.push(nx);used+=nx.length+1;cur='';}
+      } else cur=nx; }
+    if(cur)parts.push(cur);}
+  const tot=parts.reduce((a,p)=>a+p.length,0);let t=c.t0;
+  for(const p of parts){const d=(c.t1-c.t0)*p.length/tot;pages.push({t0:t,t1:t+d,text:p});t+=d;}
+}
+window.CAPS=pages;
+const cap=document.getElementById('cap'),tag=document.getElementById('tag'),bar=document.getElementById('bar');
+window.renderAt=function(T){
+  const idx=Math.max(0,TL.scenes.findIndex((s,i)=>T>=s.t0&&T<s.t1));
+  const o=objs[idx];const tl=o.tl;const t=T-tl.t0,dur=tl.t1-tl.t0;
+  objs.forEach((x,i)=>{const on=i===idx;x.el.style.display=on?'block':'none';x.g.visible=on;});
+  const f=Math.min(clamp(t/.5),clamp((dur-t)/.5));
+  o.el.style.opacity=f.toFixed(3);
+  const bgk=(o.d.opts.bg??0)*f;
+  amb.visible=bgk>0.01;
+  ambCells.forEach(c=>{const p=c.userData.ph;c.position.x+=0;c.rotation.y=T*p[2];c.rotation.x=T*p[2]*.6;
+    c.position.y+=Math.sin(T*.3+p[0])*.0025;setFade(c,bgk*.5*(o.d.opts.bgmul??1));c.visible=bgk>0.01;});
+  cam.position.set(0,0,14);cam.lookAt(0,0,0);cam.fov=35;cam.updateProjectionMatrix();
+  const L=tl.lines.map(x=>x[0]),E=tl.lines.map(x=>x[1]);
+  o.upd(t,{L,E,dur,T,f});
+  r.render(scene,cam);
+  const pg=pages.find(p=>T>=p.t0&&T<p.t1+0.05);
+  if(pg){cap.textContent=pg.text;cap.style.opacity=Math.min(clamp((T-pg.t0)/.12),clamp((pg.t1+.05-T)/.12)).toFixed(2);}else cap.style.opacity=0;
+  tag.innerHTML=T<8?'':`<b>${tl.chapter}</b> &nbsp;·&nbsp; ${tl.title}`;
+  bar.style.width=(T/TL.total*1920)+'px';
+};
+window.TL=TL;window.ready=true;
+</script></body></html>

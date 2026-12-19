@@ -1,0 +1,192 @@
+[
+ {
+  "scene": "s01",
+  "chapter": "Welcome",
+  "title": "Introduction to Pluripotent Stem Cells",
+  "start": 0.0,
+  "end": 25.431,
+  "lecture_pages": "1",
+  "visual": "Title / road map",
+  "narration_lines": 3
+ },
+ {
+  "scene": "s02",
+  "chapter": "Welcome",
+  "title": "Road map",
+  "start": 25.431,
+  "end": 58.179,
+  "lecture_pages": "2",
+  "visual": "Title / road map",
+  "narration_lines": 4
+ },
+ {
+  "scene": "s03",
+  "chapter": "1. What is a stem cell?",
+  "title": "Two defining powers",
+  "start": 58.179,
+  "end": 112.351,
+  "lecture_pages": "3",
+  "visual": "Glossy 3D cell dividing (self-renewal) and giving rise to endoderm / mesoderm / ectoderm cells, labelled",
+  "narration_lines": 6
+ },
+ {
+  "scene": "s04",
+  "chapter": "1. What is a stem cell?",
+  "title": "Signals and tissue homeostasis",
+  "start": 112.351,
+  "end": 158.122,
+  "lecture_pages": "3",
+  "visual": "Membrane receptors + 3D seesaw: self-renewal vs differentiation",
+  "narration_lines": 5
+ },
+ {
+  "scene": "s05",
+  "chapter": "2. Where are stem cells found?",
+  "title": "Locations in the body",
+  "start": 158.122,
+  "end": 199.298,
+  "lecture_pages": "3",
+  "visual": "Holographic body with niche points; bone-marrow micro-scene",
+  "narration_lines": 4
+ },
+ {
+  "scene": "s06",
+  "chapter": "3. Classification by potency",
+  "title": "Totipotent and pluripotent cells",
+  "start": 199.298,
+  "end": 266.242,
+  "lecture_pages": "3",
+  "visual": "Zygote → morula → blastocyst cutaway (trophoblast, blastocoel, ICM)",
+  "narration_lines": 6
+ },
+ {
+  "scene": "s07",
+  "chapter": "3. Classification by potency",
+  "title": "Multipotent, oligopotent, unipotent",
+  "start": 266.242,
+  "end": 310.389,
+  "lecture_pages": "3",
+  "visual": "Potency tree of 3D cells (toti/pluri/multi/oligo/unipotent)",
+  "narration_lines": 5
+ },
+ {
+  "scene": "s08",
+  "chapter": "4. Classification by source",
+  "title": "Embryonic, adult, induced",
+  "start": 310.389,
+  "end": 369.369,
+  "lecture_pages": "3",
+  "visual": "Three pedestals: embryo, fetal/adult tissue, reprogrammed cells",
+  "narration_lines": 4
+ },
+ {
+  "scene": "s09",
+  "chapter": "5. Isolating pluripotent stem cells",
+  "title": "Generating embryonic stem cell lines",
+  "start": 369.369,
+  "end": 432.634,
+  "lecture_pages": "8",
+  "visual": "ICM → culture dish with feeder layer → replating",
+  "narration_lines": 5
+ },
+ {
+  "scene": "s10",
+  "chapter": "5. Isolating pluripotent stem cells",
+  "title": "Proving pluripotency",
+  "start": 432.634,
+  "end": 498.886,
+  "lecture_pages": "7",
+  "visual": "Lecture micrographs as glowing plates + 3D teratoma",
+  "narration_lines": 6
+ },
+ {
+  "scene": "s11",
+  "chapter": "5. Isolating pluripotent stem cells",
+  "title": "Challenges of embryonic stem cells",
+  "start": 498.886,
+  "end": 545.667,
+  "lecture_pages": "8",
+  "visual": "Five challenge vignettes (3D)",
+  "narration_lines": 7
+ },
+ {
+  "scene": "s12",
+  "chapter": "5. Isolating pluripotent stem cells",
+  "title": "Cloning: three meanings",
+  "start": 545.667,
+  "end": 595.271,
+  "lecture_pages": "5",
+  "visual": "Three cloning stations (molecular, reproductive, therapeutic)",
+  "narration_lines": 6
+ },
+ {
+  "scene": "s13",
+  "chapter": "5. Isolating pluripotent stem cells",
+  "title": "Somatic cell nuclear transfer",
+  "start": 595.271,
+  "end": 677.902,
+  "lecture_pages": "5",
+  "visual": "SCNT sequence: enucleation, transfer, blastocyst, Dolly",
+  "narration_lines": 7
+ },
+ {
+  "scene": "s14",
+  "chapter": "6. Induced pluripotent stem cells",
+  "title": "The Yamanaka factors",
+  "start": 677.902,
+  "end": 759.987,
+  "lecture_pages": "6",
+  "visual": "Fibroblast reprogrammed by 4 factors into iPS colony; Nobel medal",
+  "narration_lines": 6
+ },
+ {
+  "scene": "s15",
+  "chapter": "6. Induced pluripotent stem cells",
+  "title": "From mouse to medicine",
+  "start": 759.987,
+  "end": 826.724,
+  "lecture_pages": "6",
+  "visual": "Mouse sickle-cell correction, healthy vs sickle RBCs, neuron disease modelling",
+  "narration_lines": 5
+ },
+ {
+  "scene": "s16",
+  "chapter": "7. History and promise",
+  "title": "Timeline 1981 to 2014",
+  "start": 826.724,
+  "end": 903.399,
+  "lecture_pages": "4",
+  "visual": "Curved timeline path with 10 events 1981–2026",
+  "narration_lines": 5
+ },
+ {
+  "scene": "s17",
+  "chapter": "7. History and promise",
+  "title": "Promise and obstacles",
+  "start": 903.399,
+  "end": 946.708,
+  "lecture_pages": "9",
+  "visual": "Hex tissue sheet being repaired; four obstacle labels",
+  "narration_lines": 3
+ },
+ {
+  "scene": "s18",
+  "chapter": "8. Test yourself",
+  "title": "Four multiple choice questions",
+  "start": 946.708,
+  "end": 1067.728,
+  "lecture_pages": "12",
+  "visual": "Four MCQ hero models, option panel, correct answer highlighted",
+  "narration_lines": 9
+ },
+ {
+  "scene": "s19",
+  "chapter": "8. Test yourself",
+  "title": "Short answers and recap",
+  "start": 1067.728,
+  "end": 1157.353,
+  "lecture_pages": "13",
+  "visual": "Orbiting motifs recap",
+  "narration_lines": 8
+ }
+]

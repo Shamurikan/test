@@ -1,0 +1,1802 @@
+[
+ {
+  "id": 0,
+  "scene": "s01",
+  "si": 0,
+  "line": 0,
+  "text": "Hello, and welcome. Today we explore one of the most exciting ideas in medicine: pluripotent stem cells.",
+  "gap": "line"
+ },
+ {
+  "id": 1,
+  "scene": "s01",
+  "si": 0,
+  "line": 1,
+  "text": "If this is your first encounter with the topic, don't worry.",
+  "gap": "in"
+ },
+ {
+  "id": 2,
+  "scene": "s01",
+  "si": 0,
+  "line": 1,
+  "text": "We will start from the very beginning, and build, one step at a time, until you can explain this lecture to someone else.",
+  "gap": "para"
+ },
+ {
+  "id": 3,
+  "scene": "s01",
+  "si": 0,
+  "line": 2,
+  "text": "Think of it as a ward round.",
+  "gap": "in"
+ },
+ {
+  "id": 4,
+  "scene": "s01",
+  "si": 0,
+  "line": 2,
+  "text": "At every idea, I will stop and tell you why it matters for a patient.",
+  "gap": "scene"
+ },
+ {
+  "id": 5,
+  "scene": "s02",
+  "si": 1,
+  "line": 0,
+  "text": "Here is our road map.",
+  "gap": "in"
+ },
+ {
+  "id": 6,
+  "scene": "s02",
+  "si": 1,
+  "line": 0,
+  "text": "First, what a stem cell is, and what it does in the body.",
+  "gap": "in"
+ },
+ {
+  "id": 7,
+  "scene": "s02",
+  "si": 1,
+  "line": 0,
+  "text": "Second, where we find stem cells.",
+  "gap": "line"
+ },
+ {
+  "id": 8,
+  "scene": "s02",
+  "si": 1,
+  "line": 1,
+  "text": "Third, how we classify them: by potency, and by source.",
+  "gap": "in"
+ },
+ {
+  "id": 9,
+  "scene": "s02",
+  "si": 1,
+  "line": 1,
+  "text": "Embryonic, adult, and induced pluripotent.",
+  "gap": "line"
+ },
+ {
+  "id": 10,
+  "scene": "s02",
+  "si": 1,
+  "line": 2,
+  "text": "Fourth, how pluripotent stem cells are isolated, including cloning.",
+  "gap": "in"
+ },
+ {
+  "id": 11,
+  "scene": "s02",
+  "si": 1,
+  "line": 2,
+  "text": "And finally, the promise of this technology, and the obstacles in its way.",
+  "gap": "para"
+ },
+ {
+  "id": 12,
+  "scene": "s02",
+  "si": 1,
+  "line": 3,
+  "text": "Keep one question in mind: how can we help the body repair what it cannot repair by itself?",
+  "gap": "scene"
+ },
+ {
+  "id": 13,
+  "scene": "s03",
+  "si": 2,
+  "line": 0,
+  "text": "Let's start with the definition.",
+  "gap": "in"
+ },
+ {
+  "id": 14,
+  "scene": "s03",
+  "si": 2,
+  "line": 0,
+  "text": "A stem cell can do two things, and it must do both.",
+  "gap": "para"
+ },
+ {
+  "id": 15,
+  "scene": "s03",
+  "si": 2,
+  "line": 1,
+  "text": "First, it divides again and again to produce a new copy of itself. We call this self-renewal.",
+  "gap": "line"
+ },
+ {
+  "id": 16,
+  "scene": "s03",
+  "si": 2,
+  "line": 2,
+  "text": "Second, it can differentiate. It can turn into specialised cells, each with a specific job.",
+  "gap": "para"
+ },
+ {
+  "id": 17,
+  "scene": "s03",
+  "si": 2,
+  "line": 3,
+  "text": "For example, a hepatocyte, a liver cell, comes from the endoderm.",
+  "gap": "in"
+ },
+ {
+  "id": 18,
+  "scene": "s03",
+  "si": 2,
+  "line": 3,
+  "text": "A cardiac muscle cell comes from the mesoderm.",
+  "gap": "in"
+ },
+ {
+  "id": 19,
+  "scene": "s03",
+  "si": 2,
+  "line": 3,
+  "text": "And a neuron comes from the ectoderm.",
+  "gap": "line"
+ },
+ {
+  "id": 20,
+  "scene": "s03",
+  "si": 2,
+  "line": 4,
+  "text": "Endoderm, mesoderm, ectoderm: the three germ layers of the embryo.",
+  "gap": "in"
+ },
+ {
+  "id": 21,
+  "scene": "s03",
+  "si": 2,
+  "line": 4,
+  "text": "Every tissue in your body descends from one of them. Remember this trio.",
+  "gap": "para"
+ },
+ {
+  "id": 22,
+  "scene": "s03",
+  "si": 2,
+  "line": 5,
+  "text": "Why does the body keep such cells?",
+  "gap": "in"
+ },
+ {
+  "id": 23,
+  "scene": "s03",
+  "si": 2,
+  "line": 5,
+  "text": "For the continuous repair of defective cells, and the regeneration of tissues.",
+  "gap": "in"
+ },
+ {
+  "id": 24,
+  "scene": "s03",
+  "si": 2,
+  "line": 5,
+  "text": "The lining of your gut is replaced every few days, and your blood is renewed constantly.",
+  "gap": "in"
+ },
+ {
+  "id": 25,
+  "scene": "s03",
+  "si": 2,
+  "line": 5,
+  "text": "Behind that renewal, there are stem cells.",
+  "gap": "scene"
+ },
+ {
+  "id": 26,
+  "scene": "s04",
+  "si": 3,
+  "line": 0,
+  "text": "What tells a stem cell to renew, or to differentiate? Two kinds of signals.",
+  "gap": "line"
+ },
+ {
+  "id": 27,
+  "scene": "s04",
+  "si": 3,
+  "line": 1,
+  "text": "Internal signals: specific genes switched on inside the cell.",
+  "gap": "in"
+ },
+ {
+  "id": 28,
+  "scene": "s04",
+  "si": 3,
+  "line": 1,
+  "text": "And external signals: growth factors and cytokines from the surroundings, such as T G F beta, and F G F.",
+  "gap": "para"
+ },
+ {
+  "id": 29,
+  "scene": "s04",
+  "si": 3,
+  "line": 2,
+  "text": "Now the clinical heart of this section.",
+  "gap": "in"
+ },
+ {
+  "id": 30,
+  "scene": "s04",
+  "si": 3,
+  "line": 2,
+  "text": "These two forces must stay in balance.",
+  "gap": "in"
+ },
+ {
+  "id": 31,
+  "scene": "s04",
+  "si": 3,
+  "line": 2,
+  "text": "We call that balance tissue homeostasis.",
+  "gap": "line"
+ },
+ {
+  "id": 32,
+  "scene": "s04",
+  "si": 3,
+  "line": 3,
+  "text": "Picture a seesaw. If self-renewal is too strong, cells pile up and keep dividing, and that is how tumours begin.",
+  "gap": "in"
+ },
+ {
+  "id": 33,
+  "scene": "s04",
+  "si": 3,
+  "line": 3,
+  "text": "If differentiation is too strong, the stem cell pool is used up, and the tissue ages and degenerates.",
+  "gap": "para"
+ },
+ {
+  "id": 34,
+  "scene": "s04",
+  "si": 3,
+  "line": 4,
+  "text": "Cancer on one side. Degeneration on the other.",
+  "gap": "in"
+ },
+ {
+  "id": 35,
+  "scene": "s04",
+  "si": 3,
+  "line": 4,
+  "text": "Health lives in the middle.",
+  "gap": "scene"
+ },
+ {
+  "id": 36,
+  "scene": "s05",
+  "si": 4,
+  "line": 0,
+  "text": "So where do we find stem cells?",
+  "gap": "in"
+ },
+ {
+  "id": 37,
+  "scene": "s05",
+  "si": 4,
+  "line": 0,
+  "text": "Wherever there is development, or repair.",
+  "gap": "para"
+ },
+ {
+  "id": 38,
+  "scene": "s05",
+  "si": 4,
+  "line": 1,
+  "text": "In the early embryo, in a structure called the inner cell mass.",
+  "gap": "in"
+ },
+ {
+  "id": 39,
+  "scene": "s05",
+  "si": 4,
+  "line": 1,
+  "text": "In specific mature tissues, such as the bone marrow, where we find adult stem cells, also called tissue-specific stem cells.",
+  "gap": "in"
+ },
+ {
+  "id": 40,
+  "scene": "s05",
+  "si": 4,
+  "line": 1,
+  "text": "And in the umbilical cord and placenta, after birth.",
+  "gap": "para"
+ },
+ {
+  "id": 41,
+  "scene": "s05",
+  "si": 4,
+  "line": 2,
+  "text": "Bone marrow is the classic example.",
+  "gap": "in"
+ },
+ {
+  "id": 42,
+  "scene": "s05",
+  "si": 4,
+  "line": 2,
+  "text": "It holds haematopoietic stem cells, which keep making every blood cell for your whole life, and mesenchymal stem cells, which can form bone, cartilage, and fat.",
+  "gap": "line"
+ },
+ {
+  "id": 43,
+  "scene": "s05",
+  "si": 4,
+  "line": 3,
+  "text": "And this is not just theory.",
+  "gap": "in"
+ },
+ {
+  "id": 44,
+  "scene": "s05",
+  "si": 4,
+  "line": 3,
+  "text": "Bone marrow transplantation is the stem cell therapy firmly established in routine practice today.",
+  "gap": "scene"
+ },
+ {
+  "id": 45,
+  "scene": "s06",
+  "si": 5,
+  "line": 0,
+  "text": "Now the central idea of the lecture: potency.",
+  "gap": "in"
+ },
+ {
+  "id": 46,
+  "scene": "s06",
+  "si": 5,
+  "line": 0,
+  "text": "Potency means: how many different cell types can this cell become?",
+  "gap": "para"
+ },
+ {
+  "id": 47,
+  "scene": "s06",
+  "si": 5,
+  "line": 1,
+  "text": "Let's watch real development. It begins with a fertilised egg, the zygote.",
+  "gap": "line"
+ },
+ {
+  "id": 48,
+  "scene": "s06",
+  "si": 5,
+  "line": 2,
+  "text": "In the first days, it divides into two cells, then four, eight, and sixteen, forming a solid ball: the morula.",
+  "gap": "in"
+ },
+ {
+  "id": 49,
+  "scene": "s06",
+  "si": 5,
+  "line": 2,
+  "text": "These cells are totipotent. They can form everything: the embryo, plus the extra-embryonic tissues, like the placenta and umbilical cord.",
+  "gap": "para"
+ },
+ {
+  "id": 50,
+  "scene": "s06",
+  "si": 5,
+  "line": 3,
+  "text": "Around day five, the ball hollows out and becomes a blastocyst.",
+  "gap": "in"
+ },
+ {
+  "id": 51,
+  "scene": "s06",
+  "si": 5,
+  "line": 3,
+  "text": "The outer layer is the trophoblast, which forms the placenta.",
+  "gap": "in"
+ },
+ {
+  "id": 52,
+  "scene": "s06",
+  "si": 5,
+  "line": 3,
+  "text": "The cavity is the blastocoel.",
+  "gap": "in"
+ },
+ {
+  "id": 53,
+  "scene": "s06",
+  "si": 5,
+  "line": 3,
+  "text": "And this clump of cells is the inner cell mass.",
+  "gap": "para"
+ },
+ {
+  "id": 54,
+  "scene": "s06",
+  "si": 5,
+  "line": 4,
+  "text": "The inner cell mass is pluripotent.",
+  "gap": "in"
+ },
+ {
+  "id": 55,
+  "scene": "s06",
+  "si": 5,
+  "line": 4,
+  "text": "These cells descend from totipotent cells, and can become all three germ layers.",
+  "gap": "in"
+ },
+ {
+  "id": 56,
+  "scene": "s06",
+  "si": 5,
+  "line": 4,
+  "text": "But they can no longer form the placenta.",
+  "gap": "in"
+ },
+ {
+  "id": 57,
+  "scene": "s06",
+  "si": 5,
+  "line": 4,
+  "text": "Your doctor's note gives this window as day five to day fourteen.",
+  "gap": "para"
+ },
+ {
+  "id": 58,
+  "scene": "s06",
+  "si": 5,
+  "line": 5,
+  "text": "So the exam rule: totipotent, embryo plus placenta.",
+  "gap": "in"
+ },
+ {
+  "id": 59,
+  "scene": "s06",
+  "si": 5,
+  "line": 5,
+  "text": "Pluripotent, all three germ layers, but not the placenta.",
+  "gap": "scene"
+ },
+ {
+  "id": 60,
+  "scene": "s07",
+  "si": 6,
+  "line": 0,
+  "text": "As development continues, potency narrows, like a tree.",
+  "gap": "in"
+ },
+ {
+  "id": 61,
+  "scene": "s07",
+  "si": 6,
+  "line": 0,
+  "text": "The trunk is the stem cell, and the branches are the cell types it can reach.",
+  "gap": "para"
+ },
+ {
+  "id": 62,
+  "scene": "s07",
+  "si": 6,
+  "line": 1,
+  "text": "Multipotent cells produce a closely related family of cells.",
+  "gap": "in"
+ },
+ {
+  "id": 63,
+  "scene": "s07",
+  "si": 6,
+  "line": 1,
+  "text": "The classic example is the haematopoietic stem cell, which gives every blood cell type.",
+  "gap": "line"
+ },
+ {
+  "id": 64,
+  "scene": "s07",
+  "si": 6,
+  "line": 2,
+  "text": "Oligopotent cells give only a few cell types, such as the lymphoid or the myeloid stem cell.",
+  "gap": "line"
+ },
+ {
+  "id": 65,
+  "scene": "s07",
+  "si": 6,
+  "line": 3,
+  "text": "And unipotent cells make just one cell type.",
+  "gap": "in"
+ },
+ {
+  "id": 66,
+  "scene": "s07",
+  "si": 6,
+  "line": 3,
+  "text": "Your lecture's example is the muscle stem cell.",
+  "gap": "para"
+ },
+ {
+  "id": 67,
+  "scene": "s07",
+  "si": 6,
+  "line": 4,
+  "text": "Say it from broad to narrow.",
+  "gap": "in"
+ },
+ {
+  "id": 68,
+  "scene": "s07",
+  "si": 6,
+  "line": 4,
+  "text": "Totipotent: everything. Pluripotent: three germ layers.",
+  "gap": "in"
+ },
+ {
+  "id": 69,
+  "scene": "s07",
+  "si": 6,
+  "line": 4,
+  "text": "Multipotent: a family. Oligopotent: a few. Unipotent: one.",
+  "gap": "scene"
+ },
+ {
+  "id": 70,
+  "scene": "s08",
+  "si": 7,
+  "line": 0,
+  "text": "Potency tells us what a cell can become.",
+  "gap": "in"
+ },
+ {
+  "id": 71,
+  "scene": "s08",
+  "si": 7,
+  "line": 0,
+  "text": "Source tells us where it came from.",
+  "gap": "in"
+ },
+ {
+  "id": 72,
+  "scene": "s08",
+  "si": 7,
+  "line": 0,
+  "text": "By source there are three families: embryonic, adult, and induced pluripotent stem cells.",
+  "gap": "para"
+ },
+ {
+  "id": 73,
+  "scene": "s08",
+  "si": 7,
+  "line": 1,
+  "text": "Adult stem cells, the tissue-specific ones, are multipotent.",
+  "gap": "in"
+ },
+ {
+  "id": 74,
+  "scene": "s08",
+  "si": 7,
+  "line": 1,
+  "text": "They are few in number, and harder to isolate.",
+  "gap": "in"
+ },
+ {
+  "id": 75,
+  "scene": "s08",
+  "si": 7,
+  "line": 1,
+  "text": "But there is no immune rejection, when the cells come from the patient, and no ethical concerns.",
+  "gap": "in"
+ },
+ {
+  "id": 76,
+  "scene": "s08",
+  "si": 7,
+  "line": 1,
+  "text": "Their sources: bone marrow, placenta and umbilical cord, and mesenchymal stem cells.",
+  "gap": "para"
+ },
+ {
+  "id": 77,
+  "scene": "s08",
+  "si": 7,
+  "line": 2,
+  "text": "Embryonic stem cells are pluripotent, and a large number can be harvested.",
+  "gap": "in"
+ },
+ {
+  "id": 78,
+  "scene": "s08",
+  "si": 7,
+  "line": 2,
+  "text": "But they may cause immune rejection, because they carry someone else's genome, and they raise ethical concerns.",
+  "gap": "in"
+ },
+ {
+  "id": 79,
+  "scene": "s08",
+  "si": 7,
+  "line": 2,
+  "text": "Their sources: IVF embryos, aborted embryos, and cloned embryos.",
+  "gap": "para"
+ },
+ {
+  "id": 80,
+  "scene": "s08",
+  "si": 7,
+  "line": 3,
+  "text": "The third family, I P S cells, is the clever one: take an ordinary adult cell, and reprogram it back to an embryonic-like state. Pluripotency, without an embryo.",
+  "gap": "scene"
+ },
+ {
+  "id": 81,
+  "scene": "s09",
+  "si": 8,
+  "line": 0,
+  "text": "How do we make an embryonic stem cell line?",
+  "gap": "in"
+ },
+ {
+  "id": 82,
+  "scene": "s09",
+  "si": 8,
+  "line": 0,
+  "text": "Let me walk you through the laboratory.",
+  "gap": "para"
+ },
+ {
+  "id": 83,
+  "scene": "s09",
+  "si": 8,
+  "line": 1,
+  "text": "Step one. Start with a blastocyst, four to five days old.",
+  "gap": "in"
+ },
+ {
+  "id": 84,
+  "scene": "s09",
+  "si": 8,
+  "line": 1,
+  "text": "Human embryonic stem cells were first isolated by Doctor James Thomson.",
+  "gap": "in"
+ },
+ {
+  "id": 85,
+  "scene": "s09",
+  "si": 8,
+  "line": 1,
+  "text": "A note on dates: your slides say nineteen ninety-five in one place, and nineteen ninety-eight in another.",
+  "gap": "in"
+ },
+ {
+  "id": 86,
+  "scene": "s09",
+  "si": 8,
+  "line": 1,
+  "text": "The human work was published in nineteen ninety-eight.",
+  "gap": "in"
+ },
+ {
+  "id": 87,
+  "scene": "s09",
+  "si": 8,
+  "line": 1,
+  "text": "The nineteen ninety-five work was in rhesus monkeys.",
+  "gap": "para"
+ },
+ {
+  "id": 88,
+  "scene": "s09",
+  "si": 8,
+  "line": 2,
+  "text": "Step two. Isolate the inner cell mass, and transfer it to a culture dish, in culture medium, at thirty-seven degrees Celsius and five percent carbon dioxide.",
+  "gap": "para"
+ },
+ {
+  "id": 89,
+  "scene": "s09",
+  "si": 8,
+  "line": 3,
+  "text": "Step three. The dish is coated with inactivated mouse embryonic fibroblasts: the feeder layer.",
+  "gap": "in"
+ },
+ {
+  "id": 90,
+  "scene": "s09",
+  "si": 8,
+  "line": 3,
+  "text": "It provides a sticky surface for attachment, and it releases nutrients.",
+  "gap": "para"
+ },
+ {
+  "id": 91,
+  "scene": "s09",
+  "si": 8,
+  "line": 4,
+  "text": "Step four. The cells divide and spread across the dish.",
+  "gap": "in"
+ },
+ {
+  "id": 92,
+  "scene": "s09",
+  "si": 8,
+  "line": 4,
+  "text": "Step five. They are removed gently, and plated into several new dishes.",
+  "gap": "in"
+ },
+ {
+  "id": 93,
+  "scene": "s09",
+  "si": 8,
+  "line": 4,
+  "text": "Repeat this, and one line can supply laboratories for years.",
+  "gap": "scene"
+ },
+ {
+  "id": 94,
+  "scene": "s10",
+  "si": 9,
+  "line": 0,
+  "text": "How do we know the cells are truly pluripotent?",
+  "gap": "in"
+ },
+ {
+  "id": 95,
+  "scene": "s10",
+  "si": 9,
+  "line": 0,
+  "text": "We have to prove it.",
+  "gap": "para"
+ },
+ {
+  "id": 96,
+  "scene": "s10",
+  "si": 9,
+  "line": 1,
+  "text": "First, staining for pluripotency markers: S S E A four, a surface marker, and Oct four and Sox two, transcription factors in the nucleus.",
+  "gap": "para"
+ },
+ {
+  "id": 97,
+  "scene": "s10",
+  "si": 9,
+  "line": 2,
+  "text": "Second, we show they form all three germ layers.",
+  "gap": "in"
+ },
+ {
+  "id": 98,
+  "scene": "s10",
+  "si": 9,
+  "line": 2,
+  "text": "Sox seventeen marks endoderm. Sox nine marks mesoderm.",
+  "gap": "in"
+ },
+ {
+  "id": 99,
+  "scene": "s10",
+  "si": 9,
+  "line": 2,
+  "text": "And beta three tubulin marks ectoderm.",
+  "gap": "para"
+ },
+ {
+  "id": 100,
+  "scene": "s10",
+  "si": 9,
+  "line": 3,
+  "text": "The third proof is dramatic, and a word you must know: teratoma.",
+  "gap": "in"
+ },
+ {
+  "id": 101,
+  "scene": "s10",
+  "si": 9,
+  "line": 3,
+  "text": "Pluripotent cells injected into an immunodeficient mouse form a tumour with a jumble of tissues: skin with keratin, brain tissue, striated and smooth muscle, lymphoid tissue.",
+  "gap": "in"
+ },
+ {
+  "id": 102,
+  "scene": "s10",
+  "si": 9,
+  "line": 3,
+  "text": "On this slide, the teratoma is twice the size of the kidney, and compresses it.",
+  "gap": "para"
+ },
+ {
+  "id": 103,
+  "scene": "s10",
+  "si": 9,
+  "line": 4,
+  "text": "A note beyond your slides: in patients, teratomas are germ cell tumours, such as ovarian dermoid cysts, and sacrococcygeal teratomas in newborns.",
+  "gap": "para"
+ },
+ {
+  "id": 104,
+  "scene": "s10",
+  "si": 9,
+  "line": 5,
+  "text": "So a teratoma is both the best proof of pluripotency, and the biggest danger of using these cells in a patient.",
+  "gap": "scene"
+ },
+ {
+  "id": 105,
+  "scene": "s11",
+  "si": 10,
+  "line": 0,
+  "text": "The challenges of embryonic stem cells. Examiners love this list.",
+  "gap": "para"
+ },
+ {
+  "id": 106,
+  "scene": "s11",
+  "si": 10,
+  "line": 1,
+  "text": "One. Abnormalities in chromosome number and structure have been found in some human embryonic stem cell lines.",
+  "gap": "line"
+ },
+ {
+  "id": 107,
+  "scene": "s11",
+  "si": 10,
+  "line": 2,
+  "text": "Two. The cells must be differentiated into the appropriate cell type before clinical use.",
+  "gap": "line"
+ },
+ {
+  "id": 108,
+  "scene": "s11",
+  "si": 10,
+  "line": 3,
+  "text": "Three. Their growth must be controlled once in the patient, because of the risk of teratoma.",
+  "gap": "para"
+ },
+ {
+  "id": 109,
+  "scene": "s11",
+  "si": 10,
+  "line": 4,
+  "text": "Four. Mouse feeder cells raise a xenotransplantation problem, the transfer of cells between species, and later, they are very hard to separate from the stem cells.",
+  "gap": "line"
+ },
+ {
+  "id": 110,
+  "scene": "s11",
+  "si": 10,
+  "line": 5,
+  "text": "Five. The risk of rejection is very high, because the recipient sees foreign tissue.",
+  "gap": "para"
+ },
+ {
+  "id": 111,
+  "scene": "s11",
+  "si": 10,
+  "line": 6,
+  "text": "Teratoma and immune rejection: the classic short-answer pair.",
+  "gap": "scene"
+ },
+ {
+  "id": 112,
+  "scene": "s12",
+  "si": 11,
+  "line": 0,
+  "text": "How could we avoid rejection?",
+  "gap": "in"
+ },
+ {
+  "id": 113,
+  "scene": "s12",
+  "si": 11,
+  "line": 0,
+  "text": "By making embryonic stem cells that are genetically matched to the patient.",
+  "gap": "in"
+ },
+ {
+  "id": 114,
+  "scene": "s12",
+  "si": 11,
+  "line": 0,
+  "text": "That is where cloning comes in.",
+  "gap": "para"
+ },
+ {
+  "id": 115,
+  "scene": "s12",
+  "si": 11,
+  "line": 1,
+  "text": "Cloning creates an exact genetic replica of a cell, tissue, or organism.",
+  "gap": "in"
+ },
+ {
+  "id": 116,
+  "scene": "s12",
+  "si": 11,
+  "line": 1,
+  "text": "The copy is a clone. There are three kinds.",
+  "gap": "para"
+ },
+ {
+  "id": 117,
+  "scene": "s12",
+  "si": 11,
+  "line": 2,
+  "text": "Reproductive cloning makes two identical individuals.",
+  "gap": "in"
+ },
+ {
+  "id": 118,
+  "scene": "s12",
+  "si": 11,
+  "line": 2,
+  "text": "It is very difficult, and illegal in humans.",
+  "gap": "line"
+ },
+ {
+  "id": 119,
+  "scene": "s12",
+  "si": 11,
+  "line": 3,
+  "text": "Molecular cloning is routine in biology labs.",
+  "gap": "in"
+ },
+ {
+  "id": 120,
+  "scene": "s12",
+  "si": 11,
+  "line": 3,
+  "text": "It studies what a gene does: you cut a gene out, and paste it somewhere else.",
+  "gap": "line"
+ },
+ {
+  "id": 121,
+  "scene": "s12",
+  "si": 11,
+  "line": 4,
+  "text": "Therapeutic cloning uses the same technique as reproductive cloning, but does not make a person.",
+  "gap": "in"
+ },
+ {
+  "id": 122,
+  "scene": "s12",
+  "si": 11,
+  "line": 4,
+  "text": "It aims to obtain embryonic stem cells that match a patient.",
+  "gap": "para"
+ },
+ {
+  "id": 123,
+  "scene": "s12",
+  "si": 11,
+  "line": 5,
+  "text": "Both depend on somatic cell nuclear transfer.",
+  "gap": "in"
+ },
+ {
+  "id": 124,
+  "scene": "s12",
+  "si": 11,
+  "line": 5,
+  "text": "Let's see it in the most famous experiment ever: Dolly the sheep.",
+  "gap": "scene"
+ },
+ {
+  "id": 125,
+  "scene": "s13",
+  "si": 12,
+  "line": 0,
+  "text": "Step one. Take a somatic cell from sheep A: here, a mammary gland cell.",
+  "gap": "in"
+ },
+ {
+  "id": 126,
+  "scene": "s13",
+  "si": 12,
+  "line": 0,
+  "text": "A somatic cell is any body cell not involved in reproduction, and it carries the full number of chromosomes.",
+  "gap": "line"
+ },
+ {
+  "id": 127,
+  "scene": "s13",
+  "si": 12,
+  "line": 1,
+  "text": "Step two. Take an egg from sheep B, and remove its nucleus. This is enucleation.",
+  "gap": "line"
+ },
+ {
+  "id": 128,
+  "scene": "s13",
+  "si": 12,
+  "line": 2,
+  "text": "Step three. Bring the donor nucleus into the empty egg, and activate it, with an electrical pulse or chemicals.",
+  "gap": "in"
+ },
+ {
+  "id": 129,
+  "scene": "s13",
+  "si": 12,
+  "line": 2,
+  "text": "The egg begins to divide.",
+  "gap": "para"
+ },
+ {
+  "id": 130,
+  "scene": "s13",
+  "si": 12,
+  "line": 3,
+  "text": "Step four. The blastocyst is implanted into a surrogate, sheep C, who carries the pregnancy and provides no genetic material.",
+  "gap": "line"
+ },
+ {
+  "id": 131,
+  "scene": "s13",
+  "si": 12,
+  "line": 4,
+  "text": "Step five. Dolly is born.",
+  "gap": "in"
+ },
+ {
+  "id": 132,
+  "scene": "s13",
+  "si": 12,
+  "line": 4,
+  "text": "She is genetically identical to sheep A, the nucleus donor.",
+  "gap": "in"
+ },
+ {
+  "id": 133,
+  "scene": "s13",
+  "si": 12,
+  "line": 4,
+  "text": "A subtle point beyond your slide: that is her nuclear DNA.",
+  "gap": "in"
+ },
+ {
+  "id": 134,
+  "scene": "s13",
+  "si": 12,
+  "line": 4,
+  "text": "Her small mitochondrial genome came from the egg donor.",
+  "gap": "para"
+ },
+ {
+  "id": 135,
+  "scene": "s13",
+  "si": 12,
+  "line": 5,
+  "text": "Therapeutic cloning begins the same way, but the blastocyst is never implanted.",
+  "gap": "in"
+ },
+ {
+  "id": 136,
+  "scene": "s13",
+  "si": 12,
+  "line": 5,
+  "text": "We harvest its inner cell mass, and grow embryonic stem cells carrying the patient's own nuclear genome.",
+  "gap": "in"
+ },
+ {
+  "id": 137,
+  "scene": "s13",
+  "si": 12,
+  "line": 5,
+  "text": "Coaxed into neurons, heart cells, or islet cells, they can be transplanted back, with a much lower risk of rejection.",
+  "gap": "para"
+ },
+ {
+  "id": 138,
+  "scene": "s13",
+  "si": 12,
+  "line": 6,
+  "text": "But see the trade-off. The step that gives us the stem cells destroys the embryo.",
+  "gap": "in"
+ },
+ {
+  "id": 139,
+  "scene": "s13",
+  "si": 12,
+  "line": 6,
+  "text": "So the important limitation of cloned embryonic stem cells is the destruction of human embryos.",
+  "gap": "scene"
+ },
+ {
+  "id": 140,
+  "scene": "s14",
+  "si": 13,
+  "line": 0,
+  "text": "Which brings us to the breakthrough.",
+  "gap": "in"
+ },
+ {
+  "id": 141,
+  "scene": "s14",
+  "si": 13,
+  "line": 0,
+  "text": "What if we could skip the embryo entirely?",
+  "gap": "para"
+ },
+ {
+  "id": 142,
+  "scene": "s14",
+  "si": 13,
+  "line": 1,
+  "text": "In two thousand six, Shinya Yamanaka and Kazutoshi Takahashi, at Kyoto University, took ordinary skin cells from mice, fibroblasts, and introduced four genes.",
+  "gap": "in"
+ },
+ {
+  "id": 143,
+  "scene": "s14",
+  "si": 13,
+  "line": 1,
+  "text": "That was enough to push them back to an embryonic-like state: induced pluripotent stem cells, or I P S cells.",
+  "gap": "para"
+ },
+ {
+  "id": 144,
+  "scene": "s14",
+  "si": 13,
+  "line": 2,
+  "text": "The four are Oct four, Sox two, K L F four, and C Myc: the Yamanaka factors.",
+  "gap": "in"
+ },
+ {
+  "id": 145,
+  "scene": "s14",
+  "si": 13,
+  "line": 2,
+  "text": "They are transcription factors, proteins that switch whole gene programs on and off.",
+  "gap": "in"
+ },
+ {
+  "id": 146,
+  "scene": "s14",
+  "si": 13,
+  "line": 2,
+  "text": "Together they erase the fibroblast program, and switch on the pluripotency program.",
+  "gap": "para"
+ },
+ {
+  "id": 147,
+  "scene": "s14",
+  "si": 13,
+  "line": 3,
+  "text": "A second recipe, from Thomson's group, uses Oct four, Sox two, Nanog, and Lin twenty-eight.",
+  "gap": "in"
+ },
+ {
+  "id": 148,
+  "scene": "s14",
+  "si": 13,
+  "line": 3,
+  "text": "Nanog and Lin twenty-eight increase reprogramming efficiency.",
+  "gap": "para"
+ },
+ {
+  "id": 149,
+  "scene": "s14",
+  "si": 13,
+  "line": 4,
+  "text": "Delivery improved quickly. Retroviruses in two thousand six, adenoviruses in two thousand eight, and no viral factors at all in two thousand nine.",
+  "gap": "in"
+ },
+ {
+  "id": 150,
+  "scene": "s14",
+  "si": 13,
+  "line": 4,
+  "text": "This matters, because retroviruses insert into the genome and can cause mutations, and C Myc is an oncogene.",
+  "gap": "para"
+ },
+ {
+  "id": 151,
+  "scene": "s14",
+  "si": 13,
+  "line": 5,
+  "text": "In two thousand twelve, Yamanaka shared the Nobel Prize in Physiology or Medicine with Sir John Gurdon, who had shown, in frogs, that the nucleus of a specialised cell can be reprogrammed.",
+  "gap": "scene"
+ },
+ {
+  "id": 152,
+  "scene": "s15",
+  "si": 14,
+  "line": 0,
+  "text": "Does it work as a therapy?",
+  "gap": "in"
+ },
+ {
+  "id": 153,
+  "scene": "s15",
+  "si": 14,
+  "line": 0,
+  "text": "Here is the experiment from your lecture, in a mouse model of sickle cell anaemia.",
+  "gap": "para"
+ },
+ {
+  "id": 154,
+  "scene": "s15",
+  "si": 14,
+  "line": 1,
+  "text": "One. Skin cells were taken from the tail tip of the sick mouse.",
+  "gap": "in"
+ },
+ {
+  "id": 155,
+  "scene": "s15",
+  "si": 14,
+  "line": 1,
+  "text": "Two. They were reprogrammed into I P S cells, the mutation was corrected, as the figure shows, and the cells were differentiated into haematopoietic cells.",
+  "gap": "in"
+ },
+ {
+  "id": 156,
+  "scene": "s15",
+  "si": 14,
+  "line": 1,
+  "text": "Three. They were transfused back, and the mouse recovered.",
+  "gap": "para"
+ },
+ {
+  "id": 157,
+  "scene": "s15",
+  "si": 14,
+  "line": 2,
+  "text": "The key point: rejection has a very low chance, because the genetic material came from the mouse itself.",
+  "gap": "in"
+ },
+ {
+  "id": 158,
+  "scene": "s15",
+  "si": 14,
+  "line": 2,
+  "text": "That is autologous therapy, the dream of patient-specific treatment.",
+  "gap": "para"
+ },
+ {
+  "id": 159,
+  "scene": "s15",
+  "si": 14,
+  "line": 3,
+  "text": "Another gift is disease modelling.",
+  "gap": "in"
+ },
+ {
+  "id": 160,
+  "scene": "s15",
+  "si": 14,
+  "line": 3,
+  "text": "Take skin cells from a patient with a genetic disease, make I P S cells, and differentiate them into the affected tissue.",
+  "gap": "in"
+ },
+ {
+  "id": 161,
+  "scene": "s15",
+  "si": 14,
+  "line": 3,
+  "text": "You now have the patient's disease in a dish, to study, and to test drugs on.",
+  "gap": "para"
+ },
+ {
+  "id": 162,
+  "scene": "s15",
+  "si": 14,
+  "line": 4,
+  "text": "But your lecture is honest about the pitfalls.",
+  "gap": "in"
+ },
+ {
+  "id": 163,
+  "scene": "s15",
+  "si": 14,
+  "line": 4,
+  "text": "Several difficulties must be overcome before I P S cells become a patient-specific therapy.",
+  "gap": "in"
+ },
+ {
+  "id": 164,
+  "scene": "s15",
+  "si": 14,
+  "line": 4,
+  "text": "Like embryonic cells, they can form teratomas, and reprogramming can leave genetic abnormalities behind.",
+  "gap": "scene"
+ },
+ {
+  "id": 165,
+  "scene": "s16",
+  "si": 15,
+  "line": 0,
+  "text": "Let's place the story on a timeline.",
+  "gap": "para"
+ },
+ {
+  "id": 166,
+  "scene": "s16",
+  "si": 15,
+  "line": 1,
+  "text": "Nineteen eighty-one: Martin Evans, in Cambridge, first identifies embryonic stem cells, in mice.",
+  "gap": "in"
+ },
+ {
+  "id": 167,
+  "scene": "s16",
+  "si": 15,
+  "line": 1,
+  "text": "Nineteen ninety-seven: Ian Wilmut and colleagues announce Dolly, the first mammal cloned from an adult cell.",
+  "gap": "in"
+ },
+ {
+  "id": 168,
+  "scene": "s16",
+  "si": 15,
+  "line": 1,
+  "text": "Nineteen ninety-eight: James Thomson and John Gearhart isolate human embryonic stem cells.",
+  "gap": "para"
+ },
+ {
+  "id": 169,
+  "scene": "s16",
+  "si": 15,
+  "line": 2,
+  "text": "Two thousand one: the Bush controversy, when United States federal funding was restricted.",
+  "gap": "in"
+ },
+ {
+  "id": 170,
+  "scene": "s16",
+  "si": 15,
+  "line": 2,
+  "text": "A reminder that this science is as much about ethics and policy as about biology.",
+  "gap": "in"
+ },
+ {
+  "id": 171,
+  "scene": "s16",
+  "si": 15,
+  "line": 2,
+  "text": "Two thousand six: Yamanaka's induced stem cells.",
+  "gap": "in"
+ },
+ {
+  "id": 172,
+  "scene": "s16",
+  "si": 15,
+  "line": 2,
+  "text": "Two thousand nine: restrictions eased under President Obama.",
+  "gap": "para"
+ },
+ {
+  "id": 173,
+  "scene": "s16",
+  "si": 15,
+  "line": 3,
+  "text": "Two thousand ten: treatment of spinal cord injury with human embryonic stem cells.",
+  "gap": "in"
+ },
+ {
+  "id": 174,
+  "scene": "s16",
+  "si": 15,
+  "line": 3,
+  "text": "Two thousand twelve: treatment of blindness.",
+  "gap": "in"
+ },
+ {
+  "id": 175,
+  "scene": "s16",
+  "si": 15,
+  "line": 3,
+  "text": "Two thousand fourteen: the first human trials with I P S cells.",
+  "gap": "para"
+ },
+ {
+  "id": 176,
+  "scene": "s16",
+  "si": 15,
+  "line": 4,
+  "text": "A note beyond your slides.",
+  "gap": "in"
+ },
+ {
+  "id": 177,
+  "scene": "s16",
+  "si": 15,
+  "line": 4,
+  "text": "In early two thousand twenty-six, Japan granted the world's first conditional, time-limited approvals of I P S cell products, one for Parkinson's disease, and one for severe heart failure.",
+  "gap": "in"
+ },
+ {
+  "id": 178,
+  "scene": "s16",
+  "si": 15,
+  "line": 4,
+  "text": "Your lecture asks: when does research become technology?",
+  "gap": "in"
+ },
+ {
+  "id": 179,
+  "scene": "s16",
+  "si": 15,
+  "line": 4,
+  "text": "Slowly, and with confirmatory evidence.",
+  "gap": "scene"
+ },
+ {
+  "id": 180,
+  "scene": "s17",
+  "si": 16,
+  "line": 0,
+  "text": "So what is the goal?",
+  "gap": "in"
+ },
+ {
+  "id": 181,
+  "scene": "s17",
+  "si": 16,
+  "line": 0,
+  "text": "To promote cell replacement in organs that are damaged, and cannot repair themselves.",
+  "gap": "para"
+ },
+ {
+  "id": 182,
+  "scene": "s17",
+  "si": 16,
+  "line": 1,
+  "text": "The promise is wide: replacement of tissues and organs, repair of defective cells, studying differentiation, toxicity testing, understanding birth defects, studying development and gene control, and testing the therapeutic potential of drugs.",
+  "gap": "in"
+ },
+ {
+  "id": 183,
+  "scene": "s17",
+  "si": 16,
+  "line": 1,
+  "text": "Most of these are research tools, not transplants.",
+  "gap": "para"
+ },
+ {
+  "id": 184,
+  "scene": "s17",
+  "si": 16,
+  "line": 2,
+  "text": "And the obstacles. How do we find the right type of stem cell?",
+  "gap": "in"
+ },
+ {
+  "id": 185,
+  "scene": "s17",
+  "si": 16,
+  "line": 2,
+  "text": "How do we completely differentiate it into the desired cell type?",
+  "gap": "in"
+ },
+ {
+  "id": 186,
+  "scene": "s17",
+  "si": 16,
+  "line": 2,
+  "text": "How do we put it in the right place?",
+  "gap": "in"
+ },
+ {
+  "id": 187,
+  "scene": "s17",
+  "si": 16,
+  "line": 2,
+  "text": "Will it perform the desired function?",
+  "gap": "in"
+ },
+ {
+  "id": 188,
+  "scene": "s17",
+  "si": 16,
+  "line": 2,
+  "text": "And for many cell types, differentiation protocols have not even been developed.",
+  "gap": "scene"
+ },
+ {
+  "id": 189,
+  "scene": "s18",
+  "si": 17,
+  "line": 0,
+  "text": "Time to test yourself. Pause the video whenever you like.",
+  "gap": "line"
+ },
+ {
+  "id": 190,
+  "scene": "s18",
+  "si": 17,
+  "line": 1,
+  "text": "Question one. Which of the following are pluripotent stem cells?",
+  "gap": "in"
+ },
+ {
+  "id": 191,
+  "scene": "s18",
+  "si": 17,
+  "line": 1,
+  "text": "A: cells that can become any adult cell type, forming an entire organism.",
+  "gap": "in"
+ },
+ {
+  "id": 192,
+  "scene": "s18",
+  "si": 17,
+  "line": 1,
+  "text": "B: cells with limited potential, forming only multiple adult cell types.",
+  "gap": "in"
+ },
+ {
+  "id": 193,
+  "scene": "s18",
+  "si": 17,
+  "line": 1,
+  "text": "C: cells without the ability for self-renewal.",
+  "gap": "in"
+ },
+ {
+  "id": 194,
+  "scene": "s18",
+  "si": 17,
+  "line": 1,
+  "text": "D: cells that can form all differentiated cell types except placenta.",
+  "gap": "think"
+ },
+ {
+  "id": 195,
+  "scene": "s18",
+  "si": 17,
+  "line": 2,
+  "text": "The answer is D. A describes a totipotent cell, B a multipotent cell, and C is not a stem cell at all.",
+  "gap": "para"
+ },
+ {
+  "id": 196,
+  "scene": "s18",
+  "si": 17,
+  "line": 3,
+  "text": "Question two. An important limitation of using cloned embryonic stem cells clinically?",
+  "gap": "in"
+ },
+ {
+  "id": 197,
+  "scene": "s18",
+  "si": 17,
+  "line": 3,
+  "text": "A: immune rejection. B: they produce a limited number of cell types.",
+  "gap": "in"
+ },
+ {
+  "id": 198,
+  "scene": "s18",
+  "si": 17,
+  "line": 3,
+  "text": "C: destruction of human embryos.",
+  "gap": "in"
+ },
+ {
+  "id": 199,
+  "scene": "s18",
+  "si": 17,
+  "line": 3,
+  "text": "D: difficult to grow in the laboratory.",
+  "gap": "think"
+ },
+ {
+  "id": 200,
+  "scene": "s18",
+  "si": 17,
+  "line": 4,
+  "text": "The answer is C. Cloned cells match the patient, so rejection is not the main problem.",
+  "gap": "in"
+ },
+ {
+  "id": 201,
+  "scene": "s18",
+  "si": 17,
+  "line": 4,
+  "text": "The destruction of the embryo is.",
+  "gap": "para"
+ },
+ {
+  "id": 202,
+  "scene": "s18",
+  "si": 17,
+  "line": 5,
+  "text": "Question three. What are the Yamanaka factors?",
+  "gap": "in"
+ },
+ {
+  "id": 203,
+  "scene": "s18",
+  "si": 17,
+  "line": 5,
+  "text": "A: Oct three four, Sox two, K L F four, and C Myc.",
+  "gap": "in"
+ },
+ {
+  "id": 204,
+  "scene": "s18",
+  "si": 17,
+  "line": 5,
+  "text": "B: growth factors. C: cytokines.",
+  "gap": "in"
+ },
+ {
+  "id": 205,
+  "scene": "s18",
+  "si": 17,
+  "line": 5,
+  "text": "D: Oct three four, Sox two, and Nanog.",
+  "gap": "think"
+ },
+ {
+  "id": 206,
+  "scene": "s18",
+  "si": 17,
+  "line": 6,
+  "text": "The answer is A. D is the Thomson combination, and it is missing Lin twenty-eight.",
+  "gap": "para"
+ },
+ {
+  "id": 207,
+  "scene": "s18",
+  "si": 17,
+  "line": 7,
+  "text": "Question four. Mesenchymal stem cells are examples of: A: pluripotent stem cells.",
+  "gap": "in"
+ },
+ {
+  "id": 208,
+  "scene": "s18",
+  "si": 17,
+  "line": 7,
+  "text": "B: multipotent stem cells. C: totipotent stem cells.",
+  "gap": "in"
+ },
+ {
+  "id": 209,
+  "scene": "s18",
+  "si": 17,
+  "line": 7,
+  "text": "D: induced pluripotent stem cells.",
+  "gap": "think"
+ },
+ {
+  "id": 210,
+  "scene": "s18",
+  "si": 17,
+  "line": 8,
+  "text": "The answer is B. Multipotent.",
+  "gap": "scene"
+ },
+ {
+  "id": 211,
+  "scene": "s19",
+  "si": 18,
+  "line": 0,
+  "text": "Now three short answers. The sources of adult stem cells: bone marrow, placenta and umbilical cord, and mesenchymal stem cells.",
+  "gap": "in"
+ },
+ {
+  "id": 212,
+  "scene": "s19",
+  "si": 18,
+  "line": 0,
+  "text": "The sources of embryonic stem cells: IVF embryos, aborted embryos, and cloned embryos.",
+  "gap": "line"
+ },
+ {
+  "id": 213,
+  "scene": "s19",
+  "si": 18,
+  "line": 1,
+  "text": "Two challenges of embryonic stem cells: the risk of teratoma, and immune rejection.",
+  "gap": "in"
+ },
+ {
+  "id": 214,
+  "scene": "s19",
+  "si": 18,
+  "line": 1,
+  "text": "You can add chromosomal abnormalities, xenotransplantation risk from mouse feeder cells, and the need for controlled differentiation.",
+  "gap": "para"
+ },
+ {
+  "id": 215,
+  "scene": "s19",
+  "si": 18,
+  "line": 2,
+  "text": "Let me close with the whole lecture in a few sentences.",
+  "gap": "para"
+ },
+ {
+  "id": 216,
+  "scene": "s19",
+  "si": 18,
+  "line": 3,
+  "text": "A stem cell renews itself and differentiates, and the balance between the two is tissue homeostasis.",
+  "gap": "in"
+ },
+ {
+  "id": 217,
+  "scene": "s19",
+  "si": 18,
+  "line": 3,
+  "text": "Potency narrows from totipotent, to pluripotent, to multipotent, oligopotent, and unipotent.",
+  "gap": "line"
+ },
+ {
+  "id": 218,
+  "scene": "s19",
+  "si": 18,
+  "line": 4,
+  "text": "Embryonic stem cells are plentiful and pluripotent, but carry rejection, ethical concerns, and teratoma risk.",
+  "gap": "in"
+ },
+ {
+  "id": 219,
+  "scene": "s19",
+  "si": 18,
+  "line": 4,
+  "text": "Adult stem cells avoid rejection and ethical problems, but are few, and limited in what they can become.",
+  "gap": "line"
+ },
+ {
+  "id": 220,
+  "scene": "s19",
+  "si": 18,
+  "line": 5,
+  "text": "Nuclear transfer can make patient-matched embryonic cells, but destroys an embryo.",
+  "gap": "in"
+ },
+ {
+  "id": 221,
+  "scene": "s19",
+  "si": 18,
+  "line": 5,
+  "text": "I P S cells are made by reprogramming with Oct four, Sox two, K L F four, and C Myc: pluripotency, without embryos.",
+  "gap": "para"
+ },
+ {
+  "id": 222,
+  "scene": "s19",
+  "si": 18,
+  "line": 6,
+  "text": "And the goal of it all: to replace what the body cannot repair.",
+  "gap": "para"
+ },
+ {
+  "id": 223,
+  "scene": "s19",
+  "si": 18,
+  "line": 7,
+  "text": "Thank you for studying with me.",
+  "gap": "in"
+ },
+ {
+  "id": 224,
+  "scene": "s19",
+  "si": 18,
+  "line": 7,
+  "text": "Go back to your slides now, and you will see every page in a new light. Good luck.",
+  "gap": "scene"
+ }
+]
