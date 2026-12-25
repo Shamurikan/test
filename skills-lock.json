@@ -6,6 +6,13 @@
       "skillPath": "skills/find-skills/SKILL.md",
       "source": "vercel-labs/skills",
       "sourceType": "github"
+    },
+    "manim-video": {
+      "commit": "88e768f5966094ce7ee163d205ce61c0a566ae31",
+      "computedHash": "380872e3fb322de1cad1f73c51ce54a8878dca6ce5ab78955776796b61eae9fa",
+      "skillPath": "skills/manim-video/SKILL.md",
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github"
     }
   },
   "version": 2
